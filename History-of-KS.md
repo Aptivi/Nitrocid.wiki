@@ -10,19 +10,30 @@ In the release of 0.0.1, it originally included the prober and their codes are i
 
 It also included the original log-in and shell, but it seems that on the booting procedure, it has generated the following output on our spare Windows 10 laptop (tried now):
 
-(1) usrmgr: System Usernames: root useradd created.
-(2) usrmgr: User root has been successfully loaded.
-(3) usrmgr: User useradd has been successfully loaded.
-(4) usrmgr: demo not found. Creating...
-(5) usrmgr: Username demo created.
-(6) usrmgr: User root has been successfully loaded.
-(7) usrmgr: User useradd has been successfully loaded.
-(8) usrmgr: User demo has been successfully loaded.
-(9) usrmgr: User demo has been successfully loaded.
+`(1) usrmgr: System Usernames: root useradd created.`
+
+`(2) usrmgr: User root has been successfully loaded.`
+
+`(3) usrmgr: User useradd has been successfully loaded.`
+
+`(4) usrmgr: demo not found. Creating...`
+
+`(5) usrmgr: Username demo created.`
+
+`(6) usrmgr: User root has been successfully loaded.`
+
+`(7) usrmgr: User useradd has been successfully loaded.`
+
+`(8) usrmgr: User demo has been successfully loaded.`
+
+`(9) usrmgr: User demo has been successfully loaded.`
 
 On (1), it told us that these administrators, root, and useradd (test account with admin rights), has been created but not yet initialized.
+
 On (2-3), it told us that they have been loaded.
+
 On (4-5), the test account has been created according to the manager and to the kernel.
+
 On (6-9), the two admins has been loaded twice, like it said on (2-3) (bug), and on (8-9), the test account loaded TWICE, not once. It's a bug.
 
 Also, it has made 2 unnecessary newlines between (9) and "Welcome to Kernel!"
@@ -36,7 +47,9 @@ As soon as you enter "help", it will have a list of commands. However it's uncol
 Some commands has their own aliases, and some commands report "This kernel is not final." At almost every command executed, it looks like this:
 
 (1) 
+
 (2) Output
+
 (3)
 
 Seems that both (1) and (3) newlines are completely unnecessary. Also, the output of "lsdrivers" is somehow colored white when this version of kernel isn't supposed to have colors on outputs.
@@ -64,9 +77,13 @@ Also, the prober can only detect one disk.
 Also, the Login.vb contains many unnecessary variables. It has about 5 variables for username and password, each being from different sources or declaration:
 
 Public usernamelist As New List(Of String)           (Username list from Login.vb)
+
 Public passwordlist As New List(Of String)           (Password list from Login.vb)
+
 Public userword As New Dictionary(Of String, String) (Dictionary stores Username and Password)
+
 My.Settings.Passwords                                (Password list from My.Settings)
+
 My.Settings.Usernames                                (Username list from My.Settings)
 
 Unnecessary variables. compared to the 0.0.3 version:
