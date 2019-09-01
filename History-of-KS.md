@@ -875,3 +875,14 @@ This release is not as big as all the major releases.
 4. Added support for FTPS
 5. Made use of Filesystem.List instead of its own listing in FTP
 6. Fixed the list command not supporting directories that have spaces
+
+## KS 0.0.7.1
+
+This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0.0.7.12, or 0.0.7.33 is a bug fix update.
+
+1. Updated FluentFTP
+2. Created `get` command to download something from the Internet
+3. Removed useddeps as the devs are already credited in this README.md (no need to credit them for second time)
+4. Config now always creates with the string representation of the colors
+5. Added Indonesian, Polish, Romanian, and Uzbekistan language
+6. Implemented remote debugging support
