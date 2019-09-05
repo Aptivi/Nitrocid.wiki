@@ -889,7 +889,7 @@ This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0
 
 ## KS 0.0.7.11
 
-1.  Added handler for repeated alias addition
+1. Added handler for repeated alias addition
 2. Now `arginj` checks for arguments before putting them to the answer field
 3. `cdbglog` now shows a message when it finished or failed
 4. Added `chdir` error handler and support for spaced folder names
@@ -902,3 +902,8 @@ This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0
 11. Remnants of showmotd, showmal, and showaliases are removed
 12. Added required arguments into `showtdzone`'s help entry
 13. `showtdzone` can now show time in a specific zone
+
+## KS 0.0.7.12
+
+1. Made debug port and download retry count customizable
+2. Fixed `get` not downloading anything containing arguments
