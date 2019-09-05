@@ -886,3 +886,19 @@ This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0
 4. Config now always creates with the string representation of the colors
 5. Added Indonesian, Polish, Romanian, and Uzbekistan language
 6. Implemented remote debugging support
+
+## KS 0.0.7.11
+
+1.  Added handler for repeated alias addition
+2. Now `arginj` checks for arguments before putting them to the answer field
+3. `cdbglog` now shows a message when it finished or failed
+4. Added `chdir` error handler and support for spaced folder names
+5. Added `chpwd` user not found error handler
+6. `get` will disallow all addresses starting with a space
+7. `md` now can create directories that have spaces
+8. `netinfo` is tidier
+9. `rd` has an error handler about directories that didn't exist
+10. Fixed `setcolors` not defaulting one of the colors or resetting them
+11. Remnants of showmotd, showmal, and showaliases are removed
+12. Added required arguments into `showtdzone`'s help entry
+13. `showtdzone` can now show time in a specific zone
