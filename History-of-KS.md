@@ -907,3 +907,11 @@ This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0
 
 1. Made debug port and download retry count customizable
 2. Fixed `get` not downloading anything containing arguments
+
+## KS 0.0.7.13
+
+Chat system for remote debugger is added, but rather unstable, because it is "taking turns".
+
+1. Improved the quiet system so it no longer uses the old-fashioned flag system
+2. Fixed the `NotEnoughArgumentsException` when the arguments specified were invalid
+3. Added the built-in chat in **networked** debugger console (Not stable, Version 0.1)
