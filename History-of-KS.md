@@ -915,3 +915,7 @@ Chat system for remote debugger is added, but rather unstable, because it is "ta
 1. Improved the quiet system so it no longer uses the old-fashioned flag system
 2. Fixed the `NotEnoughArgumentsException` when the arguments specified were invalid
 3. Added the built-in chat in **networked** debugger console (Not stable, Version 0.1)
+
+## KS 0.0.7.14
+
+This release fixes the chat system "taking turns", so the chat is upgraded to version 0.1.1. Commands for chat might come soon in future releases.
