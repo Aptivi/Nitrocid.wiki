@@ -923,3 +923,7 @@ This release fixes the chat system "taking turns", so the chat is upgraded to ve
 ## KS is now inside GitHub Package Registry Beta
 
 Congratulations to us because we got access to GitHub Package Registry Beta. Now, we have three sources instead of two, which are the following: Chocolatey Gallery, NuGet, and GitHub Package Registry.
+
+## KS 0.0.7.2
+
+Updated FluentFTP, Added YellowFG and YellowBG themes, Fixed part of the shell prompt color on yellow light/dark backgrounds, Fixed time/date corner position overlapping existing text, Now time zone offsets are shown in each time zone view, Added Japanese language
