@@ -926,4 +926,24 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 
 ## KS 0.0.7.2
 
-Updated FluentFTP, Added YellowFG and YellowBG themes, Fixed part of the shell prompt color on yellow light/dark backgrounds, Fixed time/date corner position overlapping existing text, Now time zone offsets are shown in each time zone view, Added Japanese language
+1. Updated FluentFTP
+2. Added YellowFG and YellowBG themes
+3. Fixed part of the shell prompt color on yellow light/dark backgrounds
+4. Fixed time/date corner position overlapping existing text
+5. Now time zone offsets are shown in each time zone view
+6. Added Japanese language
+
+## KS 0.0.7.21
+
+1. Added a message when specifying non-existent time zone in `showtdzone`
+2. Fixed Japanese language missing latest locale additions
+3. Added missing argument requirements in the help entry for `showtdzone`
+4. Fixed FTP connection not prompting for profile selection (apparently, it's not written yet, but it's now written.)
+
+## KS 0.0.7.3
+
+1. Updated NuGet.Build.Tasks.Pack to version 5.3.0
+2. Fixed empty address being accepted in FTP connect command
+3. Fixed NullReferenceException when handling an error from socket connection that isn't a socket problem
+4. Added basic command support for debugger (No argument system yet, only stack trace show, help, and exit)
+5. Added Arabic transliteration (all English letters)
