@@ -947,3 +947,12 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 3. Fixed NullReferenceException when handling an error from socket connection that isn't a socket problem
 4. Added basic command support for debugger (No argument system yet, only stack trace show, help, and exit)
 5. Added Arabic transliteration (all English letters)
+
+## KS 0.0.7.4
+
+1. Updated FluentFTP
+2. Fixed license not showing in NuGet.org
+3. Moved from the deprecated PackageIconUrl to PackageIcon
+4. Added unit test shell (doesn't cover all functions currently, variables treated as texts)
+5. Added debug quota so the debugging logs aren't huge
+6. Fixed debugger not flushing properly to the file after using `cdbglog` command
