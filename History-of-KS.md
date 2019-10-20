@@ -956,3 +956,9 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 4. Added unit test shell (doesn't cover all functions currently, variables treated as texts)
 5. Added debug quota so the debugging logs aren't huge
 6. Fixed debugger not flushing properly to the file after using `cdbglog` command
+
+## KS 0.0.7.41
+
+1. Recent tests concluded that the FTP progress bar is now fixed (No duplication)
+2. Fixed the purple stain in progress bar writing
+3. The ETA for FTP file transfer is now more clear
