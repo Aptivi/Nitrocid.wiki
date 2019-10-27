@@ -1,17 +1,17 @@
 ## The May 2019 Payslip virus, and its usage of some of KS's features
 
-On May 17, 2019, there was a new virus compiled using VB.NET, called Payslip, that manages to obtain some of KS's features, like the flagging system, TextWriterColor, etc. Most of you have found viruses on shady sites, so you need to avoid these kinds of sites. We are here to study its disassembly of Payslip.
+On May 17, 2019, there was a new virus compiled using VB.NET, called Payslip, that manages to obtain some of KS's features, like the flagging system, TextWriterColor, etc. on its source code to avoid detection. Most of you have found viruses on shady sites, so you need to avoid these kinds of sites. We are here to study its disassembly of Payslip.
 
 According to ILDASM.EXE, there are about 6 namespaces, called `Flags`, `Kernel`, `KernelTools`, `TextWriterColor`, `Translate`, and `xGd`. As you can see below, there are 24 flags. So, it's based on an older version of KS.
 
-[![Study of Flags](https://i.imgur.com/eeY3agy.png)]
+![Study of Flags](https://i.imgur.com/eeY3agy.png)
 
 The rest of the pictures are for remaining namespaces and what's inside:
 
-[![Imgur](https://i.imgur.com/1MKQvGS.png)]
-[![Imgur](https://i.imgur.com/hurODBE.png)]
-[![Imgur](https://i.imgur.com/1L2645q.png)]
-[![Imgur](https://i.imgur.com/mDvrnUi.png)]
+![Imgur](https://i.imgur.com/1MKQvGS.png)
+![Imgur](https://i.imgur.com/hurODBE.png)
+![Imgur](https://i.imgur.com/1L2645q.png)
+![Imgur](https://i.imgur.com/mDvrnUi.png)
 
 Now, let's use JetBrains' dotPeek for further analysis. When we went to `Flags`, we saw all of the usual flags. Good.
 
