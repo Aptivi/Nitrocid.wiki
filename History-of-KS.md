@@ -962,3 +962,11 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 1. Recent tests concluded that the FTP progress bar is now fixed (No duplication)
 2. Fixed the purple stain in progress bar writing
 3. The ETA for FTP file transfer is now more clear
+
+## KS 0.0.7.5
+
+1. Added a new debugging command named `username` that shows current username
+2. Fixed stack trace history not updating when there's an error in accepting new connections
+3. Remote debug shell and the test shell now complain when the command is not found
+4. Added argument support to the debug command
+5. Stack traces are stored in a list and can be viewed in the remote debugger command `trace`
