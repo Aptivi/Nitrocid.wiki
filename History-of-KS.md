@@ -970,3 +970,13 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 3. Remote debug shell and the test shell now complain when the command is not found
 4. Added argument support to the debug command
 5. Stack traces are stored in a list and can be viewed in the remote debugger command `trace`
+
+## KS 0.0.7.6
+
+1. Added the experimental naming system for chat in remote debugger (Custom names not implemented yet)
+2. Added `lines` and `glitterMatrix` screensaver
+3. Now screensavers have their own debugging messages
+4. FluentFTP debugger messages are now redirected to the KS debugger
+5. Now filesystem actions are debugged
+6. Now `get` doesn't run if the URL is not specified
+7. Added missing `get` help entry
