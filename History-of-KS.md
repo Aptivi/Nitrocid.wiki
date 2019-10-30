@@ -980,3 +980,15 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 5. Now filesystem actions are debugged
 6. Now `get` doesn't run if the URL is not specified
 7. Added missing `get` help entry
+
+## KS 0.0.7.61
+
+1. Fixed mod reload help description not translating
+2. Fixed Google's weirdness about reloadsaver help description on several language files
+3. Fixed KS crashing on startup if the mods are inserted
+4. Now cursor won't show up if the custom screensaver runs
+5. Added transliterated Russian language
+
+## Important announcement
+
+This is probably the last release of the 0.0.7.x series. We were bored for 2+ months, so we decided to put an end to this by making 0.0.8 in the next 4 months. That doesn't mean that KS is abandoned, but we will make commits for each feature addition, removal, improvement, fix, etc. instead of making the whole commit as the commit dedicated to each release. During 4 months, there will be no release. If you would like to see the aspects of 0.0.8, build from source. To see more, a page for it will come soon.
