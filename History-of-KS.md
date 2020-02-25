@@ -989,6 +989,28 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 4. Now cursor won't show up if the custom screensaver runs
 5. Added transliterated Russian language
 
-## Important announcement
+## KS 0.0.8, a big release
 
-This is probably the last release of the 0.0.7.x series. We were bored for 2+ months, so we decided to put an end to this by making 0.0.8 in the next 4 months. That doesn't mean that KS is abandoned, but we will make commits for each feature addition, removal, improvement, fix, etc. instead of making the whole commit as the commit dedicated to each release. During 4 months, there will be no release. If you would like to see the aspects of 0.0.8, build from source. To see more, see [0.0.8 Development](https://github.com/EoflaOE/Kernel-Simulator/wiki/0.0.8-Development)
+After 4 development months, we are so excited to announce that this version is released as a stable version found in Releases. A full binary (with LibVLC Windows dependencies) and a stripped-down binary (isolated, without LibVLC Windows dependencies) will be provided starting from this release.
+
+1. Added new commands
+2. Added new languages
+3. Added screensavers
+4. Added stage counter
+5. Added eyecandy on startup
+6. Removed sses and noaliases commands
+7. Added 255 color support (truecolor will be done on 0.0.9)
+8. Added beep synth
+9. Added RPC and SSH
+10. Now codepages will change accordingly when setting languages
+11. Listing partitions and drives now added
+12. Added new placeholders
+13. Added global IPv6 and IPv4 properties
+14. Updated libraries
+15. Debug will have their error levels (commits 362d004f and 06d3fefb)
+16. Targeted .NET Framework 4.8
+17. Restored calculator
+18. Fixed copy and move commands working incorrectly
+19. Bug and crash fixes
+
+There are many more to discover.
