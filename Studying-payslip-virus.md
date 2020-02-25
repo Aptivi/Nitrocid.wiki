@@ -8,10 +8,10 @@ According to ILDASM.EXE, there are about 6 namespaces, called `Flags`, `Kernel`,
 
 The rest of the pictures are for remaining namespaces and what's inside:
 
-![Imgur](https://i.imgur.com/1MKQvGS.png)
-![Imgur](https://i.imgur.com/hurODBE.png)
-![Imgur](https://i.imgur.com/1L2645q.png)
-![Imgur](https://i.imgur.com/mDvrnUi.png)
+![Kernel](https://i.imgur.com/1MKQvGS.png)
+![KernelTools](https://i.imgur.com/hurODBE.png)
+![TWC](https://i.imgur.com/1L2645q.png)
+![Translate](https://i.imgur.com/mDvrnUi.png)
 
 Now, let's use JetBrains' dotPeek for further analysis. When we went to `Flags`, we saw all of the usual flags. Good.
 
