@@ -998,7 +998,7 @@ After 4 development months, we are so excited to announce that this version is r
 3. Added screensavers
 4. Added stage counter
 5. Added eyecandy on startup
-6. Removed sses and noaliases commands
+6. Removed `sses` and `noaliases` commands
 7. Added 255 color support (truecolor will be done on 0.0.9)
 8. Added beep synth
 9. Added RPC and SSH
