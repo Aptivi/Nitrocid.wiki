@@ -1,5 +1,7 @@
 ## sses command
 
+Notice: This document will be removed after documentation regeneration for 0.0.8.
+
 ### Summary
 
 Checks for SSE/SSE2/SSE3 availability.
