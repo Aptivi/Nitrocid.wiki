@@ -1,5 +1,7 @@
 ## useddeps command
 
+Notice: This document will be removed after documentation regeneration for 0.0.8.
+
 ### Summary
 
 You can get the libraries used in this program
