@@ -1,6 +1,6 @@
 ## What is the Config?
 
-The config is the configuration for your kernel that stores more kernel options that couldn't be edited in either the arguments or command-line arguments. Some commands do change the config file. KS Config Tool is suitable for editing configuration.
+The config is the configuration for your kernel that stores more kernel options that couldn't be edited in either the arguments or command-line arguments. Some commands do change the config file. [KS Config Tool](https://github.com/EoflaOE/Config-Kernel-Simulator) is suitable for editing configuration.
 
 There are many sections to make reading the config file easier. They are 6 sections. Let's see each entry and what does it do, and what values does it accept.
 
