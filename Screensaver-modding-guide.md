@@ -4,6 +4,8 @@ The screensaver is the idle process that will activate if your computer went idl
 
 The screensaver can also be customized, and we'll teach you how to make your first screensaver, to make from the simplest screensaver to legendary ones.
 
+NOTE: Documentation renewal needed.
+
 ## Basic modding (screensaver)
 
 ### How to make your own screensavers on Visual Studio 2017?
