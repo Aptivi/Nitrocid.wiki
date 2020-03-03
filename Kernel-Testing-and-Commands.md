@@ -20,6 +20,7 @@ The types of the colors, which are used to display messages colorfully, are loca
     Gray = 8
     HelpDef = 9
     HelpCmd = 10
+    Stage = 11
 ```
 ## printf
 
@@ -119,6 +120,7 @@ arb = Arabic
 chi = Chinese Simplified
 cro = Croatian
 cze = Czech
+dan = Danish
 dtc = Dutch
 eng = English
 fin = Finnish
@@ -127,15 +129,19 @@ ger = German
 ind = Hindi
 ita = Italian
 jpn = Japan
+kor = Korean
 mal = Malay
 ndo = Indonesian
+nwg = Norwegian
 pol = Polish
 ptg = Portuguese
 rmn = Romanian
+rus = Russian
 spa = Spanish
 swe = Swedish
 tky = Turkish
-uzb = Ubzek
+uzb = Uzbek
+vtn = Vietnamese
 ```
 
 ## places
@@ -172,6 +178,52 @@ Usage: `debug <Enable>`
 It lets you enable remote debugger inside the debugging core. This allows users who need to see what's going on in another computer running KS to see its debugging logs. It uses port number `3014` and can be changed.
 
 Usage: `rdebug <Enable>`
+
+## testmd5
+
+It lets you estimate the time taken to encode a specified string on milliseconds using MD5 algorithm.
+
+Usage: `testmd5 <message>`
+
+## testsha256
+
+It lets you estimate the time taken to encode a specified string on milliseconds using SHA256 algorithm.
+
+Usage: `testsha256 <message>`
+
+## testregexp
+
+It lets you test the regular expression pattern on a specific string. It prints all matches.
+
+Usage: `Usage: testregexp <pattern> <string>`
+
+## colortest
+
+It lets you test the 255 color compatibility.
+
+Usage: `colortest <index>`
+
+## soundtest
+
+It lets you play a sound that is specified. Full path needed.
+
+Usage: `soundtest <file>`
+
+## sendnot
+
+It lets you test the notification system by sending the notification with the specified title and description on a specific priority.
+
+Usage: `sendnot <Priority> <title> <desc>`
+
+## dcalend
+
+It lets you render date using different calendar types (one of Gregorian, Hijri, Persian, Saudi-Hijri, Thai-Buddhist)
+
+Usage: `dcalend <CalendType>`
+
+## listcodepages
+
+It lets you list all the available codepages installed on the system.
 
 ## help
 

@@ -81,7 +81,7 @@ The back message box screensaver tells people that the computer owner is gone, o
 ```vb
     Property Initialized As Boolean Implements ICustomSaver.Initialized
     Sub InitSaver() Implements ICustomSaver.InitSaver
-	W("Load this screensaver using ""loadsaver SORSS.m"" and ""setsaver SORSS.m""", True, "neutralText")
+	    W("Load this screensaver using ""setsaver SORSS.m""", False, True, ColTypes.Neutral)
         Initialized = True
     End Sub
 ```
@@ -125,11 +125,11 @@ The back message box screensaver tells people that the computer owner is gone, o
         Return text
     End Function
     Public Shared Sub InitializeBar(ByVal strlen As Integer)
-        W("   +-", "neutralText")
+        W("   +-", False, ColTypes.Neutral)
         For l As Integer = 0 To strlen - 1
-            W("-", "neutralText")
+            W("-", False, ColTypes.Neutral)
         Next
-        W("-+", "neutralText")
+        W("-+", False, ColTypes.Neutral)
     End Sub
     Public Shared Sub WriteMsg(ByVal TypeID As Integer, ByVal MsgID As Integer)
 	Dim BackMessages As String() = {"<OWNER> will be back soon.", "<OWNER> is busy. He will be back soon."}
@@ -145,7 +145,7 @@ The back message box screensaver tells people that the computer owner is gone, o
                 text = ParsePlaces(RudeMessages(MsgID))
         End Select
         InitializeBar(text.Length)
-        W("   | {0} |", "neutralText", text)
+        W("   | {0} |", False, ColTypes.Neutral, text)
         InitializeBar(text.Length)
     End Sub
 ```
@@ -164,7 +164,7 @@ The back message box screensaver tells people that the computer owner is gone, o
     	Public O_Random As New Random() 'Initializes the random number generator
     	Public R_Random As New Random() 'Initializes the random number generator
     	Sub InitSaver() Implements ICustomSaver.InitSaver
-            W("Set this screensaver as default using ""setsaver SORSS.m""", "neutralText")
+            W("Set this screensaver as default using ""setsaver SORSS.m""", False, ColTypes.Neutral)
             Initialized = True
     	End Sub
     	Sub PreDisplay() Implements ICustomSaver.PreDisplay
@@ -194,11 +194,11 @@ The back message box screensaver tells people that the computer owner is gone, o
             Return text
         End Function
         Public Shared Sub InitializeBar(ByVal strlen As Integer)
-            W("   +-", "neutralText")
+            W("   +-", False, ColTypes.Neutral)
             For l As Integer = 0 To strlen - 1
-            	W("-", "neutralText")
+            	W("-", False, ColTypes.Neutral)
             Next
-            W("-+", "neutralText")
+            W("-+", False, ColTypes.Neutral)
         End Sub
         Public Shared Sub WriteMsg(ByVal TypeID As Integer, ByVal MsgID As Integer)
 	        Dim BackMessages As String() = {"<OWNER> will be back soon.", "<OWNER> is busy. He will be back soon."}
@@ -214,7 +214,7 @@ The back message box screensaver tells people that the computer owner is gone, o
                     text = ParsePlaces(RudeMessages(MsgID))
             End Select
             InitializeBar(text.Length)
-            W("   | {0} |", "neutralText", text)
+            W("   | {0} |", False, ColTypes.Neutral, text)
             InitializeBar(text.Length)
     	End Sub
     End Class
@@ -285,7 +285,7 @@ Public Class ANI
 	        If Custom.CancellationPending = True Then 'This will fix the issue for the task being busy.
                 Exit For
             End If
-            W(aniset(CurrentStep), "neutralText")
+            W(aniset(CurrentStep), True, ColTypes.Neutral)
             Thread.Sleep(150)
         Next
     End Sub
@@ -387,26 +387,26 @@ Public Class Dynamic
         Check = 0 : oldCheck = 0 : ProgWent = 0
     End Sub
     Public Sub ShowStats()
-        W("{0} / 1000000 | {1}%", "neutralText", Res, FormatNumber(CStr(Res * 100 / 1000000), 1))
+        W("{0} / 1000000 | {1}%", False, ColTypes.Neutral, Res, FormatNumber(CStr(Res * 100 / 1000000), 1))
         UpdateProgressBar(Res * 100 / 1000000)
     End Sub
     Public Sub UpdateProgressBar(ByVal percent As String)
         Check = percent / 5
-        W(Check, "neutralText")
+        W(Check, False, ColTypes.Neutral)
         Console.SetCursorPosition((Console.WindowWidth / 2) - 9, (Console.WindowHeight / 2) - 3)
-        W("+--------------------+", "neutralText")
+        W("+--------------------+", False, ColTypes.Neutral)
         Console.SetCursorPosition((Console.WindowWidth / 2) - 9, (Console.WindowHeight / 2) - 2)
-        W("| ", "neutralText")
+        W("| ", False, ColTypes.Neutral)
         If Check <> oldCheck Then
             For Went As Integer = 0 To ProgWent
-                W("*", "neutralText")
+                W("*", False, ColTypes.Neutral)
             Next
             ProgWent += 1
         End If
         Console.SetCursorPosition((Console.WindowWidth / 2) + 11, (Console.WindowHeight / 2) - 2)
-        W(" |", "neutralText")
+        W(" |", False, ColTypes.Neutral)
         Console.SetCursorPosition((Console.WindowWidth / 2) - 9, (Console.WindowHeight / 2) - 1)
-        W("+--------------------+", "neutralText")
+        W("+--------------------+", False, ColTypes.Neutral)
         oldCheck = percent / 5
     End Sub
 End Class

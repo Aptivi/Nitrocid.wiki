@@ -6,12 +6,12 @@ You can run arguments on the next reboot by using the arginj command when on she
 
 You can make the prompt appear in two methods:
 
-1. By changing config option "Prompt for Arguments on Boot" to True (For more information about config, use "usermanual Configuration file for your Kernel")
+1. By changing config option `Prompt for Arguments on Boot` to True (For more information about config, see `Configuration for KS`)
 2. By running Kernel Simulator with the promptArgs cmdline argument (eg. `"Kernel Simulator.exe" promptArgs`)
 
 ## Useful arguments
 
-1. nohwprobe: Disables automatic hardware probing when booting to the kernel
+1. safe: Disables custom mods and screensavers. Can be used to check if the mods are causing trouble.
 2. quiet: Don't let the kernel say anything on boot
 3. cmdinject: Auto-run commands when you're logged in. You can separate multiple commands using a colon with spaces (Ex. cmdinject setthemes Bluespire : arginj debug)
 4. debug: Enables the diagnostic messages on the kernel to allow debugging. You can use it to send a bug report to us. It saves to a file.

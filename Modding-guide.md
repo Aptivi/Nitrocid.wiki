@@ -4,11 +4,9 @@ The mod is the source code file that loads on boot, and can add extensions to th
 
 This is useful if you want to add your own extensions to the kernel, like event handlers for the kernel.
 
-NOTE: Documentation renewal needed.
-
 ## Can I make my own screensaver?
 
-Yes, but first check out "usermanual Screensaver modding guide" manual page for instructions on how to add your screensaver.
+Yes, but first check out `Screensaver modding guide` manual page for instructions on how to add your screensaver.
 
 ## Basic modding
 
@@ -164,13 +162,13 @@ Hello World is the popular starting example for all of the programmers. These ex
         Def = ""
         Name = "HelloGuys"
         Version = "1.0"
-        W("Hello World", True, "neutralText")
+        W("Hello World", True, ColTypes.Neutral)
     End Sub
 ```
 8. Make your stop event handler by writing:
 ```vb
     Sub StopMod() Implements IScript.StopMod
-        W("Goodbye World", True, "neutralText")
+        W("Goodbye World", True, ColTypes.Neutral)
     End Sub
 ```
 9. Since we're not implementing commands nor event responders, we're going to leave these blank:
@@ -195,10 +193,10 @@ Hello World is the popular starting example for all of the programmers. These ex
             Def = ""
             Name = "HelloGuys"
             Version = "1.0"
-            W("Hello World", True, "neutralText")
+            W("Hello World", True, ColTypes.Neutral)
     	End Sub
     	Sub StopMod() Implements IScript.StopMod
-            W("Goodbye World", True, "neutralText")
+            W("Goodbye World", True, ColTypes.Neutral)
     	End Sub
     	Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
     	End Sub
@@ -222,11 +220,11 @@ Hello World is the popular starting example for all of the programmers. These ex
 			Def = "";
 			Name = "HelloGuys";
 			Version = "1.0";
-			TWC.W("Hello World", True, "neutralText");
+			TWC.W("Hello World", True, ColTypes.Neutral);
 		}
 		public void StopMod()
 		{
-			TWC.W("Goodbye World", True, "neutralText");
+			TWC.W("Goodbye World", True, ColTypes.Neutral);
 		}
 		public void PerformCmd(string args = "")
 		{
@@ -265,7 +263,7 @@ Hello World is the popular starting example for all of the programmers. These ex
 4. Make your command handler, and let it respond to the SayHello mod command:
 ```vb
     Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
-		W("Hello World", True, "neutralText")
+		W("Hello World", True, ColTypes.Neutral)
     End Sub
 ```
 5. The code should look like this in VB:
@@ -287,7 +285,7 @@ Hello World is the popular starting example for all of the programmers. These ex
     	Sub StopMod() Implements IScript.StopMod
     	End Sub
     	Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
-	    W("Hello World", True, "neutralText")
+	    W("Hello World", True, ColTypes.Neutral)
     	End Sub
     	Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
     	End Sub
@@ -315,7 +313,7 @@ Hello World is the popular starting example for all of the programmers. These ex
 		}
 		public void PerformCmd(string args = "")
 		{
-		TWC.W("Hello World", True, "neutralText");
+		TWC.W("Hello World", True, ColTypes.Neutral);
 		}
 		public void InitEvents(string ev)
 		{
@@ -331,9 +329,9 @@ Hello World is the popular starting example for all of the programmers. These ex
 ```vb
     Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
 		If (args = "HW") Then
-			W("Hello World", True, "neutralText")
+			W("Hello World", True, ColTypes.Neutral)
 		Else
-			W("Make me say Hello by running ""SayHello HW.""", True, "neutralText")
+			W("Make me say Hello by running ""SayHello HW.""", True, ColTypes.Neutral)
 		End If
     End Sub
 ```
@@ -357,9 +355,9 @@ Hello World is the popular starting example for all of the programmers. These ex
     	End Sub
     	Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
 			If (args = "HW") Then
-	    		W("Hello World", True, "neutralText")
+	    		W("Hello World", True, ColTypes.Neutral)
 			Else
-	    		W("Make me say Hello by running ""SayHello HW.""", True, "neutralText")
+	    		W("Make me say Hello by running ""SayHello HW.""", True, ColTypes.Neutral)
 			End If
         End Sub
     	Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
@@ -390,11 +388,11 @@ Hello World is the popular starting example for all of the programmers. These ex
 		{
 		if (args == "HW")
 		{
-			TWC.W("Hello World", True, "neutralText");
+			TWC.W("Hello World", True, ColTypes.Neutral);
 		}
 		else
 		{
-			TWC.W("Make me say Hello by running \"SayHello HW.\"", True, "neutralText");
+			TWC.W("Make me say Hello by running \"SayHello HW.\"", True, ColTypes.Neutral);
 		}
 		}
 		public void InitEvents(string ev)
@@ -414,15 +412,15 @@ Hello World is the popular starting example for all of the programmers. These ex
         Dim ArgCount As Integer = 1
         If splitArgs.Length > 1 Then
             If (splitArgs(0) = "Say" And splitArgs(1) = "Hello") Then
-                W("Hello World", True, "neutralText")
+                W("Hello World", True, ColTypes.Neutral)
             Else
-                W("Make me say Hello by running ""WhatDoISay Say Hello.""", True, "neutralText")
+                W("Make me say Hello by running ""WhatDoISay Say Hello.""", True, ColTypes.Neutral)
             End If
         Else
-            W("Make me say Hello by running ""WhatDoISay Say Hello.""", True, "neutralText")
+            W("Make me say Hello by running ""WhatDoISay Say Hello.""", True, ColTypes.Neutral)
         End If
         For Each arg As String In splitArgs
-            W("Argument {0}: {1}", True, "neutralText", ArgCount, splitArgs(ArgCount - 1))
+            W("Argument {0}: {1}", True, ColTypes.Neutral, ArgCount, splitArgs(ArgCount - 1))
             ArgCount += 1
         Next
     End Sub
@@ -450,15 +448,15 @@ Hello World is the popular starting example for all of the programmers. These ex
             Dim ArgCount As Integer = 1
             If splitArgs.Length > 1 Then
             	If (splitArgs(0) = "Say" And splitArgs(1) = "Hello") Then
-                    W("Hello World", True, "neutralText")
+                    W("Hello World", True, ColTypes.Neutral)
             	Else
-                    W("Make me say Hello by running ""WhatDoISay Say Hello.""", True, "neutralText")
+                    W("Make me say Hello by running ""WhatDoISay Say Hello.""", True, ColTypes.Neutral)
             	End If
             Else
-            	W("Make me say Hello by running ""WhatDoISay Say Hello.""", True, "neutralText")
+            	W("Make me say Hello by running ""WhatDoISay Say Hello.""", True, ColTypes.Neutral)
             End If
             For Each arg As String In splitArgs
-            	W("Argument {0}: {1}", True, "neutralText", ArgCount, splitArgs(ArgCount - 1))
+            	W("Argument {0}: {1}", True, ColTypes.Neutral, ArgCount, splitArgs(ArgCount - 1))
             	ArgCount += 1
             Next
         End Sub
@@ -494,20 +492,20 @@ Hello World is the popular starting example for all of the programmers. These ex
 			{
 				if (splitArgs[0] == "Say" && splitArgs[1] == "Hello")
 				{
-					TWC.W("Hello World", True, "neutralText");
+					TWC.W("Hello World", True, ColTypes.Neutral);
 				}
 				else
 				{
-					TWC.W("Make me say Hello by running \"WhatDoISay Say Hello.\"", True, "neutralText");
+					TWC.W("Make me say Hello by running \"WhatDoISay Say Hello.\"", True, ColTypes.Neutral);
 				}
 			}
 			else
 			{
-				TWC.W("Make me say Hello by running \"WhatDoISay Say Hello.\"", True, "neutralText");
+				TWC.W("Make me say Hello by running \"WhatDoISay Say Hello.\"", True, ColTypes.Neutral);
 			}
 			foreach (string arg in splitArgs)
 			{
-				TWC.W("Argument {0}: {1}", True, "neutralText", ArgCount, splitArgs[ArgCount - 1]);
+				TWC.W("Argument {0}: {1}", True, ColTypes.Neutral, ArgCount, splitArgs[ArgCount - 1]);
 				ArgCount += 1;
 			}
 		}
@@ -542,7 +540,7 @@ Hello World is the popular starting example for all of the programmers. These ex
             speeds(i) = Round((jQueryFileSize / (endTime - startTime).TotalSeconds))
         Next
         File.Delete(Environ("USERPROFILE") + "\jQuery.js")
-        W("Download speed: {0}KB/s", True, "neutralText", speeds.Average())
+        W("Download speed: {0}KB/s", True, ColTypes.Neutral, speeds.Average())
     End Sub
 ```
 4. The code should look like this in VB:
@@ -579,7 +577,7 @@ Hello World is the popular starting example for all of the programmers. These ex
             	speeds(i) = Round(jQueryFileSize / (endTime - startTime).TotalSeconds)
             Next
             File.Delete(Environ("USERPROFILE") + "\jQuery.js")
-            W("Download speed: {0}KB/s", True, "neutralText", speeds.Average())
+            W("Download speed: {0}KB/s", True, ColTypes.Neutral, speeds.Average())
     	End Sub
     	Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
     	End Sub
@@ -623,7 +621,7 @@ Hello World is the popular starting example for all of the programmers. These ex
 				speeds[i] = M.Round(jQueryFileSize / (endTime - startTime).TotalSeconds);
 			}
 			File.Delete(System.Environment.GetEnvironmentVariable("USERPROFILE") + "\\jQuery.js");
-			TWC.W("Download speed: {0}KB/s", True, "neutralText", speeds.Average());
+			TWC.W("Download speed: {0}KB/s", True, ColTypes.Neutral, speeds.Average());
 		}
 		public void InitEvents(string ev)
 		{
