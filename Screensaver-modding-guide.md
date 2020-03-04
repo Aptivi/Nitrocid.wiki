@@ -23,7 +23,9 @@ NOTE: Documentation renewal needed.
     2) When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.TextWriterColor`
 6. Define properties for mod information by putting below the Implements IScript:
 ```vb
-    Property Initialized As Boolean Implements ICustomSaver.Initialized
+    Public Property Initialized As Boolean Implements ICustomSaver.Initialized
+    Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
+    Public Property SaverName As String Implements ICustomSaver.SaverName
 ```
 7. Make your init screensaver sub named InitSaver() that implements the ICustomSaver.InitSaver, by writing:
 ```vb
@@ -79,9 +81,12 @@ The back message box screensaver tells people that the computer owner is gone, o
 6. You should get errors saying that these subs should be created.
 7. Make your start screensaver event handler by writing:
 ```vb
-    Property Initialized As Boolean Implements ICustomSaver.Initialized
+    Public Property Initialized As Boolean Implements ICustomSaver.Initialized
+    Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
+    Public Property SaverName As String Implements ICustomSaver.SaverName
     Sub InitSaver() Implements ICustomSaver.InitSaver
-	    W("Load this screensaver using ""setsaver SORSS.m""", False, True, ColTypes.Neutral)
+	    W("Load this screensaver using ""setsaver SORSS""", False, True, ColTypes.Neutral)
+        SaverName = "SORSS"
         Initialized = True
     End Sub
 ```
@@ -158,13 +163,16 @@ The back message box screensaver tells people that the computer owner is gone, o
     Imports KS.Login
     Public Class SoonOvernightRude
     	Implements ICustomSaver
-    	Property Initialized As Boolean Implements ICustomSaver.Initialized
+    	Public Property Initialized As Boolean Implements ICustomSaver.Initialized
+        Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
+        Public Property SaverName As String Implements ICustomSaver.SaverName
     	Public SOR_Random As New Random() 'Initializes the random number generator
     	Public S_Random As New Random() 'Initializes the random number generator
     	Public O_Random As New Random() 'Initializes the random number generator
     	Public R_Random As New Random() 'Initializes the random number generator
     	Sub InitSaver() Implements ICustomSaver.InitSaver
-            W("Set this screensaver as default using ""setsaver SORSS.m""", False, ColTypes.Neutral)
+            W("Set this screensaver as default using ""setsaver SORSS""", False, ColTypes.Neutral)
+            SaverName = "SORSS"
             Initialized = True
     	End Sub
     	Sub PreDisplay() Implements ICustomSaver.PreDisplay
@@ -233,7 +241,10 @@ The back message box screensaver tells people that the computer owner is gone, o
 3. Write these below the Implements ICustomSaver:
 ```vb
     Public Property Initialized As Boolean Implements ICustomSaver.Initialized
+    Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
+    Public Property SaverName As String Implements ICustomSaver.SaverName
     Public Sub InitSaver() Implements ICustomSaver.InitSaver
+        SaverName = "Blank"
         Initialized = True
     End Sub
     Public Sub PreDisplay() Implements ICustomSaver.PreDisplay
@@ -249,7 +260,10 @@ The back message box screensaver tells people that the computer owner is gone, o
     Public Class Blank
     	Implements ICustomSaver
     	Public Property Initialized As Boolean Implements ICustomSaver.Initialized
+        Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
+        Public Property SaverName As String Implements ICustomSaver.SaverName
     	Public Sub InitSaver() Implements ICustomSaver.InitSaver
+            SaverName = "Blank"
             Initialized = True
     	End Sub
     	Public Sub PreDisplay() Implements ICustomSaver.PreDisplay
@@ -273,8 +287,11 @@ Imports KS.Screensaver
 Public Class ANI
     Implements ICustomSaver
     Public Property Initialized As Boolean Implements ICustomSaver.Initialized
+    Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
+    Public Property SaverName As String Implements ICustomSaver.SaverName
     Public CurrentStep As Integer
     Public Sub InitSaver() Implements ICustomSaver.InitSaver
+        SaverName = "ANI"
         Initialized = True
     End Sub
     Public Sub PreDisplay() Implements ICustomSaver.PreDisplay
@@ -366,11 +383,14 @@ Imports KS.Screensaver
 Public Class Dynamic
     Implements ICustomSaver
     Public Property Initialized As Boolean Implements ICustomSaver.Initialized
+    Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
+    Public Property SaverName As String Implements ICustomSaver.SaverName
     Public Res As Integer
     Public ProgWent As Integer
     Public Check As Integer
     Public oldCheck As Integer
     Public Sub InitSaver() Implements ICustomSaver.InitSaver
+        SaverName = "Dynamic"
         Initialized = True
     End Sub
     Public Sub PreDisplay() Implements ICustomSaver.PreDisplay
@@ -413,4 +433,4 @@ End Class
 ```
 ## More examples
 
-If you want to check out more examples, feel free to check them out in the KSModExamples respository on Screensavers folder in GitHub.
+If you want to check out more examples, feel free to check them out in the KSModExamples respository on Screensavers folder in GitHub (not ready yet)
