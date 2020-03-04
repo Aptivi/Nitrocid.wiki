@@ -19,10 +19,3 @@ You can use this command if you need to inject arguments while on the kernel. Yo
 * arginj debug: Turn on debug mode at the next reboot
 * arginj nohwprobe: Turn off hardware probing at the next reboot
 * arginj quiet nohwprobe: Turn off kernel messages and hardware probing at the next reboot
--BODY END-
-
--COLOR CONFIGURATION-
-arginj [Arguments separated by spaces]=>Green
-arginj debug:=>Yellow
-arginj nohwprobe:=>Yellow
-arginj quiet nohwprobe:=>Yellow

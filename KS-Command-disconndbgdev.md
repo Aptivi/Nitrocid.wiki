@@ -10,7 +10,7 @@ This command allows you to disconnect debug devices that are no longer needed. T
 
 ### Command usage
 
-* disconndbgdev <ipAddress>
+* disconndbgdev (ipAddress)
 
 ### Examples
 

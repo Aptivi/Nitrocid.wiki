@@ -10,7 +10,7 @@ The system language can be changed either by manually editing configuration file
 
 ### Command usage
 
-* chlang <language>
+* chlang (language)
 
 ### Examples
 
