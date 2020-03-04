@@ -9,17 +9,17 @@ Let's see how they are formed.
 The file could be any extension that are interpreted as text files (txt files). First off, it should start with the abovementioned signature.
 
 Now, after pressing ENTER, you can make your own chapters, synths, etc. However, the below format should be used in the example below:
-
-`<freq>, <ms>`
-`323, 64`
-`323, 750`
-`424, 87`
-
+```
+<freq>, <ms>
+323, 64
+323, 750
+424, 87
+```
 The comments may also be added to the beep synth files to represent chapters, verses, etc. However, it doesn't support in-line comments yet. They are written in this format:
-
-`-<message>`
-`- <message>`
-
+```
+-<message>
+- <message>
+```
 An example of a sane synth file that has two chapters:
 ```
 KS-BSynth
