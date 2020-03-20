@@ -19,3 +19,7 @@ We have fears of hard drives thrashing, especially the SSDs where they have read
 * Increases the lifespan of both hard drives and SSDs
 
 It will be removed in the next version.
+
+## Removal history
+
+* Removed filesystem parsing according to this commit [a9fc2de6](https://github.com/EoflaOE/Kernel-Simulator/commit/a9fc2de6cfa79c4580331fa5bea5c7e5ad9326fe)

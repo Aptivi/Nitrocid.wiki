@@ -1024,3 +1024,8 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 3. Now, the `ftp` command no longer reports an error if you have appended `ftp://` or `ftps://` before the IP address or hostname, for ex. `ftp://ftp.us.debian.org`
 4. Added `rexec` arguments to command help
 5. Updated `setcolors` and `setsaver` help commands to their latest versions
+
+## KS 0.0.8.5
+
+1. Updated libraries
+2. Removed filesystem structure parsing
