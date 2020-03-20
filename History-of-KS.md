@@ -1030,3 +1030,4 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 1. Updated libraries
 2. Removed filesystem structure parsing
 3. Permanent list of usernames and passwords
+4. Now, "Command defined by" part will update everytime a user wants to change language
