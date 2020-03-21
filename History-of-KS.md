@@ -1031,3 +1031,4 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 2. Removed filesystem structure parsing
 3. Permanent list of usernames and passwords
 4. Now, "Command defined by" part will update everytime a user wants to change language
+5. Fixed CPU usage being high at all times; the Notifications will be listened to every 10 milliseconds instead of instantly
