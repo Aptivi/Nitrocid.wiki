@@ -1032,3 +1032,4 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 3. Permanent list of usernames and passwords
 4. Now, "Command defined by" part will update everytime a user wants to change language
 5. Fixed CPU usage being high at all times; the Notifications will be listened to every 10 milliseconds instead of instantly
+6. Added 24-bit true color testing test command. Use `testtruecolor <R;G;B>` to test, implying that R, G, and B isn't greater than 255 or less than 0.
