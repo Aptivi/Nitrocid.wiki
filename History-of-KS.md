@@ -1035,3 +1035,4 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 6. Added 24-bit true color testing test command. Use `testtruecolor <R;G;B>` to test, implying that R, G, and B isn't greater than 255 or less than 0.
 7. You can see passwords as stars
 8. Added Bengali and Punjabi languages
+9. Added `args` cmdline argument in case config can't be used
