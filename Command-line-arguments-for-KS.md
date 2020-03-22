@@ -13,6 +13,7 @@ choco install ks
 1. testMod: Checks the integrity of the mod by compiling then exits.
 1. testInteractive: Opens the test interactive shell.
 1. debug: Alternative way to turn on kernel debugging.
+1. args: Makes the kernel prompt the user to write arguments on boot.
 
 ### Arguments for CI environments
 
