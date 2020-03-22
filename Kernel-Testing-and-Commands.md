@@ -185,6 +185,12 @@ It lets you estimate the time taken to encode a specified string on milliseconds
 
 Usage: `testmd5 <message>`
 
+## testsha1
+
+It lets you estimate the time taken to encode a specified string on milliseconds using SHA1 algorithm.
+
+Usage: `testsha1 <message>`
+
 ## testsha256
 
 It lets you estimate the time taken to encode a specified string on milliseconds using SHA256 algorithm.
@@ -202,6 +208,12 @@ Usage: `Usage: testregexp <pattern> <string>`
 It lets you test the 255 color compatibility.
 
 Usage: `colortest <index>`
+
+## colortruetest
+
+It lets you test the 24-bit color compatibility, assuming that R, G, and B aren't less than 0 or greater than 255.
+
+Usage: `colortruetest <R;G;B>`
 
 ## soundtest
 
