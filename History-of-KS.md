@@ -1039,3 +1039,4 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 10. Made `search` show line number on every match
 11. Added forgotten `search` help command.
 12. Added SHA1 algorithm to `sumfile` and test shell
+13. Added `sumfiles` command

@@ -12,4 +12,10 @@ WARNING: There is no file system syncing because the current kernel version does
 
 ### Command usage
 
-* reboot
+* reboot [safe/computerIP]
+
+### Examples
+
+* reboot: Initiates a normal reboot locally
+* reboot safe: Initiates a reboot to safe mode locally
+* reboot 192.168.1.101: Initiates a reboot on 192.168.1.101, assuming that the target is running KS.
