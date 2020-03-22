@@ -10,7 +10,7 @@ Calculating the hash sum of files is important, because it lets users verify if 
 
 ### Command usage
 
-* sumfile (MD5/SHA256) (file)
+* sumfile (MD5/SHA1/SHA256) (file)
 
 ### Examples
 
