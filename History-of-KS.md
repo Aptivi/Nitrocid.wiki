@@ -54,7 +54,7 @@ Some commands has their own aliases, and some commands report "This kernel is no
 
 Seems that both (1) and (3) newlines are completely unnecessary. Also, the output of "lsdrivers" is somehow colored white when this version of kernel isn't supposed to have colors on outputs.
 
-Also, it has these 2 screensavers, Disco, and BW Disco (future-eyes-destroyer)
+Also, it has these 2 screensavers, Disco, and BW Disco `future-eyes-destroyer`
 
 As soon as you run Disco, it will show the amazing disco effect, but it has a bug when you exit when the BG color is other than black that when you press ENTER, the BG color stays and prints the shell prompt then clears the BG color without clearing the screen, and when you type in commands, it has a black box around the written characters. Same thing as the output. When you reboot, everything will be fine.
 
