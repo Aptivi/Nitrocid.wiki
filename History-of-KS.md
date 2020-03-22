@@ -6,7 +6,7 @@ We wrote the kernel booting procedure, log-in, and the shell which includes comm
 
 ## KS 0.0.1
 
-In the release of 0.0.1, it originally included the prober and their codes are in the Kernel.vb codefile, but that seemed irrelevant and disorganizational.
+In the release of 0.0.1, it originally included the prober and their codes are in the `Kernel.vb` codefile, but that seemed irrelevant and messy.
 
 It also included the original log-in and shell, but it seems that on the booting procedure, it has generated the following output on our spare Windows 10 laptop (tried now):
 
