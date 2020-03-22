@@ -60,7 +60,8 @@
 1. speak: Speaks anything. Currently broken on Windows.
 1. spellbee: Plays the spelling bee game
 1. sshell: Opens the SSH connection. Press ESC to disconnect when in session.
-1. sumfile: Calculates the MD5 or SHA256 sum of a specific file.
+1. sumfile: Calculates the MD5, SHA1, or SHA256 sum of a specific file.
+1. sumfiles: Calculates the MD5, SHA1, or SHA256 sums of the files in the specified directory.
 1. sysinfo: You can show your system information, as well as the kernel settings.
 1. usermanual: Opens https://github.com/EoflaOE/Kernel-Simulator/wiki
 
