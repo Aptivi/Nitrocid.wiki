@@ -1049,3 +1049,4 @@ This release is probably the smallest major release because we have time constra
 2. Added IMAP Shell
 3. Fixed kernel crash if remote debugger failed to start
 4. Added Slovak language
+5. Added comment for `Languages` in config
