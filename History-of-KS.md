@@ -1050,3 +1050,8 @@ This release is probably the smallest major release because we have time constra
 3. Fixed kernel crash if remote debugger failed to start
 4. Added Slovak language
 5. Added comment for `Languages` in config
+
+## KS 0.0.9.1
+
+1. Fixed `list` command crash if no page number is specified
+2. Updated FluentFTP
