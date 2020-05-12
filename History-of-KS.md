@@ -1050,17 +1050,3 @@ This release is probably the smallest major release because we have time constra
 3. Fixed kernel crash if remote debugger failed to start
 4. Added Slovak language
 5. Added comment for `Languages` in config
-
-## KS 0.0.9.1
-
-1. Updated FluentFTP
-2. Fixed `list` crashing if no page number is specified
-
-## KS 0.0.10
-
-1. Updated libraries
-2. Fixed mods not being able to access the Encryption class
-3. Simplified encryption code for mods
-4. Improved list of filesystems
-5. Fixed FTP crash when faced with multiple profiles
-6. Now FTP addresses starting with `ftpes://` will also be accepted
