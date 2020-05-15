@@ -1067,3 +1067,4 @@ This release is probably the smallest major release because we have time constra
 7. Made FTP profile listing more clear
 8. Now the IMAP client will tell you if there's an attachment when reading
 9. Fixed misleading message when reading the first message
+10. Added scripting
