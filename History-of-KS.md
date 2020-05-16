@@ -1068,3 +1068,6 @@ This release is probably the smallest major release because we have time constra
 8. Now the IMAP client will tell you if there's an attachment when reading
 9. Fixed misleading message when reading the first message
 10. Added scripting
+11. Fixed IMAP shell crash when idle
+12. Now error messages have their own color
+13. Restored `echo`, `beep`, and `choice` commands from 0.0.1 for script implementation
