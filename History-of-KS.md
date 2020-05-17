@@ -1074,3 +1074,4 @@ This release is probably the smallest major release because we have time constra
 14. Added `input` command
 15. Now IMAP client shows newest messages first
 16. Fixed unexpected kernel crash when the IMAP shell crashed
+17. Added debugging messages in IMAP shell
