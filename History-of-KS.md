@@ -1072,3 +1072,5 @@ This release is probably the smallest major release because we have time constra
 12. Now error messages have their own color
 13. Restored `echo`, `beep`, and `choice` commands from 0.0.1 for script implementation
 14. Added `input` command
+15. Now IMAP client shows newest messages first
+16. Fixed unexpected kernel crash when the IMAP shell crashed
