@@ -65,4 +65,13 @@
 1. sysinfo: You can show your system information, as well as the kernel settings.
 1. usermanual: Opens https://github.com/EoflaOE/Kernel-Simulator/wiki
 
+## Scripting commands
+
+These commands can be used in shell and in scripting, though it works better in scripting.
+
+1. beep: Makes your PC speaker beep in specified n Hz in n ms.
+1. choice: Makes user choices
+1. echo: Prints written strings
+1. input: Makes user input
+
 For more information about every command, see the right pane.
