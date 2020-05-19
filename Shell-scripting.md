@@ -15,3 +15,16 @@ It doesn't support making functions yet, but it will support it in the near futu
 
 ## Scripting format
 
+Any normal command that you would normally execute in the shell of Kernel Simulator can be written in the file as if you're writing a command. It supports the arguments. It can be written like below:
+
+```
+echo Hello World!
+```
+
+However, if you need to comment on something, it should be written in the newline as in the below form:
+
+```
+# A script that prints "Hello World"
+```
+
+Also, every line that starts with the space or with the `#` is considered as a comment, and they will not be executed as commands.
