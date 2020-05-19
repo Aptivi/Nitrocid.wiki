@@ -1078,3 +1078,4 @@ This release is probably the smallest major release because we have time constra
 18. Added other folder support to IMAP client
 19. Added code documentation for modders and devs using Visual Studio
 20. Added usage commands support for FTP
+21. Added new events for mods
