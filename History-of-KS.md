@@ -1079,3 +1079,7 @@ This release is probably the smallest major release because we have time constra
 19. Added code documentation for modders and devs using Visual Studio
 20. Added usage commands support for FTP
 21. Added new events for mods
+
+## KS 0.0.10.1
+
+1. Fixed OutOfMemory exception hashing large files
