@@ -48,17 +48,17 @@ NOTE: Documentation renewal needed.
     End Sub
 ```
 11. You can make your subs anywhere on the class, but if:
-    1) they're on the different class, press Enter on End Class and make a public new class that stores new subs:
+   i) they're on the different class, press Enter on End Class and make a public new class that stores new subs:
 ```vb
        Public Class AnotherClass
 	       'Your definitions below, and so your subs, functions, interfaces, etc.
        End Class
 ```
-    2) they're trying to re-initialize the screensaver by re-calling InitSaver(), Try so on your test environment first, then the Production environment if that worked properly.
-    And the following conditions should be met:
-    1) They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
-    2) They shouldn't try to cause errors with the kernel.
-    3) Put your sub call on one of the three subs that implements the ICustomSaver interface. Ex. If you're going to make a sub that's going to be called on screensaver display, place your sub call on the ScrnSaver() sub, and then your code on your sub.
+   ii) they're trying to re-initialize the screensaver by re-calling InitSaver(), Try so on your test environment first, then the Production environment if that worked properly.
+   * And the following conditions should be met:
+   i) They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
+   ii) They shouldn't try to cause errors with the kernel.
+   iii) Put your sub call on one of the three subs that implements the ICustomSaver interface. Ex. If you're going to make a sub that's going to be called on screensaver display, place your sub call on the ScrnSaver() sub, and then your code on your sub.
 12. Run the build. When the build is successful, ignore the dialog box that appears.
 13. Run your Kernel Simulator you've just referenced to in your project, and load, set default, and lock your screen and your screensaver is there.
 

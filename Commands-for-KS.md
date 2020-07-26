@@ -3,6 +3,7 @@
 1. adduser: You can add the user's name whenever you need, with the password if required. However, passwords are required to ensure security. Currently, it has an argument of `adduser <username> <password>.`
 1. alias: You can manage your aliases to commands so you don't have to type long commands, using `alias <add/rem> <aliasName> <Command>.`
 1. arginj: You can inject arguments into the kernel so that when you reboot, the arguments that are injected will be run. It has an argument of `arginj <arguments>.`
+4. blockdbgdev: You can block an IP address of a debug device to prevent it from entering remote debug until it's unblocked. Usage: `blockdbgdev <address>`
 1. cdbglog: You can clear debug log, resetting the size to 0
 1. chhostname: You can change your hostname of your kernel to personalize things. It has an argument of `chhostname <AnyHostName>.`
 1. chlang: Changes your language
@@ -24,6 +25,7 @@
 1. reloadmods: Reloads all the kernel modifications
 1. rexec: Remotely executes a command in another kernel instance (other PC)
 1. setsaver: You can set your screensaver of your choice or your customized one as the default one, and if you plan to use customized screensavers, you should name your extension as `<ScreensaverName>SS.m` to be recognized as a screensaver, not as an extension. It has the argument of `setsaver <<ScreensaverName>SS.m/matrix/disco/disco255/colorMix/colorMix255/glitterMatrix/lines/glitterColor/aptErrorSim/hackUserFromAD>.`
+26. unblockdbgdev: You can unblock an IP address so it can enter remote debug again. Usage: `unblockdbgdev <address>`
 1. update: Checks for updates, and if it found one, it tells you.
 
 ## Normal user commands
@@ -35,6 +37,7 @@
 1. calc: It's back! The Calculator calculates the formulas like `4 / 2`.
 1. copy: Copies the source file to the destination
 1. dismissnotif: Dismisses a specific notification.
+8. edit: Opens the text editor shell to an existing text file using `read <textfile>`.
 1. ftp: You can transfer files from/to an FTP server, and interact with the servers.
 1. get: Downloads a file from the specified URL.
 1. list: You can list your current working directory, or list another directory using `list [Directory].`
@@ -43,6 +46,7 @@
 1. logout: You can log off your account when you're finished working.
 1. mathbee: Starts the mathematical bee game
 1. md: You can make your directory on the root directory, using `md <anything>.`
+17. mkfile: You can create your file under any name using `mkfile <anyfile>`
 1. move: Moves the source file to the destination
 1. rd: You can remove your made directory using `rd <anything>.`
 1. read: You can see what's inside a file by `read <file>,` much like `cat <path/to/file>.`
@@ -57,7 +61,6 @@
 1. showtdzone: You can show the time and date of the timezone, or you can show all of the dates and times of the timezones in the current time and date using `showtdzone <zone>` or `showtdzone all`
 1. showmal: You can show your changes to the Message of the Day After Login
 1. shutdown: You can shut down your computer (The kernel, not the actual PC)
-1. speak: Speaks anything. Currently broken on Windows.
 1. spellbee: Plays the spelling bee game
 1. sshell: Opens the SSH connection. Press ESC to disconnect when in session.
 1. sumfile: Calculates the MD5, SHA1, or SHA256 sum of a specific file.

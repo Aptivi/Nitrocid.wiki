@@ -215,12 +215,6 @@ It lets you test the 24-bit color compatibility, assuming that R, G, and B aren'
 
 Usage: `colortruetest <R;G;B>`
 
-## soundtest
-
-It lets you play a sound that is specified. Full path needed.
-
-Usage: `soundtest <file>`
-
 ## sendnot
 
 It lets you test the notification system by sending the notification with the specified title and description on a specific priority.

@@ -72,13 +72,14 @@ Yes, but first check out `Screensaver modding guide` manual page for instruction
         'Your code below
     End Sub
 ```
-23. 1) If you're making your command in your mod, write the response code below:
+23. Make a command handler, which can be one of the following forms:
+   i) If you're making your command in your mod, write the response code below:
 ```vb
        Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
 	       'Your code below
        End Sub
 ```
-    2) If you're making your command which handles arguments, write the response code below:
+   ii) If you're making your command which handles arguments, write the response code below:
 ```vb
        Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
 	       If (args = "YourArgHere") Then 'Replace YourArgsHere with your argument set
@@ -86,7 +87,7 @@ Yes, but first check out `Screensaver modding guide` manual page for instruction
            End If
        End Sub
 ```
-    3) If you're making your command which handles subsequent arguments, write the response code below:
+   iii) If you're making your command which handles subsequent arguments, write the response code below:
 ```vb
        Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
 	   Dim splitArgs As String() = args.Split({" "c})
@@ -101,7 +102,8 @@ Yes, but first check out `Screensaver modding guide` manual page for instruction
            End If
        End Sub
 ```
-24. 1) If you're making your event handler which handles what happened in the kernel, write the handle code below:
+24. Make an event handler code for your mod, which can be one of the following:
+   i) If you're making your event handler which handles what happened in the kernel, write the handle code below:
 ```vb
        Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
            If (ev = "EventName") Then 'Replace EventName with events that is found on "usermanual Events for Mod Developers" command
@@ -109,7 +111,7 @@ Yes, but first check out `Screensaver modding guide` manual page for instruction
 	       End If
        End Sub
 ```
-    2) If you're handling multiple events, write the handle code below:
+   ii) If you're handling multiple events, write the handle code below:
 ```vb
        Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
            If (ev = "EventName") Then 'Replace EventName with events that is found on "usermanual Events for Mod Developers" command
@@ -119,21 +121,21 @@ Yes, but first check out `Screensaver modding guide` manual page for instruction
 	       End If
        End Sub
 ```
-    3) IMPORTANT NOTICE! Never try to use infinite loops in handlers unless you're making infinite loops that exits if the specified condition is met, or in the test environment. That will lock the kernel up.
+   iii) IMPORTANT NOTICE! Never try to use infinite loops in handlers unless you're making infinite loops that exits if the specified condition is met, or in the test environment. That will lock the kernel up.
 25. You can make your subs anywhere on the class, but if:
-    1) they're on the different class, press Enter on End Class and make a public new class that stores new subs:
+   i) they're on the different class, press Enter on End Class and make a public new class that stores new subs:
 ```vb
        Public Class AnotherClass
 	       'Your definitions below, and so your subs, functions, interfaces, etc.
        End Class
 ```
-    2) they're trying to re-initialize the mod by re-calling StartMod(), Try so on your test environment first, then the Production environment if that worked properly.
-    And the following conditions should be met:
-    1) They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
-    2) They shouldn't try to cause errors with the kernel.
-    3) If you're an exploiter and are making the exploit code for the kernel, do so on your test environment first then the production environment, then make your CVE report so we get attention and fix that quickly.
-    4) If your mod is going to extend the kernel, place your extension codes on separate subs
-    5) Put your sub call on one of the four subs that implements the IScript interface. Ex. If you're going to make a sub that's going to be called on mod start, place your sub call on the StartMod() sub, and then your code on your sub.
+   ii) they're trying to re-initialize the mod by re-calling StartMod(), Try so on your test environment first, then the Production environment if that worked properly.
+    * And the following conditions should be met:
+   i) They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
+   ii) They shouldn't try to cause errors with the kernel.
+   iii) If you're an exploiter and are making the exploit code for the kernel, do so on your test environment first then the production environment, then make your CVE report so we get attention and fix that quickly.
+   iv) If your mod is going to extend the kernel, place your extension codes on separate subs
+   v) Put your sub call on one of the four subs that implements the IScript interface. Ex. If you're going to make a sub that's going to be called on mod start, place your sub call on the StartMod() sub, and then your code on your sub.
 26. Run the build. When the build is successful, ignore the dialog box that appears.
 27. Run your Kernel Simulator you've just referenced to in your project.
 

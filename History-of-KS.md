@@ -1083,3 +1083,46 @@ This release is probably the smallest major release because we have time constra
 ## KS 0.0.10.1
 
 1. Fixed OutOfMemory exception hashing large files
+
+## Truth about sound libraries
+
+Several releases ago, we have released `speak` and `soundtest` commands using NAudio as the library to handle sounds. It has worked fine in our test environment that's running Windows. We have assumed that everything is fine, until we've done the following:
+
+Testing these commands for Linux compatibility
+
+Apparently, because NAudio is only for Windows for its core functions such as playing audio, it doesn't work for Linux because it tries to locate mfplat.dll which is non-existent for non-Windows systems.
+
+So, we've changed the library that handles sound to VLC in 0.0.8, and it appears to work normally in Windows until it's time to test its compatibility on Linux systems. It has proven that it only worked on one command, `soundtest`, and didn't work on the other, `speak`. We didn't know the reason behind this error until we've found out that a console app, which is part of Linux's VLC, can play sounds, so we've used that and tested it, and it worked fine.
+
+However, when we went to test it on Windows systems whilst developing 0.0.11, it stopped working on the `speak` command. Because there is an instability while the core tries to load the native library for Windows systems, which causes the `You haven't installed the package which provides the native library...` error message to appear, even when installed. We've double-checked that we have that native library for Windows systems.
+
+Today, we didn't believe that both commands can be stable, so we've decided to shutdown those commands as part of the 0.0.11 changes, which resulted in us not having to ship two types of binary packages: Full, and Isolated. We're back to one type: Full! Just before the 0.0.8 packaging method!
+
+As a result, the build times are faster and doesn't use too much I/O during the build, because of NuGet packaging task during it.
+
+## KS 0.0.11.0
+
+According to the changelogs that README.md provides, this is what is changed:
+
+1. Added command cancellation when CTRL+C is pressed implementation
+2. Added `shutdown` command to test shell
+3. Made `exit` exit the test shell and start the kernel
+4. Implemented Speed Dial for FTP shell for faster connection
+5. Fixed FTPS using wrong encryption type
+6. Added simple send message to mail client (IMAP shell changed to mail shell)
+7. Fixed port parsing in mail shell
+8. Made screensaver timeouts customizable
+9. Added `mkfile` and `edit` commands
+10. Added basic text editor
+11. Removed `speak` command and `soundtest` test command due to instabilities on sound library
+12. Removed demo account creation
+13. Permission management for mods is now easier to use
+14. Fixed `read` command not working with spaced filenames
+15. Fixed invalid `Not enough arguments` message when providing more than enough arguments in some commands
+16. Fixed `chusrname` not changing username permanently
+17. Now in mail shell when you don't provide enough arguments it will automatically open a help page for the specified command
+18. Now remote debugging user messages reflects the current kernel language used
+19. Added temporary blocking/unblocking IP addresses for remote debugger (will be permanent in 0.0.12)
+20. Fixed notifications showing when dismissing them
+21. Added Serbian language
+22. Added console output redirection support for main shell commands
