@@ -1126,3 +1126,10 @@ According to the changelogs that README.md provides, this is what is changed:
 20. Fixed notifications showing when dismissing them
 21. Added Serbian language
 22. Added console output redirection support for main shell commands
+
+## KS 0.0.11.1
+
+We can't support terrorism, so we've removed Turkish language as part of the changes.
+
+1. Fixed messup on console output redirection
+2. Added notification when config fails to be read
