@@ -102,13 +102,13 @@ Although it has the same shutdown/restart delaying bug and the no newline after 
 
 1. The "login:" prompt has changed to "Username:" for easier understanding
 2. There is a kernel argument system, and they're "motd, nohwprobe, chkn=1, preadduser, hostname, and quiet." Let's see what do each argument do:
-   2a. motd: It tells you to write your message. (It worked)
-   2b. nohwprobe: It tells the kernel not to detect the hardware. (It worked)
-   2c. chkn=1: It checks for connectivity, but asks for address first. (It worked)
-   2d. preadduser: It adds user right on startup. (It worked)
-   2e. hostname: It changes your hostname temporarily. (It worked)
-   2f. quiet: It makes the kernel silent. (It worked)
-   But there is a bug that when you try to execute arguments after rebooting the kernel which also has arguments executed, it will crash.
+   * motd: It tells you to write your message. (It worked)
+   * nohwprobe: It tells the kernel not to detect the hardware. (It worked)
+   * chkn=1: It checks for connectivity, but asks for address first. (It worked)
+   * preadduser: It adds user right on startup. (It worked)
+   * hostname: It changes your hostname temporarily. (It worked)
+   * quiet: It makes the kernel silent. (It worked)
+   * But there is a bug that when you try to execute arguments after rebooting the kernel which also has arguments executed, it will crash.
 3. Everything is colored now.
 4. Fixed unnecessary newlines between the output
 5. chpwd, hwprobe, lsnet, lsnettree, ping, showtd and sysinfo are added
@@ -171,9 +171,9 @@ The big release was scheduled to release in May 20, 2018, which is 3 days before
 In anyway, in the exact form:
 
 1. In Login.vb, the management subs were moved into UserManagement.vb, leading to only these subs remaining:
-   1a. Sub LoginPrompt()
-   1b. Sub showPasswordPrompt(ByVal usernamerequested As String)
-   1c. Sub signIn(ByVal signedInUser As String)
+   * Sub LoginPrompt()
+   * Sub showPasswordPrompt(ByVal usernamerequested As String)
+   * Sub signIn(ByVal signedInUser As String)
 2. Added the "(Admins Only)" flag on chusrname, editperm, and rmuser
 3. Added the restricted command array
 4. Every command that starts with the space is considered as a comment
@@ -194,8 +194,8 @@ In the exact form:
    System.Console.ResetColor()
    ```
 4. Added the real command-line arguments (Running CMD on the KS root folder and running the executable file with arguments like "KS.exe createConf")
-   4a. createConf: Makes the kernel create the config file then exit
-   4b. promptArgs: Forces the kernel to prompt you for arguments
+   * createConf: Makes the kernel create the config file then exit
+   * promptArgs: Forces the kernel to prompt you for arguments
 5. Added themes
 6. Added error handler for setting permission
 7. Converted all error handlers to Try...Catch
@@ -280,12 +280,14 @@ We set up VB2010 as appropriate.
 
 We are faced into another problem. When we turn on the PC, the BIOS hangs on "Detecting Secondary Master Drive..." message for few minutes, then returns undetected, resulting in the message that says (Not exact message):
 
-(1) Checking for Boot Record on CD-ROM... Not Found
-(2)
-(3) Boot Failure
-(4) Insert the BOOT diskette into drive A:
-(5) or insert the system disk into the disk.
-(6) Press any key when ready.
+```
+Checking for Boot Record on CD-ROM... Not Found
+
+Boot Failure
+Insert the BOOT diskette into drive A:
+or insert the system disk into the disk.
+Press any key when ready.
+```
 
 ## 8/??/2018
 
