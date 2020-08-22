@@ -4,29 +4,23 @@ Before the release of 0.0.1, we are working on the PowerPoint OS collection almo
 
 We wrote the kernel booting procedure, log-in, and the shell which includes commands. When we finished, we have initialized our Git repository sitting around the EoflaOE account on GitHub as our coding management system, because it isn't right to release the GNU GPL software WITHOUT the source code.
 
-## KS 0.0.1
+## KS 0.0.1 (2/22/2018)
 
 In the release of 0.0.1, it originally included the prober and their codes are in the `Kernel.vb` codefile, but that seemed irrelevant and messy.
 
 It also included the original log-in and shell, but it seems that on the booting procedure, it has generated the following output on our spare Windows 10 laptop (tried now):
 
-`(1) usrmgr: System Usernames: root useradd created.`
-
-`(2) usrmgr: User root has been successfully loaded.`
-
-`(3) usrmgr: User useradd has been successfully loaded.`
-
-`(4) usrmgr: demo not found. Creating...`
-
-`(5) usrmgr: Username demo created.`
-
-`(6) usrmgr: User root has been successfully loaded.`
-
-`(7) usrmgr: User useradd has been successfully loaded.`
-
-`(8) usrmgr: User demo has been successfully loaded.`
-
-`(9) usrmgr: User demo has been successfully loaded.`
+```
+(1) usrmgr: System Usernames: root useradd created.
+(2) usrmgr: User root has been successfully loaded.
+(3) usrmgr: User useradd has been successfully loaded.
+(4) usrmgr: demo not found. Creating...
+(5) usrmgr: Username demo created.
+(6) usrmgr: User root has been successfully loaded.
+(7) usrmgr: User useradd has been successfully loaded.
+(8) usrmgr: User demo has been successfully loaded.
+(9) usrmgr: User demo has been successfully loaded.
+```
 
 On (1), it told us that these administrators, root, and useradd (test account with admin rights), has been created but not yet initialized.
 
@@ -36,23 +30,23 @@ On (4-5), the test account has been created according to the manager and to the 
 
 On (6-9), the two admins has been loaded twice, like it said on (2-3) (bug), and on (8-9), the test account loaded TWICE, not once. It's a bug.
 
-Also, it has made 2 unnecessary newlines between (9) and "Welcome to Kernel!"
+Also, it has made 2 unnecessary newlines between (9) and `Welcome to Kernel!`
 
-The "Username:" prompt is "login:", meaning that it's difficult for users that hasn't used Linux yet to understand what did "login" mean, however the "password:" prompt is easy to understand for both the starters and experts.
+The `Username:` prompt is `login:`, meaning that it's difficult for users that hasn't used Linux yet to understand what did "login" mean, however the `password:` prompt is easy to understand for both the starters and experts.
 
-After you log-in, your prompt looks like this: "[root@kernel] #: ". The colon seems irrelevant.
+After you log-in, your prompt looks like this: `[root@kernel] #: `. The colon seems irrelevant.
 
 As soon as you enter "help", it will have a list of commands. However it's uncolored.
 
-Some commands has their own aliases, and some commands report "This kernel is not final." At almost every command executed, it looks like this:
+Some commands has their own aliases, and some commands report `This kernel is not final.` At almost every command executed, it looks like this:
 
+```
 (1) 
-
 (2) Output
-
 (3)
+```
 
-Seems that both (1) and (3) newlines are completely unnecessary. Also, the output of "lsdrivers" is somehow colored white when this version of kernel isn't supposed to have colors on outputs.
+Seems that both (1) and (3) newlines are completely unnecessary. Also, the output of `lsdrivers` is somehow colored white when this version of kernel isn't supposed to have colors on outputs.
 
 Also, it has these 2 screensavers, Disco, and BW Disco `future-eyes-destroyer`
 
@@ -68,7 +62,7 @@ Listing files has a fake output, although the kernel is not final. It lists boot
 
 You can't have arguments added to the command, or KS will assume that the command didn't exist although it exists, saying that for ex. you're trying to execute "ls bin", and it says that "Shell message: The requested command ls bin is not found." Somehow, the message didn't have any unnecessary newline problem.
 
-Also, the startup header says "-+---> Welcome to Eofla Kernel! Version 0.0.1.0 <---+-"
+Also, the startup header says `-+---> Welcome to Eofla Kernel! Version 0.0.1.0 <---+-`
 
 Also, either reboot or shutdown command beeps and delays for 3 secs then does their job. These delays and beeps are useless and time-consuming.
 
@@ -76,31 +70,31 @@ Also, the prober can only detect one disk.
 
 Also, the Login.vb contains many unnecessary variables. It has about 5 variables for username and password, each being from different sources or declaration:
 
+```vb
 Public usernamelist As New List(Of String)           (Username list from Login.vb)
-
 Public passwordlist As New List(Of String)           (Password list from Login.vb)
-
 Public userword As New Dictionary(Of String, String) (Dictionary stores Username and Password)
-
 My.Settings.Passwords                                (Password list from My.Settings)
-
 My.Settings.Usernames                                (Username list from My.Settings)
+```
 
 Unnecessary variables. compared to the 0.0.3 version:
 
-Public userword As New Dictionary(Of String, String) (Dictionary stores Username and Password)
+```vb
+Public userword As New Dictionary(Of String, String)         (Dictionary stores Username and Password)
+```
 
-## KS 0.0.1.1
+## KS 0.0.1.1 (3/16/2018)
 
 The changelogs at "Documentation - main page.txt" on src. code claim that it "added "showmotd", changed a message and better checking for integer overflow on Beep Frequency."
 
 But which message? According to Meld (file comparison software), it says that the MOTD change done message is changed:
 
-Done!\nPlease log-out for the changes to take effect. -> Done!\nPlease log-out, or use 'showmotd' to see the changes
+`Done!\nPlease log-out for the changes to take effect.` -> `Done!\nPlease log-out, or use 'showmotd' to see the changes`
 
 Sadly, this version has the same exact bugs as the first version.
 
-## KS 0.0.2
+## KS 0.0.2 (3/31/2018)
 
 The changelogs said that its code is re-designed, has more commands, implemented basic Internet, argument system, changing password, and more changes.
 
@@ -121,19 +115,19 @@ Although it has the same shutdown/restart delaying bug and the no newline after 
 6. Fixed the disco background issue
 7. Everything that is mentioned in the changelog
 
-## KS 0.0.2.1
+## KS 0.0.2.1 (4/5/2018)
 
 The changelog says that it fixed a bug for "Command Not Found" message, and added forgotten checking for root in "chhostname" and "chmotd".
 
 There is no extra changes.
 
-## KS 0.0.2.2
+## KS 0.0.2.2 (4/9/2018)
 
 The changelog says that it fixed a bug for network list where double PC names show up on both listing ways, Error handling on listing networks.
 
 It also added an error handler for the kernel error.
 
-## KS 0.0.2.3
+## KS 0.0.2.3 (4/11/2018)
 
 The changelog says that it fixed crash on arguments after reboot, fix bugs, and more. What exactly is "fix bugs, and more?"
 
@@ -142,7 +136,7 @@ Reason for crash: The simulator tried to initialize the time and date on each re
 1. It has fixed newline issues when using frequency that is over 2048 Hz after answering question. Output has changed: Are you sure that you want to beep at this frequency, 2049? (y/N) yBeep Time in seconds that has the limit of 1-3600: => Are you sure that you want to beep at this frequency, 2049? (y/N) y\nBeep Time in seconds that has the limit of 1-3600:
 2. It has fixed newline issues when answering the question wrong on choice command. Output has changed: Do we have this bug? <Y/N> y[root@kernel] # => Do we have this bug? <Y/N> y\n[root@kernel] #
 
-## KS 0.0.3
+## KS 0.0.3 (4/30/2018)
 
 The changelog says that it fixed bugs, Log-in system rewritten, added commands, added arguments, added permission system, custom colors, and more.
 
@@ -157,6 +151,7 @@ This version allowed you to use colors of your choice. Let's be specific:
 
 Please note that the error handling code blocks at this release is not the Try...Catch block, but the standard VB6 error handler code snippet below (On the Console application):
 
+```vb
 On Error GoTo HandlerLabel
 
 Dim IntNumber As Integer = 50 / 0
@@ -165,8 +160,9 @@ Exit Sub
 :HandlerLabel
 Console.WriteLine("Divide by Zero")
 Console.ReadKey
+```
 
-## KS 0.0.3.1
+## KS 0.0.3.1 (5/2/2018)
 
 The changelog says that it has edited the shell title in preparation for 0.0.4, fix bugs with removing users, fix blank command, and added admin checking. 
 
@@ -183,7 +179,7 @@ In anyway, in the exact form:
 4. Every command that starts with the space is considered as a comment
 5. Now default permissions is set everytime a user is created
 
-## KS 0.0.4
+## KS 0.0.4 (5/20/2018)
 
 This is the big release of KS. The changelog say that it has changed of startup text, customizable settings, Themes, Command-line arguments, Command argument and full parsing, Actual directory system (alpha), more commands, calculator, debugging with stack trace, debugging logs (unfinished), no RAM leak, fix bugs, and more.
 
@@ -192,9 +188,11 @@ In the exact form:
 1. Added command-line arguments and boot argument arguments
 2. Added debugging (Wdbg)
 3. Added the writing system (W and Wln) so that we will not use the loop of:
-   (1) System.Console.ForegroundColor = CType(inputColor, ConsoleColor)
-   (2) answerargs = System.Console.ReadLine()
-   (3) System.Console.ResetColor()
+   ```vb
+   System.Console.ForegroundColor = CType(inputColor, ConsoleColor)
+   answerargs = System.Console.ReadLine()
+   System.Console.ResetColor()
+   ```
 4. Added the real command-line arguments (Running CMD on the KS root folder and running the executable file with arguments like "KS.exe createConf")
    4a. createConf: Makes the kernel create the config file then exit
    4b. promptArgs: Forces the kernel to prompt you for arguments
@@ -220,7 +218,7 @@ Big releases are releases that has 12+ exact changes or more changes. When the c
 
 To consider it as a big or huge release, the third part of the version that is divided by 4 should be the number that doesn't have the decimal point, the first release which meets the third version part rule may claim this title, and the exact changes should have more than 12 changes.
 
-## KS 0.0.4.1
+## KS 0.0.4.1 (5/22/2018)
 
 The changelog says that it has fixed bugs in changing directory, fixed bugs in "help chdir", added alias for changing directory named "cd", and config update. But, how exactly?
 
@@ -229,7 +227,7 @@ Before the HDD failure incident that lasted 5 days, this version was released as
 1. We forgot to add the license header for Flags.vb
 2. Added the config upgrade system
 3. Added missing entry for "cd"
-4. Added the statement (And currDir = "/")
+4. Added the statement `(And currDir = "/")`
 5. Added the reloadconfig command (this command lets you reload config)
 6. Edited the help entry for changedir so it reflects "cd"
 7. Added the help entry for added command
@@ -293,7 +291,7 @@ We are faced into another problem. When we turn on the PC, the BIOS hangs on "De
 
 We fixed that problem by setting the jumper of the drive from Master to Cable Select
 
-## KS 0.0.4.5
+## KS 0.0.4.5 (7/15/2018)
 
 The changelog says that it has fixed bugs when any probers failed to probe hardware, added more details in probers, Help system improved, Fix bugs in color prompts, Prompts deprecated, and more, but also says that it has been delayed for 2 months due to the hard drive failure incident.
 
@@ -317,7 +315,7 @@ The changelog says that it has fixed bugs when any probers failed to probe hardw
 18. We slowed down changing time/date from 500 ms to 1000 ms
 19. Removed unnecessary sub ShowTimeQuiet()
 
-## KS 0.0.4.6
+## KS 0.0.4.6 (7/16/2018)
 
 The changelog says that it has removed extraneous "fed" that stands as the removed command in 0.0.4.5 and preparation for 0.0.5's custom substitutions
 
@@ -325,7 +323,7 @@ The custom substitutions preparation is exactly informing the user that the pre-
 
 However the extraneous "fed" command is removed from the availableCommands() array.
 
-## KS 0.0.4.7
+## KS 0.0.4.7 (7/17/2018)
 
 The changelog says that it has better Error Handling for "ping" command and fixed "unitconv" usage message.
 
@@ -334,7 +332,7 @@ The changelog says that it has better Error Handling for "ping" command and fixe
 3. Ping attempts can now be repeated when there is an error
 4. The unitconv help message when the user didn't enter enough arguments is now updated to reflect the new units.
 
-## KS 0.0.4.9
+## KS 0.0.4.9 (7/21/2018)
 
 The changelog says that it has better Error Handling for "unitconv" command, Added temporary aliases (not final because there is no "showaliases" command), fix some bugs, added time zones ("showtdzone", and show current time zone in "showtd"), Added "alias", "chmal", and "showmal", Made MOTD after login customizable, Allowed special characters on passwords to ensure security, Made Kernel Simulator single-instance to avoid interferences, and more.
 
@@ -353,7 +351,7 @@ The changelog says that it has better Error Handling for "unitconv" command, Add
 13. Made the writer in the CMD prompt write sub one-line
 14. Added support for timezones
 
-## KS 0.0.4.10
+## KS 0.0.4.10 (8/1/2018)
 
 The changelog says that it has fused "sysinfo" with "lsdrivers", Improved Help definition (used dictionary for preparation for modding), added "lscomp" which can list all online and offline computers by names only, Added error handler for "lsnet" and "lsnettree", fixed grammatical mistakes in "lsnet" and "lsnettree", added mods (commands not implemented yet - <modname>.m), added screensavers, changed the behavior of showing MOTD, fixed bug where instance checking after reboot of the kernel would say that it has more than one instance and should close, and more.
 
@@ -367,20 +365,24 @@ The changelog says that it has fused "sysinfo" with "lsdrivers", Improved Help d
 8. Added VB6 error handler for lscomp, lsnet, and lsnettree
 9. Running Disco Effect now makes the cursor invisible, while if exiting, the background will be reset and the cursor will be visible.
 10. Reduced the amount of times the code block below is run in GetCommand.vb:
-    (1) Dim words = requestedCommand.Split({" "c})
-    (2) Dim c As Integer
-    (3) For arg = 1 To words.Count - 1
-    (4)     c = c + words(arg).Count + 1
-    (5) Next
-    (6) Dim strArgs As String = requestedCommand.Substring(requestedCommand.IndexOf(" "), c)
-    (7) Dim args() As String = strArgs.Split({" "c}, StringSplitOptions.RemoveEmptyEntries)
+    ```vb
+    Dim words = requestedCommand.Split({" "c})
+    Dim c As Integer
+    For arg = 1 To words.Count - 1
+        c = c + words(arg).Count + 1
+    Next
+    Dim strArgs As String = requestedCommand.Substring(requestedCommand.IndexOf(" "), c)
+    Dim args() As String = strArgs.Split({" "c}, StringSplitOptions.RemoveEmptyEntries)
+    ```
     by moving it to the top with some modifications, resulting in:
-    (1) Dim index As Integer = requestedCommand.IndexOf(" ")
-    (2) If (index = -1) Then index = requestedCommand.Length
-    (3) Dim words = requestedCommand.Split({" "c})
-    (4) Dim strArgs As String = requestedCommand.Substring(index)
-    (5) If Not (index = requestedCommand.Length) Then strArgs = strArgs.Substring(1)
-    (6) Dim args() As String = strArgs.Split({" "c}, StringSplitOptions.RemoveEmptyEntries)
+    ```vb
+    Dim index As Integer = requestedCommand.IndexOf(" ")
+    If (index = -1) Then index = requestedCommand.Length
+    Dim words = requestedCommand.Split({" "c})
+    Dim strArgs As String = requestedCommand.Substring(index)
+    If Not (index = requestedCommand.Length) Then strArgs = strArgs.Substring(1)
+    Dim args() As String = strArgs.Split({" "c}, StringSplitOptions.RemoveEmptyEntries)
+    ```
 11. Changed the redundant alias from beep to annoying-sound
 12. Added loadsaver, lockscreen, setsaver and savescreen commands
 13. Replaced lsdrivers with lscomp, and the output of lsdrivers is moved into sysinfo
@@ -390,7 +392,7 @@ The changelog says that it has fused "sysinfo" with "lsdrivers", Improved Help d
 16. Fixed the messy command listing in ShowHelp()
 17. ueshversion variable is removed because it isn't updated since 0.0.4, and the UESH version is now inherited from the version of the kernel
 
-## KS 0.0.4.11
+## KS 0.0.4.11 (8/3/2018)
 
 The changelog says that it has removed pre-defined aliases, and fixed known bug that is mentioned.
 
@@ -400,13 +402,17 @@ The troubleshooting documentation on the source code says that when setting "Col
 
 The root cause? On TextWriterColor.vb, on W() sub, the code looks like this (one-line, was three lines):
 
+```vb
 If (colorType = "input") Then ForegroundColor = inputColor
+```
 
 It didn't check if the ColoredShell variable was true, so it always tries to change the console foreground color to inputColor, even if the Colored Shell setting was set to false.
 
 Because this bug is fixed, the code now looks like this:
 
+```vb
 If (colorType = "input" And ColoredShell = True) Then ForegroundColor = inputColor
+```
 
 However, this change didn't happen on Wln() sub because all prompts use W() to properly initialize the prompts.
 
@@ -417,11 +423,11 @@ Now, the exact changes:
 3. Removed the pre-defined aliases for commands
 4. Edited the help definition so it says that the disco command will be removed and the effect will take place in screensavers.
 
-## KS 0.0.4.12
+## KS 0.0.4.12 (8/16/2018)
 
 The changelog only says "Replaced disco command with a screensaver."
 
-## KS 0.0.5
+## KS 0.0.5 (9/4/2018)
 
 The changelog says "Removed prompts, fixed MAL username probing, added "showaliases", fixed alias parsing, removed the requirement to provide command to remove alias, and implementation of user-made commands in mods"
 
@@ -439,7 +445,7 @@ This release is the final 2 releases to be released without any library dependen
 10. Added command showaliases, although there is no help definition for it
 11. Fixed the alias parser that when the command line contains one of the words in the alias list, the alias will get executed before the command.
 
-## KS 0.0.5.1
+## KS 0.0.5.1 (9/6/2018)
 
 The changelog says "Follow-up release removed unused code, improved behavior of debugging logs, and improved readability of a debug message while probing mods with commands without definitions."
 
@@ -448,7 +454,7 @@ The changelog says "Follow-up release removed unused code, improved behavior of 
 3. Improved behavior of debugging logs
 4. Improved readability of a debug message while probing mods with commands without definitions.
 
-## KS 0.0.5.2
+## KS 0.0.5.2 (9/9/2018)
 
 The changelog says "Made GPU probing on boot, removing "gpuprobe" argument, changed behavior of updating config"
 
@@ -468,7 +474,7 @@ But, there is no working NuGet package manager for VB2010 because support has en
 
 However, 0.0.5.5 still supports Windows XP.
 
-## KS 0.0.5.5
+## KS 0.0.5.5 (9/22/2018)
 
 This version now uses the MadMilkman.Ini library that you can view in useddeps command.
 
@@ -506,7 +512,7 @@ Although Mono's Console.Write(Line) can parse arguments correctly, W(ln) can't.
 
 We made everything as necessary to fix this problem, and it succeeded. We fixed other crashing or exception (AmbiguousMatchException) problems.
 
-## KS 0.0.5.6
+## KS 0.0.5.6 (10/12/2018)
 
 The changelog says "Improved probers, username list on log-in, better compatibility with Unix"
 
@@ -523,7 +529,7 @@ The changelog says "Improved probers, username list on log-in, better compatibil
 11. Now "help arginj" lists arguments
 12. Now Unix will get timezone support
 
-## KS 0.0.5.7
+## KS 0.0.5.7 (10/13/2018)
 
 The changelog says "Fixed crash when starting when running on a file name that is other than "Kernel Simulator.exe", Better error handling for FTP, Added current directory printing in FTP, removed "version" command, fixed the "Quiet Probe" value being set "Quiet Probe", Expanded "sysinfo", Fixed configuration reader not closing when exiting kernel, (Unix) Fixed a known bug"
 
@@ -537,7 +543,7 @@ The changelog says "Fixed crash when starting when running on a file name that i
 8. Extended the sysinfo command to show more information about the kernel
 9. Removed the version command
 
-## KS 0.0.5.8
+## KS 0.0.5.8 (11/1/2018)
 
 The changelog says "Removed beeping when rebooting and shutting down, Removed "beep" command, (Windows) Probers will now continue even if they failed, Disposing memory now no longer uses VB6 method of handling errors"
 
@@ -573,7 +579,7 @@ After several crashes, we got a laptop running Windows 10 on it, and moved all t
 
 We re-wrote these 3-4 files, and they worked successfully like the last time we extended them to have 0.0.5.9 features.
 
-## KS 0.0.5.9
+## KS 0.0.5.9 (12/24/2018)
 
 The changelog says "Mods will now be stopped when shutting down, Mods can have their own name and their own version, fixed debugger not closing properly when rebooting or shutting down, Shell now no longer exit the application when an exception happens, Debugging now more sensitive (except for getting commands), Now debugger can debug better if the new line isn't going to be added after the end of the log, You are finally allowed to include spaces in your hostname as well as hostnames that is less than 4 characters like "joe", Deprecated useless and abusive commands, Removed extra checks for IANA timezones resulting in no more registry way, fixed listing networks, Added currency converter that uses the Internet (If we have added local values, we have to release more updates which is time-consuming, so the Internet way conserves time and updates), we have finally allowed users to view debug logs using KS with the debugging off, we have improved FTP client, for those who don't speak English can now set their own language although the default is English, fixed missing help entry for "lscomp", Added kernel manual pages, took out Windows XP support, and more..."
 
@@ -605,7 +611,7 @@ The changelog says "Mods will now be stopped when shutting down, Mods can have t
 26. Removed the registry way on TimeZones
 27. Now NuGet is used to manage packages (libraries)
 
-## KS 0.0.5.10
+## KS 0.0.5.10 (2/16/2019)
 
 We are busy with something else, and we couldn't release 0.0.6 on time for 1-year anniversary, so this release is a 1-year anniversary. Here's the changelogs in any way:
 
@@ -628,11 +634,11 @@ We are busy with something else, and we couldn't release 0.0.6 on time for 1-yea
 
 When we are making KS 0.0.4.5, we have added Status for RAM and for HDD to indicate that they're OK, or if they're failing. But, the readings for the RAM is always "Unknown", and we thought that the HDD probing is a bit redundant, so we have removed them in this release. We thought that this was an accidental addition, and due to it being so early, so the status is redundant and will likely be added in the final release (1.0.0).
 
-## KS 0.0.5.11
+## KS 0.0.5.11 (2/18/2019)
 
 This version is released as the hotfix for 0.0.5.10, removing more obsolete things and slimming before 0.0.6. However, this version's slimming process has removed the status probing for RAM and for HDD.
 
-1. Made GPU and BIOS probing <Obsolete>
+1. Made GPU and BIOS probing `<Obsolete>`
 2. No more COM calls when probing hardware
 3. Removed a useless file that has hard drive data
 4. Fixed the translation of sysinfo when displaying the kernel configuration section
@@ -648,7 +654,7 @@ This version is released as the hotfix for 0.0.5.10, removing more obsolete thin
 14. Made the loadsaver command reloadsaver
 15. Removed useless and abusive commands (echo, panicsim and choice)
 
-## KS 0.0.5.12
+## KS 0.0.5.12 (2/22/2019)
 
 This version is released to fix more bugs and do more improvements, including the fix for Environment.OS for Windows 10. This release is a 1-year anniversary for KS
 
@@ -669,7 +675,7 @@ This version is released to fix more bugs and do more improvements, including th
 15. Fixed the FTP message translation translating "'help'" as the language when it's supposed to be a command
 16. Fixed the command not found message when not entering anything in FTP shell
 
-## KS 0.0.5.13
+## KS 0.0.5.13 (4/14/2019)
 
 We have simplified even more things, with the changes below:
 
@@ -688,8 +694,10 @@ But, not all distros install inxi by default, so if you don't have it installed,
 
 Debian, and its derivatives:
 
-`# apt update`
-`# apt install inxi`
+```
+# apt update
+# apt install inxi
+```
 
 Red Hat, and its derivatives:
 
@@ -701,14 +709,16 @@ OpenSUSE, and its derivatives:
 
 Arch Linux, and its derivatives:
 
-`# pacman -Syu (?)`
-`# pacman -i inxi (?)`
+```
+# pacman -Syu (?)
+# pacman -i inxi (?)
+```
 
 The rest, build from source and put the executable file into /usr/bin since the prober only looks in that directory, or use your package managers to install it.
 
 (?): Untested. If anybody tested, send a PR to edit this manual page with the correct commands.
 
-## KS 0.0.5.14
+## KS 0.0.5.14 (6/13/2019)
 
 After we got a new PC, the update has came. It has the following changes:
 
@@ -717,7 +727,7 @@ After we got a new PC, the update has came. It has the following changes:
 3. "cdir," which shows the current directory, is now obsolete
 4. Fixed crash while rebooting the kernel
 
-## KS 0.0.6
+## KS 0.0.6 (6/19/2019)
 
 This update is as big as 0.0.4, but we have released this update to fix more problems. It is a service pack for 0.0.5.5 with the following changes:
 
@@ -741,12 +751,12 @@ This update is as big as 0.0.4, but we have released this update to fix more pro
 18. The password is now hidden when logging in to maintain security
 19. Fixed users being removed after each reboot
 
-## KS 0.0.6.1
+## KS 0.0.6.1 (6/21/2019)
 
 1. Removed currency information showing on help (will bring it back later)
 2. Users are now required to enter their API Key from apilayer.net to convert currencies (Basic plan, get at http://currencylayer.com/product, untested: couldn't pay for basic plan)
 
-## KS 0.0.6.2
+## KS 0.0.6.2 (6/24/2019)
 
 1. Fixed debug log show command not working because the path was not found (typo: Debugger -> Debugging)
 2. Added a notice in listing PC commands about latest versions of Windows 10
@@ -758,17 +768,17 @@ This update is as big as 0.0.4, but we have released this update to fix more pro
 8. Debugging now shows line number and source file if pdb is on the same folder
 9. Allowed modding using C#
 
-## KS 0.0.6.2a
+## KS 0.0.6.2a (6/24/2019)
 
 This is the smallest update ever, although contains one important thing. The assembly version is 0.0.6.2, but this is the newer version, because Visual Studio still couldn't allow us to use letters on versions.
 
 1. Added checking for processor instructions (currently used in kernel booting to see if SSE2 is supported)
 
-## KS 0.0.6.2b
+## KS 0.0.6.2b (6/25/2019)
 
 1. Added a command named `sses` to list all SSE versions
 
-## KS 0.0.6.3
+## KS 0.0.6.3 (6/26/2019)
 
 1. Fixed `quiet` not being entirely quiet
 2. Fixed messages not appearing after signing in (ex. Adding user message)
@@ -776,7 +786,7 @@ This is the smallest update ever, although contains one important thing. The ass
 4. Fixed the help text showing after executing `sses`
 5. Added Czech language
 
-## KS 0.0.6.4
+## KS 0.0.6.4 (6/28/2019)
 
 1. Fixed NullReferenceException when changing language
 2. Fixed massive documentation newlines when trying to parse an empty word that is not on the beginning (Please note that we still have newline issues in the first line)
@@ -785,17 +795,17 @@ This is the smallest update ever, although contains one important thing. The ass
 5. Removed extra requirement to parse colors on boot (removed greed)
 6. Made reading FTP file size human-readable
 
-## KS 0.0.6.4a
+## KS 0.0.6.4a (7/6/2019)
 
 1. Fixed Linux hardware probing failing even if succeeded
 2. Fixed RAM prober showing MemTotal: prefix
 3. Made message about libcpanel-json-xs-perl clear
 
-## KS 0.0.6.4b
+## KS 0.0.6.4b (7/7/2019)
 
 1. Made one preparation for 0.0.6.5: Downloading debug symbols on startup if not found
 
-## KS 0.0.6.5
+## KS 0.0.6.5 (7/25/2019)
 
 1. Fixed dump files being created without extension
 2. Localized dumps and manual pages
@@ -805,12 +815,12 @@ This is the smallest update ever, although contains one important thing. The ass
 6. Fixed progress bar of FTP transfers so it uses new format
 7. Added ETA and speed
 
-## KS 0.0.6.6
+## KS 0.0.6.6 (7/26/2019)
 
 1. Updated manual page for new commands
 2. Removed currency command (unpaid)
 
-## KS 0.0.6.9
+## KS 0.0.6.9 (7/27/2019)
 
 1. Removed calculators and unit converters
 2. Unified two printing commands into one
@@ -827,7 +837,7 @@ This is the smallest update ever, although contains one important thing. The ass
 13. Added operating system placeholder for use with MOTD and MAL
 14. Added newline parser to make MOTD support more than 1 line
 
-## KS 0.0.6.10
+## KS 0.0.6.10 (8/8/2019)
 
 1. Simplified namespace to KS
 2. Fixed codeblocks for Hindi, Chinese, and 1/2 Czech (See comment on GetCommand.vb)
@@ -837,19 +847,19 @@ This is the smallest update ever, although contains one important thing. The ass
 6. "promptArgs" cmdline argument removed
 7. Extra stack now not generated when rebooting
 
-## KS 0.0.6.11
+## KS 0.0.6.11 (8/10/2019)
 
 1. Fixed debug showing password in clear text
 2. Showed changelogs during update
 3. Fixed KeyNotFoundException after updating config on startup
 
-## KS 0.0.6.12
+## KS 0.0.6.12 (8/11/2019)
 
 1. More codeblock corrections for Czech, Croatian, Dutch, Finnish, French, German, Italian, Malay, Portuguese, Spanish, Swedish, and Turkish manual pages. 
 
 NOTE: This version is a result of useless modifications to codeblocks that Google has to make so it feels ugly, translated, uncompilable, and misaligned.
 
-## KS 0.0.6.13
+## KS 0.0.6.13 (8/13/2019, 0.0.6.13N: 8/16/2019)
 
 1. Improved Time and Date probations (Now two fields, one DateTime, one String, are made into one)
 2. MOTD and MAL parsing using files to better support newlines
@@ -860,12 +870,12 @@ NOTE: This version is a result of useless modifications to codeblocks that Googl
 7. Now builds for both Chocolatey Gallery and NuGet in "N" edition.
 8. Fixed NullReferenceException when reading old KS config files by upgrading it to a new format
 
-## KS 0.0.6.14
+## KS 0.0.6.14 (8/25/2019)
 
 1. Deprecated the usermanual command by custom message
 2. Made text sections for MOTD and MAL in sysinfo
 
-## KS 0.0.7
+## KS 0.0.7 (8/30/2019)
 
 This release is not as big as all the major releases.
 
@@ -876,7 +886,7 @@ This release is not as big as all the major releases.
 5. Made use of Filesystem.List instead of its own listing in FTP
 6. Fixed the list command not supporting directories that have spaces
 
-## KS 0.0.7.1
+## KS 0.0.7.1 (8/31/2019)
 
 This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0.0.7.12, or 0.0.7.33 is a bug fix update.
 
@@ -887,7 +897,7 @@ This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0
 5. Added Indonesian, Polish, Romanian, and Uzbekistan language
 6. Implemented remote debugging support
 
-## KS 0.0.7.11
+## KS 0.0.7.11 (9/3/2019)
 
 1. Added handler for repeated alias addition
 2. Now `arginj` checks for arguments before putting them to the answer field
@@ -903,12 +913,12 @@ This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0
 12. Added required arguments into `showtdzone`'s help entry
 13. `showtdzone` can now show time in a specific zone
 
-## KS 0.0.7.12
+## KS 0.0.7.12 (9/5/2019)
 
 1. Made debug port and download retry count customizable
 2. Fixed `get` not downloading anything containing arguments
 
-## KS 0.0.7.13
+## KS 0.0.7.13 (9/15/2019)
 
 Chat system for remote debugger is added, but rather unstable, because it is "taking turns".
 
@@ -916,7 +926,7 @@ Chat system for remote debugger is added, but rather unstable, because it is "ta
 2. Fixed the `NotEnoughArgumentsException` when the arguments specified were invalid
 3. Added the built-in chat in **networked** debugger console (Not stable, Version 0.1)
 
-## KS 0.0.7.14
+## KS 0.0.7.14 (9/21/2019)
 
 This release fixes the chat system "taking turns", so the chat is upgraded to version 0.1.1. Commands for chat might come soon in future releases.
 
@@ -924,7 +934,7 @@ This release fixes the chat system "taking turns", so the chat is upgraded to ve
 
 Congratulations to us because we got access to GitHub Package Registry Beta. Now, we have three sources instead of two, which are the following: Chocolatey Gallery, NuGet, and GitHub Package Registry.
 
-## KS 0.0.7.2
+## KS 0.0.7.2 (9/23/2019)
 
 1. Updated FluentFTP
 2. Added YellowFG and YellowBG themes
@@ -933,14 +943,14 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 5. Now time zone offsets are shown in each time zone view
 6. Added Japanese language
 
-## KS 0.0.7.21
+## KS 0.0.7.21 (9/29/2019)
 
 1. Added a message when specifying non-existent time zone in `showtdzone`
 2. Fixed Japanese language missing latest locale additions
 3. Added missing argument requirements in the help entry for `showtdzone`
 4. Fixed FTP connection not prompting for profile selection (apparently, it's not written yet, but it's now written.)
 
-## KS 0.0.7.3
+## KS 0.0.7.3 (10/4/2019)
 
 1. Updated NuGet.Build.Tasks.Pack to version 5.3.0
 2. Fixed empty address being accepted in FTP connect command
@@ -948,7 +958,7 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 4. Added basic command support for debugger (No argument system yet, only stack trace show, help, and exit)
 5. Added Arabic transliteration (all English letters)
 
-## KS 0.0.7.4
+## KS 0.0.7.4 (10/18/2019)
 
 1. Updated FluentFTP
 2. Fixed license not showing in NuGet.org
@@ -957,13 +967,13 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 5. Added debug quota so the debugging logs aren't huge
 6. Fixed debugger not flushing properly to the file after using `cdbglog` command
 
-## KS 0.0.7.41
+## KS 0.0.7.41 (10/19/2019)
 
 1. Recent tests concluded that the FTP progress bar is now fixed (No duplication)
 2. Fixed the purple stain in progress bar writing
 3. The ETA for FTP file transfer is now more clear
 
-## KS 0.0.7.5
+## KS 0.0.7.5 (10/24/2019)
 
 1. Added a new debugging command named `username` that shows current username
 2. Fixed stack trace history not updating when there's an error in accepting new connections
@@ -971,7 +981,7 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 4. Added argument support to the debug command
 5. Stack traces are stored in a list and can be viewed in the remote debugger command `trace`
 
-## KS 0.0.7.6
+## KS 0.0.7.6 (10/29/2019)
 
 1. Added the experimental naming system for chat in remote debugger (Custom names not implemented yet)
 2. Added `lines` and `glitterMatrix` screensaver
@@ -981,7 +991,7 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 6. Now `get` doesn't run if the URL is not specified
 7. Added missing `get` help entry
 
-## KS 0.0.7.61
+## KS 0.0.7.61 (10/30/2019)
 
 1. Fixed mod reload help description not translating
 2. Fixed Google's weirdness about reloadsaver help description on several language files
@@ -989,7 +999,7 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 4. Now cursor won't show up if the custom screensaver runs
 5. Added transliterated Russian language
 
-## KS 0.0.8, a big release
+## KS 0.0.8, a big release (2/22/2020)
 
 After 4 development months, we are so excited to announce that this version is released as a stable version found in Releases. A full binary (with LibVLC Windows dependencies) and a stripped-down binary (isolated, without LibVLC Windows dependencies) will be provided starting from this release.
 
@@ -1015,7 +1025,7 @@ After 4 development months, we are so excited to announce that this version is r
 
 There are many more to discover.
 
-## KS 0.0.8.1
+## KS 0.0.8.1 (3/16/2020)
 
 This release is an update to 0.0.8 that fixes bugs, and clarifies the help command usage of select commands that have arguments.
 
@@ -1025,7 +1035,7 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 4. Added `rexec` arguments to command help
 5. Updated `setcolors` and `setsaver` help commands to their latest versions
 
-## KS 0.0.8.5
+## KS 0.0.8.5 (3/22/2020)
 
 1. Updated libraries
 2. Removed filesystem structure parsing
@@ -1041,7 +1051,7 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 12. Added SHA1 algorithm to `sumfile` and test shell
 13. Added `sumfiles` command
 
-## KS 0.0.9
+## KS 0.0.9 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
 
@@ -1051,12 +1061,12 @@ This release is probably the smallest major release because we have time constra
 4. Added Slovak language
 5. Added comment for `Languages` in config
 
-## KS 0.0.9.1
+## KS 0.0.9.1 (5/6/2020)
 
 1. Updated FluentFTP
 2. Fixed `list` crashing if no page number is specified
 
-## KS 0.0.10
+## KS 0.0.10 (5/19/2020)
 
 1. Updated libraries
 2. Fixed mods not being able to access the Encryption class
@@ -1080,7 +1090,7 @@ This release is probably the smallest major release because we have time constra
 20. Added usage commands support for FTP
 21. Added new events for mods
 
-## KS 0.0.10.1
+## KS 0.0.10.1 (7/8/2020)
 
 1. Fixed OutOfMemory exception hashing large files
 
@@ -1100,7 +1110,7 @@ Today, we didn't believe that both commands can be stable, so we've decided to s
 
 As a result, the build times are faster and doesn't use too much I/O during the build, because of NuGet packaging task during it.
 
-## KS 0.0.11.0
+## KS 0.0.11.0 (7/25/2020)
 
 According to the changelogs that README.md provides, this is what is changed:
 
@@ -1127,9 +1137,30 @@ According to the changelogs that README.md provides, this is what is changed:
 21. Added Serbian language
 22. Added console output redirection support for main shell commands
 
-## KS 0.0.11.1
+## KS 0.0.11.1 (8/6/2020)
 
 We can't support terrorism, so we've removed Turkish language as part of the changes.
 
 1. Fixed messup on console output redirection
 2. Added notification when config fails to be read
+
+## KS 0.0.12.0 (WIP)
+
+Currently under construction as of 8/22/2020.
+
+1. Updated SSH.NET Library
+2. Added builtin configuration tool
+3. Added permanent permission support
+4. Removed CI command-line args
+5. Added settings support for screensavers
+6. Improved script execution logic
+7. Now users can keep connected to their e-mail upon exiting the mail shell
+8. Fixed invalid `Argument not provided` on list and send commands
+9. Now `listpart` can take drive numbers and not indexes
+10. Date and time are now localizable
+11. Terminal title now changes accordingly when executing commands
+12. Fixed not being able to access files and folders outside current drives
+13. Added bouncing text screensaverMade more API-friendly
+14. Reimplemented unit tests (for Visual Studio devs)
+15. Added append mode to output command redirection
+16. Removed `read` command
