@@ -1169,3 +1169,4 @@ Currently under construction as of 8/22/2020.
 17. Fixed some bugs, including the inability to adapt root account to `users.csv` on cold startup
 18. Improved compatibility with mods
 19. Now kernel can reset itself to factory settings by running KS with `reset` command line argument
+20. Added ability to move mails
