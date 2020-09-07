@@ -1150,7 +1150,7 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 
 Currently under construction as of 8/22/2020.
 
-1. Updated SSH.NET Library
+1. Updated libraries
 2. Added builtin configuration tool
 3. Added permanent permission support
 4. Removed CI command-line args
