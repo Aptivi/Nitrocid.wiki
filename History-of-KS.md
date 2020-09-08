@@ -1170,3 +1170,4 @@ Currently under construction as of 8/22/2020.
 18. Improved compatibility with mods
 19. Now kernel can reset itself to factory settings by running KS with `reset` command line argument
 20. Added ability to move mails
+21. Added Catalan and Filipino languages
