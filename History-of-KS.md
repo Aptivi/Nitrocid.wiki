@@ -1172,3 +1172,4 @@ Currently under construction as of 8/22/2020.
 20. Added ability to move mails
 21. Added Catalan, Somali, and Filipino languages
 22. Added weather command that allows you to see the current state of weather in specified city. Uses OpenWeatherMap
+23. Added mod support for FTP shell and mail shell
