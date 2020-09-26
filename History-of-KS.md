@@ -1175,3 +1175,4 @@ Currently under construction as of 8/22/2020.
 23. Added mod support for FTP shell, text shell, and mail shell
 24. Now events can be adapted with arguments
 25. Now mods can cooperate with each other.
+26. Some improvements to be made
