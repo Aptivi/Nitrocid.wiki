@@ -1177,3 +1177,4 @@ Currently under construction as of 8/22/2020.
 25. Now mods can cooperate with each other.
 26. Some improvements to be made
 27. Mail shell will send notification when new mails arrive (currently only on inbox)
+28. Hard drive partitions will be shown on boot on Windows systems
