@@ -1175,6 +1175,7 @@ Currently under construction as of 8/22/2020.
 23. Added mod support for FTP shell, text shell, and mail shell
 24. Now events can be adapted with arguments
 25. Now mods can cooperate with each other.
-26. Some improvements to be made
+26. Some improvements
 27. Mail shell will send notification when new mails arrive (currently only on inbox)
 28. Hard drive partitions will be shown on boot on Windows systems
+29. Added file deletion
