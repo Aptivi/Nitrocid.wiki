@@ -1179,3 +1179,4 @@ Currently under construction as of 8/22/2020.
 27. Mail shell will send notification when new mails arrive (currently only on inbox)
 28. Hard drive partitions will be shown on boot on Windows systems
 29. Added file deletion
+30. Added preferred user languages
