@@ -1181,3 +1181,4 @@ Currently under construction as of 8/8/2020.
 29. Hard drive partitions will be shown on boot on Windows systems
 30. Added file deletion
 31. Added file attribute setting
+32. Improved kernel update logic
