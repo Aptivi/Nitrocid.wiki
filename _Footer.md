@@ -1,1 +1,1 @@
-Copyright © 2018-2020 EoflaOE
+Copyright © 2018-2020 EoflaOE and its companies
