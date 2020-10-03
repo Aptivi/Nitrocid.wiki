@@ -1146,9 +1146,9 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 1. Fixed messup on console output redirection
 2. Added notification when config fails to be read
 
-## KS 0.0.12.0 (WIP)
+## KS 0.0.12.0, a huge release (WIP)
 
-Currently under construction as of 8/22/2020.
+Currently under construction as of 8/8/2020.
 
 1. Updated libraries
 2. Added builtin configuration tool
@@ -1162,20 +1162,22 @@ Currently under construction as of 8/22/2020.
 10. Date and time are now localizable
 11. Terminal title now changes accordingly when executing commands
 12. Fixed not being able to access files and folders outside current drives
-13. Added bouncing text screensaverMade more API-friendly
-14. Reimplemented unit tests (for Visual Studio devs)
-15. Added append mode to output command redirection
-16. Removed `read` command
-17. Fixed some bugs, including the inability to adapt root account to `users.csv` on cold startup
-18. Improved compatibility with mods
-19. Now kernel can reset itself to factory settings by running KS with `reset` command line argument
-20. Added ability to move mails
-21. Added Catalan, Somali, and Filipino languages
-22. Added weather command that allows you to see the current state of weather in specified city. Uses OpenWeatherMap
-23. Added mod support for FTP shell, text shell, and mail shell
-24. Now events can be adapted with arguments
-25. Now mods can cooperate with each other.
-26. Some improvements
-27. Mail shell will send notification when new mails arrive (currently only on inbox)
-28. Hard drive partitions will be shown on boot on Windows systems
-29. Added file deletion
+13. Added bouncing text screensaver
+14. Made more API-friendly
+15. Reimplemented unit tests (for Visual Studio devs)
+16. Added append mode to output command redirection
+17. Removed `read` command
+18. Fixed some bugs, including the inability to adapt root account to `users.csv` on cold startup
+19. Improved compatibility with mods
+20. Now kernel can reset itself to factory settings by running KS with `reset` command line argument
+21. Added ability to move mails
+22. Added Catalan, Somali, and Filipino languages
+23. Added weather command that allows you to see the current state of weather in specified city. Uses OpenWeatherMap
+24. Added mod support for FTP shell, text shell, and mail shell
+25. Now events can be adapted with arguments
+26. Now mods can cooperate with each other.
+27. Some improvements
+28. Mail shell will send notification when new mails arrive (currently only on inbox)
+29. Hard drive partitions will be shown on boot on Windows systems
+30. Added file deletion
+31. Added file attribute setting
