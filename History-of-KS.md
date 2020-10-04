@@ -1182,3 +1182,5 @@ Currently under construction as of 8/8/2020.
 30. Added file deletion
 31. Added file attribute setting
 32. Improved kernel update logic
+33. Added "replaceinline" text editor command
+34. The user can optionally write the line number in `print` to print specified line number in the text document.
