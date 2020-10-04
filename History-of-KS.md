@@ -1185,3 +1185,4 @@ Currently under construction as of 8/8/2020.
 33. Added "replaceinline" text editor command
 34. The user can optionally write the line number in `print` to print specified line number in the text document.
 35. Implemented autosave for text editor shell
+36. Added console writers for Truecolor. It allows mods and screensavers to use even more colors. A VT-compatible terminal is needed.
