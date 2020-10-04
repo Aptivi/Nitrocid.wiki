@@ -1171,7 +1171,7 @@ Currently under construction as of 8/8/2020.
 19. Improved compatibility with mods
 20. Now kernel can reset itself to factory settings by running KS with `reset` command line argument
 21. Added ability to move mails
-22. Added Catalan, Somali, and Filipino languages
+22. Added Catalan, Somali, Azerbaijani, and Filipino languages
 23. Added weather command that allows you to see the current state of weather in specified city. Uses OpenWeatherMap
 24. Added mod support for FTP shell, text shell, and mail shell
 25. Now events can be adapted with arguments
