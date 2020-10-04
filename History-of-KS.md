@@ -1184,3 +1184,4 @@ Currently under construction as of 8/8/2020.
 32. Improved kernel update logic
 33. Added "replaceinline" text editor command
 34. The user can optionally write the line number in `print` to print specified line number in the text document.
+35. Implemented autosave for text editor shell
