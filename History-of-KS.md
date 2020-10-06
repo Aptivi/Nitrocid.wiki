@@ -1187,3 +1187,4 @@ Currently under construction as of 8/8/2020.
 35. Implemented autosave for text editor shell
 36. Added console writers for Truecolor. It allows mods and screensavers to use even more colors. A VT-compatible terminal is needed.
 37. Allows you to specify multiple files and dirs in `rm`, `list`, `fileinfo`, and `dirinfo` commands
+38. Added permanent blocked devices list
