@@ -1189,3 +1189,4 @@ Currently under construction as of 8/8/2020.
 37. Allows you to specify multiple files and dirs in `rm`, `list`, `fileinfo`, and `dirinfo` commands
 38. Added permanent blocked devices list
 39. Added color cycling setting to Disco
+40. Added attachments support for sending mail
