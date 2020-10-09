@@ -1191,3 +1191,4 @@ Currently under construction as of 8/8/2020.
 39. Added color cycling setting to Disco
 40. Added attachments support for sending mail
 41. Added dynamic mail address detection (by dictionary)
+42. Added mail encryption/decryption support
