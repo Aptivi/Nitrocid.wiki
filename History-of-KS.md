@@ -1194,3 +1194,5 @@ Currently under construction as of 8/8/2020.
 42. Added mail encryption/decryption support
 43. Fixed downloads never starting after previous completed/failed download session
 44. Fixed kernel panic on kernel config update
+45. Added `put` command that does the exact opposite of `get` command
+46. Restored the `ping` command that got removed some versions back
