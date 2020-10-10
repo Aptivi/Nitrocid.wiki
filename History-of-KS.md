@@ -1193,3 +1193,4 @@ Currently under construction as of 8/8/2020.
 41. Added dynamic mail address detection (by dictionary)
 42. Added mail encryption/decryption support
 43. Fixed downloads never starting after previous completed/failed download session
+44. Fixed kernel panic on kernel config update
