@@ -1192,3 +1192,4 @@ Currently under construction as of 8/8/2020.
 40. Added attachments support for sending mail
 41. Added dynamic mail address detection (by dictionary)
 42. Added mail encryption/decryption support
+43. Fixed downloads never starting after previous completed/failed download session
