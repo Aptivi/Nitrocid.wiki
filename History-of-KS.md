@@ -1196,3 +1196,4 @@ Currently under construction as of 8/8/2020.
 44. Fixed kernel panic on kernel config update
 45. Added `put` command that does the exact opposite of `get` command
 46. Restored the `ping` command that got removed some versions back
+47. Fixed mail not being able to connect once you disconnect
