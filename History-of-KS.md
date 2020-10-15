@@ -1198,3 +1198,4 @@ Currently under construction as of 8/8/2020.
 46. Restored the `ping` command that got removed some versions back
 47. Fixed mail not being able to connect once you disconnect
 48. Added Debian color theme
+49. Notifications are now suppressed on screensavers
