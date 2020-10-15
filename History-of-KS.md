@@ -1199,3 +1199,4 @@ Currently under construction as of 8/8/2020.
 47. Fixed mail not being able to connect once you disconnect
 48. Added Debian color theme
 49. Notifications are now suppressed on screensavers
+50. chmotd and chmal now open text editor shell when no arguments were provided.
