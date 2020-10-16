@@ -1200,3 +1200,4 @@ Currently under construction as of 8/8/2020.
 48. Added Debian color theme
 49. Notifications are now suppressed on screensavers
 50. chmotd and chmal now open text editor shell when no arguments were provided.
+51. Partially fixed timed screensaver being messed up when trying to exit it.
