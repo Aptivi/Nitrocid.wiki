@@ -1162,7 +1162,7 @@ Currently under construction as of 8/8/2020.
 10. Date and time are now localizable
 11. Terminal title now changes accordingly when executing commands
 12. Fixed not being able to access files and folders outside current drives
-13. Added bouncing text screensaver
+13. Added bouncing text and dissolve screensaver
 14. Made more API-friendly
 15. Reimplemented unit tests (for Visual Studio devs)
 16. Added append mode to output command redirection
