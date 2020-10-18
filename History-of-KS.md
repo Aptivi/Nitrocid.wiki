@@ -1197,7 +1197,7 @@ Currently under construction as of 8/8/2020.
 45. Added `put` command that does the exact opposite of `get` command
 46. Restored the `ping` command that got removed some versions back
 47. Fixed mail not being able to connect once you disconnect
-48. Added Debian color theme
+48. Added Debian, NFSHP-Cop, and NFSHP-Racer color themes
 49. Notifications are now suppressed on screensavers
 50. chmotd and chmal now open text editor shell when no arguments were provided.
 51. Partially fixed timed screensaver being messed up when trying to exit it.
