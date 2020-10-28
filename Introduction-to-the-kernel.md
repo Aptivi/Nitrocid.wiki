@@ -1,12 +1,12 @@
-What is the Kernel? How about Kernel Simulator?
+## What is the Kernel? How about Kernel Simulator?
 
 The kernel in general is a computer program that is the core of a computer's operating system, with complete control over everything in the system. On most systems, it is one of the first programs loaded on start-up (after the bootloader). It handles the rest of start-up as well as input/output requests from software, translating them into data-processing instructions for the central processing unit. It handles memory and peripherals like keyboards, monitors, printers, and speakers.
 
 However Kernel Simulator is the actual first Simulation, and not Emulation, app that can simulate these kinds of behaviors, except it's limited as we're still in the Alpha stage, and it's also showing you the transition on how is our kernel improved and built over time. Starting from 0.0.5.6, we have implemented support for kernel simulation under Unix systems. The first version is extremely limited, and so we can use it as an example on how the kernel was built. The first version can also be fit on the diskettes as it doesn't exceed 1.44MB floppy disk limits. You can even sell the floppy disk of our simulator to your local computing museum for everyone to see how the kernel was first built.
 
-The history of Unix and Linux.
+### The history of Unix and Linux.
 
-What is Unix? and what happened in the past?
+#### What is Unix? and what happened in the past?
 
 Unix is a family of multitasking, multiuser computer operating systems that derive from the original AT&T Unix, development starting in the 1970s at the Bell Labs research center by Ken Thompson, Dennis Ritchie, and others.
 
@@ -24,7 +24,7 @@ During the late 1970s and early 1980s, the influence of Unix in academic circles
 
 In the 1990s, Unix and Unix-like systems grew in popularity as BSD and Linux distributions were developed through collaboration by a worldwide network of programmers. In 2000, Apple released Darwin, also a Unix system, which became the core of the Mac OS X operating system, which was later renamed macOS.
 
-How about Linux?
+#### How about Linux?
 
 Linux is a family of free and open-source software operating systems built around the Linux kernel. Typically, Linux is packaged in a form known as a Linux distribution (or distro for short) for both desktop and server use. The defining component of a Linux distribution is the Linux kernel, an operating system kernel first released on September 17, 1991, by Linus Torvalds.
 
@@ -46,13 +46,13 @@ Greg Kroah-Hartman is the lead maintainer for the Linux kernel and guides its de
 
 Linux vendors and communities combine and distribute the kernel, GNU components, and non-GNU components, with additional package management software in the form of Linux distributions.
 
-Brief description for our Kernel aka Eofla Kernel
+#### Brief description for our Kernel aka Eofla Kernel
 
-The kernel is built from scratch, and the first public Simulator version was built at 23 February, 2018. Currently, the Simulator grabs hardware information via Windows Management Instrumentation (WMI) which provides every information for your hardware, including the processor, RAM, graphics card, BIOS, and hard drive. It provides a built-in shell named Unified Eofla SHell (UESH) that will later be a kernel initialization program as known as InitiaOE which runs UESH if run on multiuser and uesh-maint if run on maintenance mode.
+The kernel is built from scratch, and the first public Simulator version was built at 23 February, 2018. Currently, the Simulator grabs hardware information via Windows Management Instrumentation (WMI) or files in Linux which provides every information for your hardware, including the processor, RAM, and hard drive. It provides a built-in shell named Unified Eofla SHell (UESH) that will later be a kernel initialization program as known as InitiaOE which runs UESH if run on multiuser and uesh-maint if run on maintenance mode.
 
 Currently, it has a debugging feature that debugs the kernel on what's going on and saves it to a file. The debugger is useful to track issues with the kernel.
 
-Sources
+## Sources
 
 1. [https://en.wikipedia.org/wiki/Kernel_(operating_system)](https://en.wikipedia.org/wiki/Kernel_(operating_system))
 2. [https://en.wikipedia.org/wiki/Unix](https://en.wikipedia.org/wiki/Unix)

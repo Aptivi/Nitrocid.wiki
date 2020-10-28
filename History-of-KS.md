@@ -1,6 +1,6 @@
 ## Pre-release
 
-Before the release of 0.0.1, we are working on the PowerPoint OS collection almost 2 years ago, and that used VBA (VB6) macros on Office 2007, and while we are working on the PUNIX-based PPT OS, the macro amount is too much so we have removed the entire OS remaining only 2 OS. In that way, we have learned how to develop VB.NET, and started to think about what did nobody do, and we started to think about the kernels, and because it's impossible to make a bootable kernel except that if we have Cosmos, we have did a simulator that does the equivalent way of booting.
+Before the release of 0.0.1, we are working on the PowerPoint OS collection almost 2 years ago, and that used VBA (VB6) macros on Office 2007, and while we are working on the PUNIX-based PPT OS, the macro amount is too much so we have removed the entire OS remaining only 2 OS. In that way, we have learned how to develop VB.NET, and started to think about what did nobody do, and we started to think about the kernels, and because it's impossible to make a bootable kernel except that if we have Cosmos, we have done a simulator that does the equivalent way of booting.
 
 We wrote the kernel booting procedure, log-in, and the shell which includes commands. When we finished, we have initialized our Git repository sitting around the EoflaOE account on GitHub as our coding management system, because it isn't right to release the GNU GPL software WITHOUT the source code.
 
@@ -1171,7 +1171,7 @@ Currently under construction as of 8/8/2020.
 19. Improved compatibility with mods
 20. Now kernel can reset itself to factory settings by running KS with `reset` command line argument
 21. Added ability to move mails
-22. Added Catalan, Somali, Azerbaijani, and Filipino languages
+22. Added Catalan, Somali, Azerbaijani, Maltese, and Filipino languages
 23. Added weather command that allows you to see the current state of weather in specified city. Uses OpenWeatherMap
 24. Added mod support for FTP shell, text shell, and mail shell
 25. Now events can be adapted with arguments
@@ -1203,3 +1203,4 @@ Currently under construction as of 8/8/2020.
 51. Partially fixed timed screensaver being messed up when trying to exit it.
 52. Time/date in corner now respects culture settings
 53. Credentials can be provided to `get` and `put` commands
+54. Fixed nasty bug which lets you change `chpwd` when you're not an administrator.

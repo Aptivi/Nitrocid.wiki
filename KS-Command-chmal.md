@@ -21,11 +21,14 @@ You can view the placeholders below:
 * `<summertimezone>`: Gets the system daylight saving time zone (Ex: Syria Daylight Time)
 * `<system>`: Gets the operating system
 
+If no arguments are specified, the text editor shell will open to the path of MAL text file.
+
 ### Command usage
 
-* chmal (message)
+* chmal [message]
 
 ### Examples
 
+* chmal: It takes you to the text editor shell opened at the path of MAL text file.
 * chmal This computer is turned on at (shortdate) (shorttime): It changes your MOTD after login to the message specified, with the placeholders included in the message.
 * chmal Welcome to the kernel, (user)! Your system time zone is (timezone): It changes your MOTD after login to the message specified, with the `<timezone>` placeholder included in the message to get current standard time zone.

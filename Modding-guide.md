@@ -14,10 +14,9 @@ Yes, but first check out `Screensaver modding guide` manual page for instruction
 
 1. On the Start Page, click on New Project
 2. Click on Empty Project, select VB or C#, and name your mod or modpack. Make sure the project directory is set to your KSMods directory in your home folder. When you're finished, click OK.
-3. Right-click on References on the Solution Explorer, and press Add Reference...
-4. Click on the Browse... button, and locate your Kernel Simulator executable file (the file you just ran)
-5. When you click OK on Open File, you will see that your KS executable files is added to the reference list.
-6. Make sure it has the checkbox that is checked on it, and click on OK.
+3. Right-click on References on the Solution Explorer, and press `Manage NuGet packages...`
+4. Find `KS` and install it. Choose any version that's compatible with your mod.
+5. You will see that your KS executable files is added to the references.
 7. Right-click on the project, not the solution
 8. Change the application type to Class Library
 9. On the Compile section, click on Build Events, then write this on the Post-build event command line:

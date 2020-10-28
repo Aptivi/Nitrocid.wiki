@@ -12,16 +12,19 @@ Available languages:
 
 - arb: Arabic transliterated language
 - arb-T: Arabic translated language
+- azr: Azerbaijan language
 - ben: Bengali transliterated language
 - ben-T: Bengali translated language
 - chi: Chinese transliterated language
 - chi-T: Chinese translated language
 - cro: Croatian language
+- ctl: Catalan language
 - cze: Czech language
 - dan: Danish language
 - dtc: Dutch language
 - eng: English language (default)
 - fin: Finnish language
+- flp: Filipino language
 - fre: French language
 - ger: German language
 - ind: Hindi transliterated language
@@ -33,6 +36,7 @@ Available languages:
 - kor: Korean transliterated language
 - kor-T: Korean translated language
 - mal: Malay language
+- mts: Maltest language
 - nwg: Norwegian language
 - pol: Polish language
 - ptg: Portuguese language
@@ -42,9 +46,11 @@ Available languages:
 - rus: Russian transliterated language
 - rus-T: Russian translated language
 - slo: Slovak language
+- som: Somali language
 - spa: Spanish language
+- srb: Serbian transliterated language
+- srb-T: Serbian translated language
 - swe: Swedish language
-- tky: Turkish language
 - uzb: Uzbek language
 - vtn: Vietnamese language
 
