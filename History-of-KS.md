@@ -1204,3 +1204,4 @@ Currently under construction as of 8/8/2020.
 52. Time/date in corner now respects culture settings
 53. Credentials can be provided to `get` and `put` commands
 54. Fixed nasty bug which lets you change `chpwd` when you're not an administrator.
+55. Fixed high CPU usage when remote debugger is on
