@@ -74,6 +74,7 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. `sumfiles <algorithm> <directory> [output]`: Calculates the MD5, SHA1, or SHA256 sums of the files in the specified directory.
 1. `sysinfo`: You can show your system information, as well as the kernel settings.
 1. `usermanual`: Opens the Kernel Simulator wiki
+40. `verify <MD5/SHA1/SHA256> <calculatedhash> <hashfile/expectedhash> <file>`: Verifies a file.
 40. `weather <cityID>`: Gets weather information for a city.
 
 ## Scripting commands
