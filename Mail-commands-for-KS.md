@@ -13,6 +13,7 @@ The mail shell, invoked by `lsmail`, is one of the shells available in the kerne
 1. mvall: Moves all messages from a specified sender to another directory.
 1. read: Reads a message.
 1. readenc: Reads an encrypted message. You should have the sender's GPG public key.
+1. ren: Renames a directory.
 1. rm: Removes a message.
 1. rmall: Removes all messages from a specified sender.
 1. rmdir: Removes a mail directory
