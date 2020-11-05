@@ -1146,7 +1146,7 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 1. Fixed messup on console output redirection
 2. Added notification when config fails to be read
 
-## KS 0.0.12.0, a huge release
+## KS 0.0.12.0, a huge release (11/6/2020)
 
 1. Updated libraries
 2. Added builtin configuration tool
