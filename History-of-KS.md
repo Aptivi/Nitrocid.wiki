@@ -1204,3 +1204,10 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 54. Fixed nasty bug which lets you change `chpwd` when you're not an administrator.
 55. Fixed high CPU usage when remote debugger is on
 56. Added new commands
+
+## KS 0.0.12.1 - WIP
+
+Currently WIP as of 11/6/2020
+
+1. Fixed variables not being parsed in translated versions of Punjabi messages
+2. Fixed some strings not being translated
