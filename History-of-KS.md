@@ -1211,3 +1211,5 @@ Currently WIP as of 11/6/2020
 
 1. Fixed variables not being parsed in translated versions of Punjabi messages
 2. Fixed some strings not being translated
+3. Fixed SSH connection error even after successful connection
+4. Fixed high CPU usage when connected to an SSH server
