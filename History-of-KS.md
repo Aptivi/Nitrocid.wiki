@@ -1205,11 +1205,13 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 55. Fixed high CPU usage when remote debugger is on
 56. Added new commands
 
-## KS 0.0.12.1 - WIP
-
-Currently WIP as of 11/6/2020
+## KS 0.0.12.1 (11/22/2020)
 
 1. Fixed variables not being parsed in translated versions of Punjabi messages
 2. Fixed some strings not being translated
 3. Fixed SSH connection error even after successful connection
 4. Fixed high CPU usage when connected to an SSH server
+
+## KS 0.0.12.2 - WIP
+
+Currently WIP as of 11/24/2020.
