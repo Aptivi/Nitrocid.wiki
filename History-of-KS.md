@@ -1212,6 +1212,15 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 3. Fixed SSH connection error even after successful connection
 4. Fixed high CPU usage when connected to an SSH server
 
+## The Truth of SSH.NET 2020.0.0 Beta 1
+
+In development versions of 0.0.12.0, we've upgraded SSH.NET to 2020.0.0-beta1 hoping that it would some day have a full release for the SSH library that Kernel Simulator uses. When we've reached the final version of 0.0.12, we've seen that SSH.NET is still on 2020.0.0-beta1 instead of continuing development, so we've left it.
+
+After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've seen an error message about SSH.NET, so we've installed 2020.0.0-beta1 first, then installed KS, and found that NuGet installed it successfully. Because this brings extra steps and we wanted simplicity, we've decided to downgrade SSH.NET to 2016.1.0 as its latest stable version.
+
 ## KS 0.0.12.2 - WIP
 
 Currently WIP as of 11/24/2020.
+
+1. Reverted to SSH.NET version 2016.1.0 as it fixes NuGet installation error under normal circumstances. For more info, consult "The truth of SSH.NET 2020.0.0 Beta 1"
+2. Bug fixes and general improvements
