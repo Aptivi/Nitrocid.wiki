@@ -1228,3 +1228,4 @@ Currently WIP as of 11/24/2020.
 4. Fixed multi command colon not working for mods and aliases
 5. Fixed injected commands failing with a shell error
 6. Fixed newline on input line in cmdinject argument
+7. Added help page for real cmdline args for KS
