@@ -1224,3 +1224,4 @@ Currently WIP as of 11/24/2020.
 
 1. Reverted to SSH.NET version 2016.1.0 as it fixes NuGet installation error under normal circumstances. For more info, consult "The truth of SSH.NET 2020.0.0 Beta 1"
 2. Bug fixes and general improvements
+3. Fixed shell error trying to use multi commands in some cases
