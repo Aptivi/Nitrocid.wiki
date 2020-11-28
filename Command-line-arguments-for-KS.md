@@ -13,3 +13,4 @@ choco install ks
 1. testInteractive: Opens the test interactive shell.
 1. debug: Alternative way to turn on kernel debugging.
 1. args: Makes the kernel prompt the user to write arguments on boot.
+1. help: Opens help page for command-line arguments
