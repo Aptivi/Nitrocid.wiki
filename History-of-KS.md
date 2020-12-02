@@ -1218,9 +1218,7 @@ In development versions of 0.0.12.0, we've upgraded SSH.NET to 2020.0.0-beta1 ho
 
 After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've seen an error message about SSH.NET, so we've installed 2020.0.0-beta1 first, then installed KS, and found that NuGet installed it successfully. Because this brings extra steps and we wanted simplicity, we've decided to downgrade SSH.NET to 2016.1.0 as its latest stable version.
 
-## KS 0.0.12.2 - WIP
-
-Currently WIP as of 11/24/2020.
+## KS 0.0.12.2 - (11/29/2020)
 
 1. Reverted to SSH.NET version 2016.1.0 as it fixes NuGet installation error under normal circumstances. For more info, consult "The truth of SSH.NET 2020.0.0 Beta 1"
 2. Bug fixes and general improvements
