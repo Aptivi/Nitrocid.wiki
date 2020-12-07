@@ -1233,6 +1233,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 Currently WIP as of 12/5/2020
 
 1. Fixed artifacts in Swahili
+2. Fixed inconsistencies regarding rexec command
 
 ## KS 0.0.13.0 WIP
 
