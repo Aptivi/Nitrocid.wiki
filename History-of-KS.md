@@ -1234,6 +1234,7 @@ Currently WIP as of 12/5/2020
 
 1. Fixed artifacts in Swahili
 2. Fixed inconsistencies regarding rexec command
+3. Fixed RPC commands not listening
 
 ## KS 0.0.13.0 WIP
 
