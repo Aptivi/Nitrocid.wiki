@@ -1227,3 +1227,11 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 5. Fixed injected commands failing with a shell error
 6. Fixed newline on input line in cmdinject argument
 7. Added help page for real cmdline args for KS
+
+## KS 0.0.12.3 WIP
+
+Currently WIP as of 12/5/2020
+
+## KS 0.0.13.0 WIP
+
+Currently WIP as of 12/5/2020
