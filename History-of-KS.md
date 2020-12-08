@@ -1228,9 +1228,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 6. Fixed newline on input line in cmdinject argument
 7. Added help page for real cmdline args for KS
 
-## KS 0.0.12.3 WIP
-
-Currently WIP as of 12/5/2020
+## KS 0.0.12.3 (12/8/2020)
 
 1. Fixed artifacts in Swahili
 2. Fixed inconsistencies regarding rexec command
