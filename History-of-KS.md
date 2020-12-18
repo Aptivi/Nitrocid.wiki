@@ -1241,3 +1241,4 @@ Currently WIP as of 12/5/2020
 1. Added SHA512 encryption algorithm
 2. Added SFTP
 3. Fixed console formats in FTP and SFTP
+4. Added new string placeholder for host name

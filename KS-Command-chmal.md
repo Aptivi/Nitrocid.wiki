@@ -13,6 +13,7 @@ It also has placeholder support, like if you have `<shortdate>` and `<longtime>`
 You can view the placeholders below:
 
 * `<user>`: Gets the current user name (Ex: joe)
+* `<host>`: Gets the current host name
 * `<shortdate>`: Gets the system date in MM/DD/YYYY format (Ex: 12/7/2018)
 * `<longdate>`: Gets the system date in `<DayName>`, `<MonthName>` DD, YYYY format (Ex: Friday, December 7, 2018)
 * `<shorttime>`: Gets the system time in HH:MM format (Ex: 4:30)
