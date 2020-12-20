@@ -1234,9 +1234,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 2. Fixed inconsistencies regarding rexec command
 3. Fixed RPC commands not listening
 
-## KS 0.0.13.0 WIP
-
-Currently WIP as of 12/5/2020
+## KS 0.0.13.0 (12/20/2020)
 
 1. Added SHA512 encryption algorithm
 2. Added SFTP
