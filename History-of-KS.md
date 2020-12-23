@@ -1242,3 +1242,9 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 4. Added new string placeholder for host name
 5. Added custom shell prompt style
 6. Fixed password field being accessible to mods
+
+## KS 0.0.13.1 (WIP)
+
+Currently WIP as of 12/21/2020
+
+1. Added current directory placeholder
