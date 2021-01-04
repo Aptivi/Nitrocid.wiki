@@ -1250,3 +1250,6 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.14.0 (WIP)
 
 Currently WIP as of 12/25/2020
+
+1. Added executable file running
+2. Fixed NullReferenceException when parsing Nothing in all printing commands in TextWriterColor
