@@ -1253,3 +1253,5 @@ Currently WIP as of 12/25/2020
 
 1. Added executable file running
 2. Fixed NullReferenceException when parsing Nothing in all printing commands in TextWriterColor
+3. Updated libraries
+4. Used Inxi.NET for hardware probing
