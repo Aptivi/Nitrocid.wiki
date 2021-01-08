@@ -64,6 +64,7 @@ Each entry mentioned below can take either True, or False.
 6. Log FTP IP address: Whether or not to log FTP IP address in the debugger log.
 7. Return only first FTP profile: If true, uses the first working profile to connect to the FTP server.
 8. Show progress bar while downloading or uploading from `get` or `put` command: Self-explanatory
+9. Show mail message preview: Self-explanatory
 
 ### Screensaver
 
