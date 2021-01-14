@@ -1257,3 +1257,4 @@ Currently WIP as of 12/25/2020
 4. Used Inxi.NET for hardware probing
 5. Added mail message preview implementation
 6. Fixed inconsistencies in network section of settings command
+7. Removed `listdrives` and `listparts` in favor of `sysinfo` showing hard drive information

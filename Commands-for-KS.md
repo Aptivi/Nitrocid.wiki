@@ -18,18 +18,16 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. `debuglog`: You can check your debugging logs without having to go to the file explorer located at your user profile and open the text editor/viewer on kernelDbg.log. When it was first appeared, you can only view debugging logs directly from the kernel that has debugging enabled.
 1. `disconndbgdev <address>`: Disconnects a debug device
 1. `lsdbgdev`: Lists all debug devices that are connected
-1. `listdrives`: List all parsed drives
-1. `listparts <drivenum>`: List all partitions in a selected drive (zero-based)
 1. `netinfo`: You can check your network status and network interface information, including WiFi support. You can also use this for troubleshooting problems with the network, and you can look at the packets that has an error.
 1. `perm <username> <1=Administrator/2=Disabled> <1=Allow/2=Disallow>`: You can manage user's permission settings. Right now, we only support disabling and enabling accounts, as well as making the specified user administrator.
 1. `rmuser <username>`: You can remove usernames, but you can't remove yours, if the specified user doesn't want to use the computer, or is uninvited, or is redundant.
 1. `rdebug`: Enables or disables remote debugging functionality
 1. `reloadconfig`: You can reload the configuration file to read the new changes, but the changes will be applied after you restart the kernel.
 1. `reloadmods`: Reloads all the kernel modifications
-23. `reloadsaver <modnameSS.m>`: Reloads the specified screensaver mod file
+1. `reloadsaver <modnameSS.m>`: Reloads the specified screensaver mod file
 1. `rexec <address> <command>`: Remotely executes a command in another kernel instance (other PC)
 1. `setsaver <saver/modnameSS.m>`: You can set your screensaver of your choice or your customized one as the default one, and if you plan to use customized screensavers, you should name your extension as `<ScreensaverName>SS.m` to be recognized as a screensaver, not as an extension.
-25. `settings`: Changes kernel settings.
+1. `settings`: Changes kernel settings.
 1. `unblockdbgdev <address>`: You can unblock an IP address so it can enter remote debug again.
 1. `update`: Checks for updates, and if it found one, it tells you.
 
@@ -51,13 +49,13 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. `lockscreen`: You can lock your screen and show your default screensaver set by you or by the kernel. Default screensaver is Matrix.
 1. `loteresp`: Starts the Love/Hate comment responder game
 1. `logout`: You can log off your account when you're finished working.
-17. `lsmail [mailaddress]`: Opens the mail shell to your mail account.
+1. `lsmail [mailaddress]`: Opens the mail shell to your mail account.
 1. `mathbee`: Starts the mathematical bee game
 1. `md <directory>`: You can make your directory on the root directory.
 1. `mkfile <file>`: You can create your file under any name.
 1. `move <source> <target>`: Moves the source file to the destination
-22. `ping <address1> <address2> ...`: Pings addresses.
-23. `put <file> <URL> [username]`: Uploads a file to the URL using a file.
+1. `ping <address1> <address2> ...`: Pings addresses.
+1. `put <file> <URL> [username]`: Uploads a file to the URL using a file.
 1. `rd <directory>`: You can remove a directory.
 1. `reboot`: You can restart your kernel if you have made manual or tool configuration changes for them to be reflected, or if you want to see the boot sequence again.
 1. `savescreen`: You can show the screensaver to prevent screen burn-outs.
@@ -74,8 +72,8 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. `sumfiles <algorithm> <directory> [output]`: Calculates the MD5, SHA1, or SHA256 sums of the files in the specified directory.
 1. `sysinfo`: You can show your system information, as well as the kernel settings.
 1. `usermanual`: Opens the Kernel Simulator wiki
-40. `verify <MD5/SHA1/SHA256> <calculatedhash> <hashfile/expectedhash> <file>`: Verifies a file.
-40. `weather <cityID>`: Gets weather information for a city.
+1. `verify <MD5/SHA1/SHA256> <calculatedhash> <hashfile/expectedhash> <file>`: Verifies a file.
+1. `weather <cityID>`: Gets weather information for a city.
 
 ## Scripting commands
 
