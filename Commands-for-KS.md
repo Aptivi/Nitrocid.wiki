@@ -60,7 +60,6 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. `reboot`: You can restart your kernel if you have made manual or tool configuration changes for them to be reflected, or if you want to see the boot sequence again.
 1. `savescreen`: You can show the screensaver to prevent screen burn-outs.
 1. `search <string> <file>`: Searches for a specific string in a specific file.
-1. `setcolors <inputColor/def> <licenseColor/def> <contKernelErrorColor/def> <uncontKernelErrorColor/def> <hostNameShellColor/def> <userNameShellColor/def> <backgroundColor/def> <neutralTextColor/def> <cmdListColor/def> <cmdDefColor/def> <stageColor/def> <errorColor/def>`: You can set the kernel colors.
 1. `setthemes <theme>`: You can set the color set for your kernel, as known as themes.
 1. `shownotifs`: Shows the notifications.
 1. `showtd`: You can show your current time and date, as well as your timezone.
