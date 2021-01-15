@@ -1258,3 +1258,5 @@ Currently WIP as of 12/25/2020
 5. Added mail message preview implementation
 6. Fixed inconsistencies in network section of settings command
 7. Removed `listdrives` and `listparts` in favor of `sysinfo` showing hard drive information
+8. Added color change to Settings, removing `setcolors`
+9. 
