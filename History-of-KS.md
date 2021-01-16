@@ -1259,4 +1259,6 @@ Currently WIP as of 12/25/2020
 6. Fixed inconsistencies in network section of settings command
 7. Removed `listdrives` and `listparts` in favor of `sysinfo` showing hard drive information
 8. Added color change to Settings, removing `setcolors`
-9. 
+9. Added a way to get the target link in SFTP directory listing
+10. Fixed NullReferenceException when trying to change remote SFTP directory
+11. Fixed local SFTP directory not changing
