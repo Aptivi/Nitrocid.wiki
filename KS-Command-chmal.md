@@ -22,6 +22,17 @@ You can view the placeholders below:
 * `<timezone>`: Gets the system standard time zone (Ex: Egypt Standard Time)
 * `<summertimezone>`: Gets the system daylight saving time zone (Ex: Syria Daylight Time)
 * `<system>`: Gets the operating system
+* `<ftpuser>`: Gets the current FTP user
+* `<ftpaddr>`: Gets the current FTP address
+* `<mailuser>`: Gets the current mail user or e-mail address
+* `<mailaddr>`: Gets the current mail server address
+* `<sftpuser>`: Gets the current SFTP user
+* `<sftpaddr>`: Gets the current SFTP address
+* `<currentftpdirectory>`: Gets the current FTP remote directory
+* `<currentftplocaldirectory>`: Gets the current FTP local directory
+* `<currentmaildirectory>`: Gets the current mail directory
+* `<currentsftpdirectory>`: Gets the current SFTP remote directory
+* `<currentsftplocaldirectory>`: Gets the current SFTP local directory
 
 If no arguments are specified, the text editor shell will open to the path of MAL text file.
 

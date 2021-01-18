@@ -1262,3 +1262,5 @@ Currently WIP as of 12/25/2020
 9. Added a way to get the target link in SFTP directory listing
 10. Fixed NullReferenceException when trying to change remote SFTP directory
 11. Fixed local SFTP directory not changing
+12. Added custom shell input prompt support
+13. Removed Slot Probe in favor of rewritten hardware probe

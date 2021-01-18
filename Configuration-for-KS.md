@@ -49,10 +49,12 @@ Each entry mentioned below can take either False, or True.
 
 ### Shell
 
-Each entry mentioned below can take either True, or False.
-
 1. Colored Shell: You can add support for coloring the shell.
 2. Simplified Help Command: You can list the commands in the comma-separated form.
+3. Prompt Style: Prompt style. Leave blank to use default style. It only affects the main shell. Placeholders here are parsed.
+4. FTP Prompt Style: Prompt style. Leave blank to use default style. It only affects the FTP shell. Placeholders here are parsed.
+5. Mail Prompt Style: Prompt style. Leave blank to use default style. It only affects the mail shell. Placeholders here are parsed.
+6. SFTP Prompt Style: Prompt style. Leave blank to use default style. It only affects the SFTP shell. Placeholders here are parsed.
 
 ### Network
 
