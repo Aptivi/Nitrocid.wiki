@@ -1264,3 +1264,4 @@ Currently WIP as of 12/25/2020
 11. Fixed local SFTP directory not changing
 12. Added custom shell input prompt support
 13. Removed Slot Probe in favor of rewritten hardware probe
+14. Added Bouncing Block Screensaver
