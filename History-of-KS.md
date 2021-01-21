@@ -1247,9 +1247,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Added current directory placeholder
 
-## KS 0.0.14.0 (WIP)
-
-Currently WIP as of 12/25/2020
+## KS 0.0.14.0 (1/21/2021)
 
 1. Added executable file running
 2. Fixed NullReferenceException when parsing Nothing in all printing commands in TextWriterColor
