@@ -1267,4 +1267,4 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.14.1 (WIP)
 
 1. Fixed wrong UESH message if command is not found
-2. 
+2. DoCalc is obsolete
