@@ -77,11 +77,13 @@ Each entry mentioned below can take either False, or True.
 1. GlitterColor - Activate 255 Color Mode: See above
 1. Lines - Activate 255 Color Mode: See above
 1. Dissolve - Activate 255 Color Mode: See above
+1. BouncingBlock - Activate 255 Color Mode: See above
 1. ColorMix - Activate True Color Mode: If true, uses true colors.
 1. Disco - Activate True Color Mode: See above
 1. GlitterColor - Activate True Color Mode: See above
 1. Lines - Activate True Color Mode: See above
 1. Dissolve - Activate True Color Mode: See above
+1. BouncingBlock - Activate True Color Mode: See above
 1. Disco - Cycle Colors: Cycles the colors based on the color mode instead of random colors.
 1. BouncingText - Text Shown: The text that is shown in BouncingText. If the text is longer than console width, it will be truncated by 15 characters.
 
