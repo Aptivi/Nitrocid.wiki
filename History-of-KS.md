@@ -1269,3 +1269,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 1. Fixed wrong UESH message if command is not found
 2. DoCalc is obsolete
 3. Now bouncing block settings are customizable
+
+## KS 0.0.14.2 (2/1/2021)
+
+1. Added mitigation for Windows 10 NTFS corruption and BSOD
