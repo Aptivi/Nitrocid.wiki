@@ -1282,3 +1282,4 @@ This version of KS is WIP as of 2/1/2021.
 2. Allowed specifying city name in weather command
 3. Made `calc` use string evaluator
 4. Fixed NullReferenceException when running maintenance mode
+5. Added Irish and Welsh languages
