@@ -1277,3 +1277,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.15.0 (WIP)
 
 This version of KS is WIP as of 2/1/2021.
+
+1. Added BedOS, 3Y-Diamond, and TealerOS colors
+2. Allowed specifying city name in weather command
+3. Made `calc` use string evaluator
