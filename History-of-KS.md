@@ -1283,3 +1283,4 @@ This version of KS is WIP as of 2/1/2021.
 3. Made `calc` use string evaluator
 4. Fixed NullReferenceException when running maintenance mode
 5. Added Irish and Welsh languages
+6. Now time offsets can display a plus sign
