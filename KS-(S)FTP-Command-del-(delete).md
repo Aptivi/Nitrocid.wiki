@@ -1,4 +1,4 @@
-## delete or del FTP command
+## delete or del (S)FTP command
 
 ### Summary
 

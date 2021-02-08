@@ -1,4 +1,4 @@
-## changeremotedir or cdr FTP command
+## changeremotedir or cdr (S)FTP command
 
 ### Summary
 

@@ -1,4 +1,4 @@
-## listremote or lsr FTP command
+## listremote or lsr (S)FTP command
 
 ### Summary
 

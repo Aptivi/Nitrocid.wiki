@@ -1,4 +1,4 @@
-## currremotedir or pwdr FTP command
+## currremotedir or pwdr (S)FTP command
 
 ### Summary
 

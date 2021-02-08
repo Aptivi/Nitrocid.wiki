@@ -1,4 +1,4 @@
-## upload or put FTP command
+## upload or put (S)FTP command
 
 ### Summary
 
