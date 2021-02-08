@@ -1285,5 +1285,5 @@ This version of KS is WIP as of 2/1/2021.
 5. Added Irish and Welsh languages
 6. Now time offsets can display a plus sign
 7. General improvements
-8. Added two new text edit commands
+8. Added new text edit commands, including `querychar`
 9. Fixed new instances of text editor not "opening" files after closing the first session
