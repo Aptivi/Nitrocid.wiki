@@ -1287,3 +1287,4 @@ This version of KS is WIP as of 2/1/2021.
 7. General improvements
 8. Added new text edit commands, including `querychar`
 9. Fixed new instances of text editor not "opening" files after closing the first session
+10. Added progress implementation to notification system
