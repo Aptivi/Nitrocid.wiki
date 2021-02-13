@@ -1290,3 +1290,4 @@ This version of KS is WIP as of 2/1/2021.
 10. Added progress implementation to notification system
 11. Fixed console output messup in certain situations
 12. Users are free to turn on/off text edit autosave and set interval
+13. Added text changed indicator
