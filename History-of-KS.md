@@ -1293,3 +1293,4 @@ This version of KS is WIP as of 2/1/2021.
 13. Added text changed indicator
 14. Added conflict detection to mod parser
 15. Now you're free to choose to record remote debug chat logs or not
+16. Fixed crash on startup in Linux
