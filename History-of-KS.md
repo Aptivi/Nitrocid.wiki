@@ -1295,3 +1295,4 @@ This version of KS is WIP as of 2/1/2021.
 15. Now you're free to choose to record remote debug chat logs or not
 16. Fixed crash on startup in Linux
 17. Ping continues even if one device can't be pinged
+18. Screensaver timeouts are now customizable except for AptErrorSim, HackUserFromAD, and Dissolve
