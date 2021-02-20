@@ -84,6 +84,14 @@ Each entry mentioned below can take either False, or True.
 1. Lines - Activate True Color Mode: See above
 1. Dissolve - Activate True Color Mode: See above
 1. BouncingBlock - Activate True Color Mode: See above
+1. BouncingBlock - Delay in Milliseconds: Self-explanatory
+1. BouncingText - Delay in Milliseconds: Self-explanatory
+1. ColorMix - Delay in Milliseconds: Self-explanatory
+1. Disco - Delay in Milliseconds: Self-explanatory
+1. GlitterColor - Delay in Milliseconds: Self-explanatory
+1. GlitterMatrix - Delay in Milliseconds: Self-explanatory
+1. Lines - Delay in Milliseconds: Self-explanatory
+1. Matrix - Delay in Milliseconds: Self-explanatory
 1. Disco - Cycle Colors: Cycles the colors based on the color mode instead of random colors.
 1. BouncingText - Text Shown: The text that is shown in BouncingText. If the text is longer than console width, it will be truncated by 15 characters.
 
