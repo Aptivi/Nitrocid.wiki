@@ -1274,7 +1274,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Added mitigation for Windows 10 NTFS corruption and BSOD
 
-## KS 0.0.15.0 (2/20/2021)
+## KS 0.0.15.0 (2/22/2021)
 
 1. Added BedOS, 3Y-Diamond, and TealerOS colors
 2. Allowed specifying city name in weather command
@@ -1294,3 +1294,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 16. Fixed crash on startup in Linux
 17. Ping continues even if one device can't be pinged
 18. Screensaver timeouts are now customizable except for AptErrorSim, HackUserFromAD, and Dissolve
+
+## KS 0.0.15.1 (WIP)
+
+This version is WIP as of 2/20/2021.
