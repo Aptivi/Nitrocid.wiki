@@ -1298,3 +1298,5 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.15.1 (WIP)
 
 This version is WIP as of 2/20/2021.
+
+1. Fixed unlocalized strings in 0.0.15.0
