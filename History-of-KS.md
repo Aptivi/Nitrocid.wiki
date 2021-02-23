@@ -1295,8 +1295,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 17. Ping continues even if one device can't be pinged
 18. Screensaver timeouts are now customizable except for AptErrorSim, HackUserFromAD, and Dissolve
 
-## KS 0.0.15.1 (WIP)
-
-This version is WIP as of 2/20/2021.
+## KS 0.0.15.1 (2/23/2021)
 
 1. Fixed unlocalized strings in 0.0.15.0
+2. Added missing string for SSH FTP help entry
