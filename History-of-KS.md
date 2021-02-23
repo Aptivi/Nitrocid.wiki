@@ -1299,3 +1299,11 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Fixed unlocalized strings in 0.0.15.0
 2. Added missing string for SSH FTP help entry
+
+## KS 0.0.15.2 (WIP)
+
+This version is WIP as of 2/23/2021
+
+## KS 0.0.16.0 (WIP)
+
+THis version is WIP as of 2/23/2021
