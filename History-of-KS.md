@@ -1304,6 +1304,10 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 This version is WIP as of 2/23/2021
 
+1. Use vt100 terminal (nano is still flaky)
+
 ## KS 0.0.16.0 (WIP)
 
 THis version is WIP as of 2/23/2021
+
+1. Added ProgressClock screensaver
