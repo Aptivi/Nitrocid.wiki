@@ -1306,6 +1306,7 @@ This version is WIP as of 2/23/2021
 
 1. Use vt100 terminal (nano is still flaky)
 2. Fixed crash on next reboot when hardware probing fails
+3. Implemented percentage indicator for notification
 
 ## KS 0.0.16.0 (WIP)
 
