@@ -1314,3 +1314,4 @@ THis version is WIP as of 2/23/2021
 
 1. Added ProgressClock screensaver
 2. Dynamic themes support
+3. Added number of times optional argument to ping
