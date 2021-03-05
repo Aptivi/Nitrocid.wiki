@@ -1311,6 +1311,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 This version is WIP as of 3/4/2021
 
 1. Added category indicator to settings
+2. Improved sysinfo viewing in languages other than English
 
 ## KS 0.0.16.0 (WIP)
 
