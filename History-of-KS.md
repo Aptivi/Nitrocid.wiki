@@ -1312,6 +1312,7 @@ This version is WIP as of 3/4/2021
 
 1. Added category indicator to settings
 2. Improved sysinfo viewing in languages other than English
+3. Disabled cached hardware probing
 
 ## KS 0.0.16.0 (WIP)
 
