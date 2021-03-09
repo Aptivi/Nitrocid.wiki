@@ -1306,9 +1306,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 2. Fixed crash on next reboot when hardware probing fails
 3. Implemented percentage indicator for notification
 
-## KS 0.0.15.3 (WIP)
-
-This version is WIP as of 3/4/2021
+## KS 0.0.15.3 (3/9/2021)
 
 1. Added category indicator to settings
 2. Improved sysinfo viewing in languages other than English
