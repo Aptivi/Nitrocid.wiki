@@ -1312,6 +1312,10 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 2. Improved sysinfo viewing in languages other than English
 3. Disabled cached hardware probing
 
+## KS 0.0.15.4 (WIP)
+
+This version is WIP as of 3/9/2021
+
 ## KS 0.0.16.0 (WIP)
 
 This version is WIP as of 2/23/2021
