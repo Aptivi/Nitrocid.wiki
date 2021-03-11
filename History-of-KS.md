@@ -1317,6 +1317,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 This version is WIP as of 3/9/2021
 
 1. Removed listdrives and listparts help commands
+2. Now help shows message when invalid command is entered
 
 ## KS 0.0.16.0 (WIP)
 
