@@ -1322,6 +1322,8 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 This version is WIP as of 3/12/2021
 
 1. General improvements
+2. Fixed profile listing being offset by 1
+3. Use ftp:// instead of ftps:// by default
 
 ## KS 0.0.16.0 (WIP)
 
