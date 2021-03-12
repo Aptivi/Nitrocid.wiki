@@ -1337,3 +1337,4 @@ This version is WIP as of 2/23/2021
 6. Added hwinfo
 7. Restored GPU probing
 8. General improvements and bug fixes
+9. Added name support to remote debugger
