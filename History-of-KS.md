@@ -1329,3 +1329,4 @@ This version is WIP as of 2/23/2021
 4. Added two color types (Warning and Option)
 5. Added four new color themes
 6. Added hwinfo
+7. Restored GPU probing
