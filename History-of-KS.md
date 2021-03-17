@@ -1323,9 +1323,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 2. Fixed profile listing being offset by 1
 3. Use ftp:// instead of ftps:// by default
 
-## KS 0.0.15.6 (WIP)
-
-This version is WIP as of 3/12/2021
+## KS 0.0.15.6 (3/17/2021)
 
 1. General improvements
 1. Now profile answer takes more than one digit.
