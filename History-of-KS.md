@@ -1326,7 +1326,11 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.15.6 (3/17/2021)
 
 1. General improvements
-1. Now profile answer takes more than one digit.
+2. Now profile answer takes more than one digit.
+
+## KS 0.0.15.7 (3/19/2021)
+
+This version is WIP as of 3/19/2021
 
 ## KS 0.0.16.0 (WIP)
 
