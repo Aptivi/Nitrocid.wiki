@@ -1353,3 +1353,4 @@ This version is WIP as of 2/23/2021
 13. All configuration files migrated to JSON for easier access
 14. Added speed dial support for SFTP
 15. Fixed issues connecting to any FTP server using quickconnect
+16. Fixed profile selection in speed dials that contain more than 9 profiles
