@@ -1347,3 +1347,5 @@ This version is WIP as of 2/23/2021
 7. Restored GPU probing
 8. General improvements and bug fixes
 9. Added name support to remote debugger
+10. Added the cat command
+11. Fixed some filesystem API functions not neutralizing path
