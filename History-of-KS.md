@@ -1351,3 +1351,5 @@ This version is WIP as of 2/23/2021
 11. Fixed some filesystem API functions not neutralizing path
 12. Now the weather command lets you list cities
 13. All configuration files migrated to JSON for easier access
+14. Added speed dial support for SFTP
+15. Fixed issues connecting to any FTP server using quickconnect
