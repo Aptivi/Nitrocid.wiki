@@ -1353,3 +1353,4 @@ This version is WIP as of 2/23/2021
 13. Added speed dial support for SFTP
 14. Fixed issues connecting to any FTP server using quickconnect
 15. Fixed profile selection in speed dials that contain more than 9 profiles
+16. Added fast string evaluation
