@@ -1328,7 +1328,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 1. General improvements
 2. Now profile answer takes more than one digit.
 
-## KS 0.0.15.7 (3/19/2021)
+## KS 0.0.15.7 (WIP)
 
 This version is WIP as of 3/19/2021
 
@@ -1343,14 +1343,13 @@ This version is WIP as of 2/23/2021
 3. Added number of times optional argument to ping
 4. Added two color types (Warning and Option)
 5. Added four new color themes
-6. Added hwinfo
+6. Added new commands
 7. Restored GPU probing
 8. General improvements and bug fixes
 9. Added name support to remote debugger
-10. Added the cat command
-11. Fixed some filesystem API functions not neutralizing path
-12. Now the weather command lets you list cities
-13. All configuration files migrated to JSON for easier access
-14. Added speed dial support for SFTP
-15. Fixed issues connecting to any FTP server using quickconnect
-16. Fixed profile selection in speed dials that contain more than 9 profiles
+10. Fixed some filesystem API functions not neutralizing path
+11. Now the weather command lets you list cities
+12. All configuration files migrated to JSON for easier access
+13. Added speed dial support for SFTP
+14. Fixed issues connecting to any FTP server using quickconnect
+15. Fixed profile selection in speed dials that contain more than 9 profiles
