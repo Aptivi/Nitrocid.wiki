@@ -1328,11 +1328,10 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 1. General improvements
 2. Now profile answer takes more than one digit.
 
-## KS 0.0.15.7 (WIP)
-
-This version is WIP as of 3/19/2021
+## KS 0.0.15.7 (3/21/2021)
 
 1. Fixed percentage of notification not clearing
+2. Added option to set current directory from settings
 
 ## KS 0.0.16.0 (WIP)
 
