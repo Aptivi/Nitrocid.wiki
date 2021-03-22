@@ -1356,3 +1356,4 @@ This version is WIP as of 2/23/2021
 17. User will be notified if there was an error downloading debug symbols for KS
 18. Added new events
 19. Added recently fired event list
+20. Removed beep synth and debuglog commands
