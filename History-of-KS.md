@@ -1357,3 +1357,5 @@ This version is WIP as of 2/23/2021
 18. Added new events
 19. Added recently fired event list
 20. Removed beep synth and debuglog commands
+21. Added new console writers and other features to the API
+22. Fixed various bugs
