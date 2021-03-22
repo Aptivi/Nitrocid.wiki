@@ -1359,3 +1359,4 @@ This version is WIP as of 2/23/2021
 20. Removed beep synth and debuglog commands
 21. Added new console writers and other features to the API
 22. Fixed various bugs
+23. Added two new RPC commands
