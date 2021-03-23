@@ -1360,3 +1360,4 @@ This version is WIP as of 2/23/2021
 21. Added new console writers and other features to the API
 22. Fixed various bugs
 23. Added two new RPC commands
+24. Added the Anonymous permission type
