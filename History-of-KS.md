@@ -1361,3 +1361,4 @@ This version is WIP as of 2/23/2021
 22. Fixed various bugs
 23. Added two new RPC commands
 24. Added the Anonymous permission type
+25. Fixed regression about adduser
