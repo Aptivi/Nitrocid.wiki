@@ -1363,3 +1363,4 @@ This version is WIP as of 2/23/2021
 24. Added the Anonymous permission type
 25. Fixed regression about adduser
 26. Improved help command on remote debug
+27. Added dll support for mods and screensavers

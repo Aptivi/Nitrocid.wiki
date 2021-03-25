@@ -4,6 +4,8 @@ The mod is the source code file that loads on boot, and can add extensions to th
 
 This is useful if you want to add your own extensions to the kernel, like event handlers for the kernel.
 
+NOTE: Documentation renewal needed.
+
 ## Can I make my own screensaver?
 
 Yes, but first check out `Screensaver modding guide` manual page for instructions on how to add your screensaver.
