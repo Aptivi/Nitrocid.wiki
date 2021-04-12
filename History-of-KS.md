@@ -1364,3 +1364,4 @@ This version is WIP as of 2/23/2021
 25. Fixed regression about adduser
 26. Improved help command on remote debug
 27. Added dll support for mods and screensavers
+28. Fixed NullReferenceException when trying to get symlink target
