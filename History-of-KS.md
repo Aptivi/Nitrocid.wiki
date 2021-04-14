@@ -1096,6 +1096,10 @@ This release is probably the smallest major release because we have time constra
 
 1. Fixed OutOfMemory exception hashing large files
 
+## KS 0.0.10.2 (4/14/2021)
+
+1. Fixed NullReferenceException when trying to get symlink target (backported)
+
 ## Truth about sound libraries
 
 Several releases ago, we have released `speak` and `soundtest` commands using NAudio as the library to handle sounds. It has worked fine in our test environment that's running Windows. We have assumed that everything is fine, until we've done the following:
