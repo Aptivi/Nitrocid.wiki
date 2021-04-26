@@ -1375,3 +1375,4 @@ This version is WIP as of 2/23/2021
 28. Fixed NullReferenceException when trying to get symlink target
 29. Added support for truecolor in KS
 30. SSH banner will be shown
+31. Added authentication to SSH by private key
