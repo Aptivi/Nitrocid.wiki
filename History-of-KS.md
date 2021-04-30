@@ -334,6 +334,10 @@ The changelog says that it has better Error Handling for "ping" command and fixe
 3. Ping attempts can now be repeated when there is an error
 4. The unitconv help message when the user didn't enter enough arguments is now updated to reflect the new units.
 
+## KS 0.0.4.8 (WIP)
+
+This version is WIP as of 4/30/2021
+
 ## KS 0.0.4.9 (7/21/2018)
 
 The changelog says that it has better Error Handling for "unitconv" command, Added temporary aliases (not final because there is no "showaliases" command), fix some bugs, added time zones ("showtdzone", and show current time zone in "showtd"), Added "alias", "chmal", and "showmal", Made MOTD after login customizable, Allowed special characters on passwords to ensure security, Made Kernel Simulator single-instance to avoid interferences, and more.
