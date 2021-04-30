@@ -334,9 +334,12 @@ The changelog says that it has better Error Handling for "ping" command and fixe
 3. Ping attempts can now be repeated when there is an error
 4. The unitconv help message when the user didn't enter enough arguments is now updated to reflect the new units.
 
-## KS 0.0.4.8 (WIP)
+## KS 0.0.4.8 (4/30/2021)
 
-This version is WIP as of 4/30/2021
+1. Removed panicsim
+2. Fixed time and date not showing on reboot
+3. Now help displays "no help" when command is not found
+4. Fixed help usage showing if the command and arguments are written
 
 ## KS 0.0.4.9 (7/21/2018)
 
