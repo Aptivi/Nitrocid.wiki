@@ -1383,3 +1383,4 @@ This version is WIP as of 2/23/2021
 29. Added support for truecolor in KS
 30. SSH banner will be shown
 31. Added authentication to SSH by private key
+32. Added Corsican and Javanese languages
