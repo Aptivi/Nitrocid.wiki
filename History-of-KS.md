@@ -1386,3 +1386,4 @@ This version is WIP as of 2/23/2021
 32. Added Corsican and Javanese languages
 33. Added first-user trigger OOBE
 34. Now providing port is optional in sshell and sshcmd
+35. Added changing port and enabling/disabling RPC
