@@ -1388,3 +1388,4 @@ This version is WIP as of 2/23/2021
 34. Now providing port is optional in sshell and sshcmd
 35. Added changing port and enabling/disabling RPC
 36. Added cancellation support for executable processes
+37. Enhanced the test shell
