@@ -1383,7 +1383,7 @@ This version is WIP as of 2/23/2021
 29. Added support for truecolor in KS
 30. SSH banner will be shown
 31. Added authentication to SSH by private key
-32. Added Corsican, Latin, Hawaiian, and Javanese languages
+32. Added new languages
 33. Added first-user trigger OOBE
 34. Now providing port is optional in sshell and sshcmd
 35. Added changing port and enabling/disabling RPC
