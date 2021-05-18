@@ -1352,7 +1352,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 This version is WIP as of 2/23/2021
 
-1. Added ProgressClock screensaver
+1. Added new screensavers
 2. Dynamic themes support
 3. Added number of times optional argument to ping
 4. Added two color types (Warning and Option)
