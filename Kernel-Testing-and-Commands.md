@@ -1,6 +1,6 @@
 ## What is kernel testing?
 
-Kernel testing is the special feature which lets you test some parts of the kernel. Currently, it doesn't cover all of the mandatory kernel features, but it will cover everything as soon as possible in the next versions. It also lets you turn debugging on and off, so the remote debugging feature. The testing shell provides these commands:
+Kernel testing is the special feature which lets you test some parts of the kernel. Currently, it doesn't cover all of the mandatory kernel features, but it will cover everything as soon as possible in the next versions. It also lets you turn debugging on and off, and so the remote debugging feature. The testing shell provides these commands:
 
 ## print
 
@@ -10,17 +10,21 @@ Usage: `print <Color> <Line> <Message>`
 
 The types of the colors, which are used to display messages colorfully, are located below:
 ```vb.net
-    Neutral = 1
-    Input = 2
-    Continuable = 3
-    Uncontinuable = 4
-    HostName = 5
-    UserName = 6
-    License = 7
-    Gray = 8
-    HelpDef = 9
-    HelpCmd = 10
-    Stage = 11
+    Neutral = 0
+    Input = 1
+    Continuable = 2
+    Uncontinuable = 3
+    HostName = 4
+    UserName = 5
+    License = 6
+    Gray = 7
+    ListValue = 8
+    ListEntry = 9
+    Stage = 10
+    [Error] = 11
+    Warning = 12
+    [Option] = 12
+    Banner = 13
 ```
 ## printf
 
@@ -46,37 +50,7 @@ It lets you raise any event. If you have loaded mods, you can use this command f
 
 Usage: `testevent <Event>`
 
-From EventsAndExceptions.vb, there are types listed below which you can use for the `<Event>` argument:
-```vb.net
-    Public Event KernelStarted()
-    Public Event PreLogin()
-    Public Event PostLogin()
-    Public Event ShellInitialized()
-    Public Event PreExecuteCommand()
-    Public Event PostExecuteCommand()
-    Public Event KernelError()
-    Public Event ContKernelError()
-    Public Event PreShutdown()
-    Public Event PostShutdown()
-    Public Event PreReboot()
-    Public Event PostReboot()
-    Public Event PreShowScreensaver()
-    Public Event PostShowScreensaver() 'After a key is pressed after screensaver is shown
-    Public Event PreUnlock()
-    Public Event PostUnlock()
-    Public Event CommandError()
-    Public Event PreReloadConfig()
-    Public Event PostReloadConfig()
-    Public Event PreFetchNetworks()
-    Public Event PostFetchNetworks()
-    Public Event PlaceholderParsing()
-    Public Event PlaceholderParsed()
-    Public Event GarbageCollected()
-    Public Event FTPShellInitialized()
-    Public Event FTPPreExecuteCommand()
-    Public Event FTPPostExecuteCommand()
-    Public Event FTPCommandError()
-```
+Refer to [[Events for Mod Developers\|Events for Mod Developers]] for the events that can be used in the `<Event>` argument.
 
 ## probehw
 
@@ -114,35 +88,7 @@ It lets you translate strings that are found in the current language file in the
 
 Usage: `translate <Lang> <Message>`
 
-You can find strings inside the text files in the [Resources](https://github.com/EoflaOE/Kernel-Simulator/tree/master/Kernel%20Simulator/Resources) folder. Target language options:
-```
-arb = Arabic
-chi = Chinese Simplified
-cro = Croatian
-cze = Czech
-dan = Danish
-dtc = Dutch
-eng = English
-fin = Finnish
-fre = French
-ger = German
-ind = Hindi
-ita = Italian
-jpn = Japan
-kor = Korean
-mal = Malay
-ndo = Indonesian
-nwg = Norwegian
-pol = Polish
-ptg = Portuguese
-rmn = Romanian
-rus = Russian
-spa = Spanish
-swe = Swedish
-tky = Turkish
-uzb = Uzbek
-vtn = Vietnamese
-```
+You can find strings inside the text files in the [Resources](https://github.com/EoflaOE/Kernel-Simulator/tree/master/Kernel%20Simulator/Resources) folder.
 
 ## places
 
@@ -150,16 +96,7 @@ It lets you parse placeholders in the text without the option of changing color 
 
 Usage: `places <Message>`
 
-```
-<user> = Current user name
-<shortdate> = Short date format
-<longdate> = Long date format
-<shorttime> = Short time format
-<longtime> = Logn time format
-<timezone> = Current time zone
-<summertimezone> = Current summer time zone
-<system> = Operating system
-```
+Refer to PlaceParse.vb for the list of placeholders.
 
 ## loadmods
 
@@ -197,6 +134,12 @@ It lets you estimate the time taken to encode a specified string on milliseconds
 
 Usage: `testsha256 <message>`
 
+## testsha512
+
+It lets you estimate the time taken to encode a specified string on milliseconds using SHA512 algorithm.
+
+Usage: `testsha512 <message>`
+
 ## testregexp
 
 It lets you test the regular expression pattern on a specific string. It prints all matches.
@@ -230,6 +173,40 @@ Usage: `dcalend <CalendType>`
 ## listcodepages
 
 It lets you list all the available codepages installed on the system.
+
+## lscompilervars
+
+It lets you list all the compiler variables used to build Kernel Simulator.
+
+## testlistwriterstr
+
+It lets you test the list writer using the String type.
+
+## testlistwriterint
+
+It lets you test the list writer using the Integer type.
+
+## testlistwriterchar
+
+It lets you test the list writer using the Char type.
+
+## lscultures
+
+It lets you test the available cultures installed on the system.
+
+Usage: `lscultures [search]`
+
+## getcustomsaversetting
+
+It lets you get a setting from a custom saver. Load all the mods and screensavers first before using this command.
+
+Usage: `getcustomsaversetting <saver> <setting>`
+
+## setcustomsaversetting
+
+It lets you set a setting from a custom saver. Load all the mods and screensavers first before using this command.
+
+Usage: `setcustomsaversetting <saver> <setting> <value>`
 
 ## help
 

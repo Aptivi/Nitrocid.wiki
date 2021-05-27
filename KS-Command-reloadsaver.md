@@ -12,9 +12,9 @@ If you want to reflect changes on your screensaver, make some changes on your sc
 
 ### Command usage
 
-* reloadsaver ((ScreenSaverName)SS.m)
+* reloadsaver ((ScreenSaverName).ss.vb/(ScreenSaverName).ss.cs)
 
 ### Examples
 
-* reloadsaver AdvancedMatrixSS.m: It loads AdvancedMatrixSS.m into the screensaver list
-* reloadsaver SpaceSS.m: It loads SpaceSS.m into the screensaver list
+* reloadsaver AdvancedMatrix.ss.vb: It loads AdvancedMatrix.ss.vb into the screensaver list
+* reloadsaver Space.ss.cs: It loads Space.ss.cs into the screensaver list

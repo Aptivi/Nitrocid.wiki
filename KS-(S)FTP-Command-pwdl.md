@@ -1,4 +1,4 @@
-## currlocaldir or pwdl (S)FTP command
+## pwdl (S)FTP command
 
 ### Summary
 
@@ -10,5 +10,4 @@ This FTP command tells you what is the local directory you're currently looking 
 
 ### Command usage
 
-* currlocaldir
 * pwdl

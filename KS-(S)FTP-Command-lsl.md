@@ -1,4 +1,4 @@
-## listlocal or lsl (S)FTP command
+## lsl (S)FTP command
 
 ### Summary
 
@@ -12,10 +12,10 @@ You can also see the list of the files and sub-directories contained in the prev
 
 ### Command usage
 
-* listlocal/lsl [folder/..]
+* lsl [folder/..]
 
 ### Examples
 
-* listlocal: Lists the contents in the working directory
-* listlocal ..: Lists the contents in the previous working directory
+* lsl: Lists the contents in the working directory
+* lsl ..: Lists the contents in the previous working directory
 * lsl cities: Lists the contents of "cities" folder

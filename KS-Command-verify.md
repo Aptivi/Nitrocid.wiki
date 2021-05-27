@@ -21,7 +21,7 @@ If you run across a hash file that `verify` can't parse, feel free to post an is
 
 ### Command usage
 
-* verify (MD5/SHA1/SHA256) (calculatedhash) (hashfile/expectedhash) (file)
+* verify (algorithm) (calculatedhash) (hashfile/expectedhash) (file)
 
 ### Examples
 

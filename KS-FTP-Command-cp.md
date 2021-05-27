@@ -1,4 +1,4 @@
-## copy or cp FTP command
+## cp FTP command
 
 ### Summary
 
@@ -12,9 +12,9 @@ This is because FluentFTP doesn't support `.CopyFile(Source, Destination)` yet.
 
 ### Command usage
 
-* copy/cp (source) (destination)
+* cp (source) (destination)
 
 ### Examples
 
-* copy Linux Systems: Copies the Linux folder to the Systems folder
+* cp Linux Systems: Copies the Linux folder to the Systems folder
 * cp shanghai.png Cities: Copies the shanghai.png to the Cities folder

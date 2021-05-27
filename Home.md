@@ -98,3 +98,5 @@ On the right side, choose a page.
 | v0.0.15.7  |  3/21/2021   |  2/20/2022  | Supported   |
 | v0.0.15.8  |  4/14/2021   |  2/20/2022  | Supported   |
 | v0.0.16.0  |  ???         |  ???        | ???         |
+
+Documentation version 0.0.16.0 RC1

@@ -1,4 +1,4 @@
-## delete or del (S)FTP command
+## del (S)FTP command
 
 ### Summary
 
@@ -12,9 +12,9 @@ If you deleted a file while there is transmissions going on in the server, peopl
 
 ### Command usage
 
-* delete/del (file/directory)
+* del (file/directory)
 
 ### Examples
 
-* delete unwanted.txt: Delete the file named "unwanted.txt"
+* del unwanted.txt: Delete the file named "unwanted.txt"
 * del InactiveDir: Delete the folder named "InactiveDir"

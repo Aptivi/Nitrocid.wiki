@@ -10,9 +10,9 @@ Searching for strings in files is a common practice to find messages, unused mes
 
 ### Command usage
 
-* search (string) (file)
+* search (regexp) (file)
 
 ### Examples
 
 * search "Debug Menu" "DEBUG NFS.ELF": Searches for "Debug Menu" in a file "DEBUG NFS.ELF"
-* search "Welcome" "hello.txt": Searches for "Welcome" in a file "hello.txt"
+* search ^.*(\s([a-zA-Z]+\s)+)[a-zA-Z]+\.$ "hello.txt": Searches for this regular expression in a file "hello.txt"

@@ -16,4 +16,5 @@ You can make the prompt appear in two methods:
 3. cmdinject: Auto-run commands when you're logged in. You can separate multiple commands using a colon with spaces (Ex. cmdinject setthemes Bluespire : arginj debug)
 4. debug: Enables the diagnostic messages on the kernel to allow debugging. You can use it to send a bug report to us. It saves to a file.
 5. maintenance: Goes into the safe mode, which the mods will not be loaded, and the screensavers cannot be loaded.
+6. testInteractive: Enters the test shell
 6. help: Gives you tips if you're unsure what to separate
