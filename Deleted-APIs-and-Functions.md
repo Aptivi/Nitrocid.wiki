@@ -267,6 +267,9 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.5.9 - 0.0.5.11
 - Reason for deletion: Unused.
 - Likeliness to come back: Highly unlikely.
+- Returning version: v2021.5 (WIP)
+- Returning name: ReadLineWithNewLine()
+- Returning file: StreamReader.vb (Extensification)
 
 #### ReadyPath_MOD()
 
