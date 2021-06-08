@@ -45,9 +45,12 @@ Now, follow these steps:
     End Sub
 ```
 4. Replace every Your code here comment with your code. Repeat this step on all the interface subs
-5. Make your pre-display (Called before displaying screensaver) sub named PreDisplay() that implements the ICustomSaver.PreDisplay, by writing:
+5. Make your pre-display (Called before displaying screensaver) sub named PreDisplay() and post-display (called after displaying scrensaver) sub named PostDisplay() that implement the ICustomSaver.PreDisplay and ICustomSaver.PostDisplay, by writing:
 ```vb
     Sub PreDisplay() Implements ICustomSaver.PreDisplay
+        'Your code here
+    End Sub
+    Sub PostDisplay() Implements ICustomSaver.PostDisplay
         'Your code here
     End Sub
 ```
@@ -93,11 +96,12 @@ The back message box screensaver tells people that the computer owner is gone, o
 4. Write below the (Assume that your mod name is SOR) Public Class SOR: `Implements ICustomSaver`
 5. Write above the Public Class SOR:
 ```vb
-   Imports System
-   Imports System.Threading
-   Imports KS.Screensaver
-   Imports KS.TextWriterColor
-   Imports KS.Login
+    Imports System
+    Imports System.Threading
+    Imports System.Collections.Generic
+    Imports KS.Screensaver
+    Imports KS.TextWriterColor
+    Imports KS.Login
 ```
 6. You should get errors saying that these subs should be created.
 7. Make your start screensaver event handler by writing:
@@ -105,6 +109,7 @@ The back message box screensaver tells people that the computer owner is gone, o
     Public Property Initialized As Boolean Implements ICustomSaver.Initialized
     Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
     Public Property SaverName As String Implements ICustomSaver.SaverName
+    Public Property SaverSettings As Dictionary(Of String, Object) Implements ICustomSaver.SaverSettings
     Sub InitSaver() Implements ICustomSaver.InitSaver
         W("Load this screensaver using ""setsaver SORSS""", False, True, ColTypes.Neutral)
         SaverName = "SORSS"
@@ -127,7 +132,7 @@ The back message box screensaver tells people that the computer owner is gone, o
 ```vb
     Console.Clear()
     If Custom.CancellationPending = True Then 'This will fix the issue for the task being busy.
-        Exit For
+        Exit Sub
     End If
     Dim SOR_Integer As Integer = SOR_Random.Next(1, 4) 'Chooses whether it's Soon, Overnight or Rude
     Dim Soon_MsgID As Integer = SOR_Random.Next(0, 2) 'Selects messages in the Soon array
@@ -155,10 +160,10 @@ The back message box screensaver tells people that the computer owner is gone, o
         For l As Integer = 0 To strlen - 1
             W("-", False, ColTypes.Neutral)
         Next
-        W("-+", False, ColTypes.Neutral)
+        W("-+", True, ColTypes.Neutral)
     End Sub
     Public Shared Sub WriteMsg(ByVal TypeID As Integer, ByVal MsgID As Integer)
-    Dim BackMessages As String() = {"<OWNER> will be back soon.", "<OWNER> is busy. He will be back soon."}
+        Dim BackMessages As String() = {"<OWNER> will be back soon.", "<OWNER> is busy. He will be back soon."}
         Dim OvernightMsg As String() = {"It seems that <OWNER> will be back overnight", "He'll be back overnight."}
         Dim RudeMessages As String() = {"Can you go away?", "Go away, <OWNER> will be back soon", "<OWNER> isn't here. Go away."}
         Dim text As String = ""
@@ -171,7 +176,7 @@ The back message box screensaver tells people that the computer owner is gone, o
                 text = ParsePlaces(RudeMessages(MsgID))
         End Select
         InitializeBar(text.Length)
-        W("   | {0} |", False, ColTypes.Neutral, text)
+        W("   | {0} |", True, ColTypes.Neutral, text)
         InitializeBar(text.Length)
     End Sub
 ```
@@ -179,6 +184,7 @@ The back message box screensaver tells people that the computer owner is gone, o
 ```vb
     Imports System
     Imports System.Threading
+    Imports System.Collections.Generic
     Imports KS.Screensaver
     Imports KS.TextWriterColor
     Imports KS.Login
@@ -187,21 +193,24 @@ The back message box screensaver tells people that the computer owner is gone, o
         Public Property Initialized As Boolean Implements ICustomSaver.Initialized
         Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
         Public Property SaverName As String Implements ICustomSaver.SaverName
+        Public Property SaverSettings As Dictionary(Of String, Object) Implements ICustomSaver.SaverSettings
         Public SOR_Random As New Random() 'Initializes the random number generator
         Public S_Random As New Random() 'Initializes the random number generator
         Public O_Random As New Random() 'Initializes the random number generator
         Public R_Random As New Random() 'Initializes the random number generator
         Sub InitSaver() Implements ICustomSaver.InitSaver
-            W("Set this screensaver as default using ""setsaver SORSS""", False, ColTypes.Neutral)
+            W("Set this screensaver as default using ""setsaver SORSS""", True, ColTypes.Neutral)
             SaverName = "SORSS"
             Initialized = True
         End Sub
         Sub PreDisplay() Implements ICustomSaver.PreDisplay
         End Sub
+        Sub PostDisplay() Implements ICustomSaver.PostDisplay
+        End Sub
         Sub ScrnSaver() Implements ICustomSaver.ScrnSaver
             Console.Clear()
             If Custom.CancellationPending = True Then 'This will fix the issue for the task being busy.
-                Exit For
+                Exit Sub
             End If
             Dim SOR_Integer As Integer = SOR_Random.Next(1, 4) 'Chooses whether it's Soon, Overnight or Rude
             Dim Soon_MsgID As Integer = S_Random.Next(0, 2) 'Selects messages in the Soon array
@@ -227,7 +236,7 @@ The back message box screensaver tells people that the computer owner is gone, o
             For l As Integer = 0 To strlen - 1
                 W("-", False, ColTypes.Neutral)
             Next
-            W("-+", False, ColTypes.Neutral)
+            W("-+", True, ColTypes.Neutral)
         End Sub
         Public Shared Sub WriteMsg(ByVal TypeID As Integer, ByVal MsgID As Integer)
             Dim BackMessages As String() = {"<OWNER> will be back soon.", "<OWNER> is busy. He will be back soon."}
@@ -243,7 +252,7 @@ The back message box screensaver tells people that the computer owner is gone, o
                     text = ParsePlaces(RudeMessages(MsgID))
             End Select
             InitializeBar(text.Length)
-            W("   | {0} |", False, ColTypes.Neutral, text)
+            W("   | {0} |", True, ColTypes.Neutral, text)
             InitializeBar(text.Length)
         End Sub
     End Class
@@ -257,6 +266,7 @@ The back message box screensaver tells people that the computer owner is gone, o
 2. Write above the Public Class Blank (assuming that your classname is Blank):
 ```vb
     Imports System
+    Imports System.Collections.Generic
     Imports KS.Screensaver
 ```
 3. Write these below the Implements ICustomSaver:
@@ -264,18 +274,25 @@ The back message box screensaver tells people that the computer owner is gone, o
     Public Property Initialized As Boolean Implements ICustomSaver.Initialized
     Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
     Public Property SaverName As String Implements ICustomSaver.SaverName
+    Public Property SaverSettings As Dictionary(Of String, Object) Implements ICustomSaver.SaverSettings
     Public Sub InitSaver() Implements ICustomSaver.InitSaver
         SaverName = "Blank"
         Initialized = True
     End Sub
     Public Sub PreDisplay() Implements ICustomSaver.PreDisplay
     End Sub
+    Public Sub PostDisplay() Implements ICustomSaver.PostDisplay
+    End Sub
     Public Sub ScrnSaver() Implements ICustomSaver.ScrnSaver
     
     End Sub
+```
 4. Write inside the ScrnSaver sub:
-    Console.Clear()
+```vb
+Console.Clear()
+```
 5. The code should look like this:
+```vb
     Imports System
     Imports KS.Screensaver
     Public Class Blank
@@ -283,6 +300,7 @@ The back message box screensaver tells people that the computer owner is gone, o
         Public Property Initialized As Boolean Implements ICustomSaver.Initialized
         Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
         Public Property SaverName As String Implements ICustomSaver.SaverName
+        Public Property SaverSettings As Dictionary(Of String, Object) Implements ICustomSaver.SaverSettings
         Public Sub InitSaver() Implements ICustomSaver.InitSaver
             SaverName = "Blank"
             Initialized = True
