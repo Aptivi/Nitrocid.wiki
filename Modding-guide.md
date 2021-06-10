@@ -72,27 +72,24 @@ Public Class ModName
     'Your code here
 End Class
 ```
-4. Between the Public Class... and the End Class lines, let Visual Studio know that you're going to create your KS mod by writing: Implements IScript
+4. Between the Public Class... and the End Class lines, let Visual Studio know that you're going to create your KS mod by writing: `Implements IScript`
 5. Define properties for mod information by putting below the Implements IScript:
 ```vb
-Property Cmd As String Implements IScript.Cmd
-Property CmdType As ShellCommandType Implements IScript.CmdType
+Property Commands As Dictionary(Of String, CommandInfo) Implements IScript.Commands
 Property ModPart As String Implements IScript.ModPart
 Property Def As String Implements IScript.Def
 Property Name As String Implements IScript.Name
 Property Version As String Implements IScript.Version
-Property CmdRestricted As Boolean Implements IScript.CmdRestricted
 ```
 6. Make your start mod sub named StartMod() that implements the IScript.StartMod, by writing:
 ```vb
 Sub StartMod() Implements IScript.StartMod
-    Cmd = ""                         'If you're going to add commands, write your command here.
-    Def = ""                         'Explain what is your command and what it's going to do.
+    'If you're going to add commands, write your commands here. Explain what are your commands and what they're going to do.
+    Commands = New Dictionary(Of String, CommandInfo) From {{"", New CommandInfo("", ShellCommandType.TestShell, "", False, 0)}, ...}
     Name = "ModName"                 'Replace ModName with your mod name whatever you like, but it SHOULD reflect the mod purpose. You can also use verbs, adjectives, space galaxy names, and so on. This field is required.
     Version = "1.0"                  'You can specify your mod version, but it should follow the versioning guidelines and you can find it on the Internet. This field is required.
     CmdType = ShellCommandType.Shell 'Specify the shell command type
     ModPart = "Main"                 'The name of the mod part
-    CmdRestricted = False            'Whether or not the command is only accessible by admins. Applies only to normal shell commands
 
     'Your code below
 End Sub
@@ -105,32 +102,57 @@ Sub StopMod() Implements IScript.StopMod
 End Sub
 ```
 9. Make a command handler, which can be one of the following forms:
-   i) If you're making your command in your mod, write the response code below:
+   i) If you're making your commands in your mod, write the response code below:
 ```vb
-Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
-    'Your code below
-End Sub
-```
-   ii) If you're making your command which handles arguments, write the response code below:
-```vb
-Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
-    If (args = "YourArgHere") Then 'Replace YourArgsHere with your argument set
-        'Your code below
+Sub PerformCmd(ByVal Command As CommandInfo, Optional ByVal args As String = "") Implements IScript.PerformCmd
+    If Command.Command = "" Then
+        'Your code below for the first command
+    ElseIf Command.Command = "" Then
+        'Your code below for the second command
+    ElseIf ...
     End If
 End Sub
 ```
-   iii) If you're making your command which handles subsequent arguments, write the response code below: (you can change how you handle spaces between arguments)
+   ii) If you're making your commands which handle arguments, write the response code below:
 ```vb
-Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
-    Dim splitArgs As String() = args.Split({" "c})
-    If splitArgs.Length > 1 Then
-        If (splitArgs(0) = "Part1" And splitArgs(1) = "Part2") Then 'Replace Part1 with your argument, and Part2 with your argument. You can also replace the splitArgs(0) = "Part1" And splitArgs(1) = "Part2" with your statement
-            'Your code below
-        Else
-            'Your argument mismatch code below
+Sub PerformCmd(ByVal Command As CommandInfo, Optional ByVal args As String = "") Implements IScript.PerformCmd
+    If Command.Command = "" Then
+        If (args = "YourArgHere") Then 'Replace YourArgsHere with your argument set
+            'Your code below for the first command
         End If
-    Else
-        'Your code that handles not enough arguments
+    ElseIf Command.Command = "" Then
+        If (args = "YourArgHere") Then 'Replace YourArgsHere with your argument set
+            'Your code below for the second command
+        End If
+    ElseIf ...
+    End If
+End Sub
+```
+   iii) If you're making your commands which handle subsequent arguments, write the response code below: (you can change how you handle spaces between arguments)
+```vb
+Sub PerformCmd(ByVal Command As CommandInfo, Optional ByVal args As String = "") Implements IScript.PerformCmd
+    Dim splitArgs As String() = args.Split({" "c})
+    If Command.Command = "" Then
+        If splitArgs.Length > Command.MinimumArguments Then
+            If (splitArgs(0) = "Part1" And splitArgs(1) = "Part2") Then 'Replace Part1 with your argument, and Part2 with your argument. You can also replace the splitArgs(0) = "Part1" And splitArgs(1) = "Part2" with your statement
+                'Your code below
+            Else
+                'Your argument mismatch code below
+            End If
+        Else
+            'Your code that handles not enough arguments
+        End If
+    ElseIf Command.Command = "" Then
+        If splitArgs.Length > Command.MinimumArguments Then
+            If (splitArgs(0) = "Part1" And splitArgs(1) = "Part2") Then 'Replace Part1 with your argument, and Part2 with your argument. You can also replace the splitArgs(0) = "Part1" And splitArgs(1) = "Part2" with your statement
+                'Your code below
+            Else
+                'Your argument mismatch code below
+            End If
+        Else
+            'Your code that handles not enough arguments
+        End If
+    ElseIf ...
     End If
 End Sub
 ```
@@ -218,24 +240,18 @@ End Class
     Imports KS.ModParser
     Imports KS.TextWriterColor
     Imports KS.CommandType
+    Imports System.Collections.Generic
 ```
 6. Make your start mod event handler by writing:
 ```vb
-    Property Cmd As String Implements IScript.Cmd
-    Property CmdType As ShellCommandType Implements IScript.CmdType
+    Property Commands As Dictionary(Of String, CommandInfo) Implements IScript.Commands
     Property ModPart As String Implements IScript.ModPart
-    Property Def As String Implements IScript.Def
     Property Name As String Implements IScript.Name
     Property Version As String Implements IScript.Version
-    Property CmdRestricted As Boolean Implements IScript.CmdRestricted
     Sub StartMod() Implements IScript.StartMod
-        Cmd = ""
-        Def = ""
         Name = "HelloGuys"
         Version = "1.0"
-        CmdType = ShellCommandType.TestShell
         ModPart = "Main"
-        CmdRestricted = False
         W("Hello World", True, ColTypes.Neutral)
     End Sub
 ```
@@ -247,7 +263,7 @@ End Class
 ```
 8. Since we're not implementing commands nor event handlers, we're going to leave these blank:
 ```vb
-    Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
+    Sub PerformCmd(ByVal Command As CommandInfo, Optional ByVal args As String = "") Implements IScript.PerformCmd
     End Sub
     Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
     End Sub
@@ -259,29 +275,23 @@ End Class
     Imports KS.ModParser
     Imports KS.TextWriterColor
     Imports KS.CommandType
+    Imports System.Collections.Generic
     Public Class HelloGuys
         Implements IScript
-        Property Cmd As String Implements IScript.Cmd
-        Property CmdType As ShellCommandType Implements IScript.CmdType
+        Property Commands As Dictionary(Of String, CommandInfo) Implements IScript.Commands
         Property ModPart As String Implements IScript.ModPart
-        Property Def As String Implements IScript.Def
         Property Name As String Implements IScript.Name
         Property Version As String Implements IScript.Version
-        Property CmdRestricted As Boolean Implements IScript.CmdRestricted
         Sub StartMod() Implements IScript.StartMod
-            Cmd = ""
-            Def = ""
             Name = "HelloGuys"
             Version = "1.0"
-            CmdType = ShellCommandType.TestShell
             ModPart = "Main"
-            CmdRestricted = False
             W("Hello World", True, ColTypes.Neutral)
         End Sub
         Sub StopMod() Implements IScript.StopMod
             W("Goodbye World", True, ColTypes.Neutral)
         End Sub
-        Sub PerformCmd(Optional ByVal args As String = "") Implements IScript.PerformCmd
+        Sub PerformCmd(ByVal Command As CommandInfo, Optional ByVal args As String = "") Implements IScript.PerformCmd
         End Sub
         Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
         End Sub
@@ -294,31 +304,26 @@ End Class
     using MP = KS.ModParser;
     using TWC = KS.TextWriterColor;
     using CT = KS.CommandType;
+    using ColorTools = KS.ColorTools;
+    using System.Collections.Generic;
     public class HelloGuys : MP.IScript
     {
-        public string Cmd {get; set;}
-        public string Def {get; set;}
+        public Dictionary<string, CommandInfo> Commands {get; set;}
+        public string ModPart {get; set;}
         public string Name {get; set;}
         public string Version {get; set;}
-        public CmdType CmdType {get; set;}
-        public string ModPart {get; set;}
-	public boolean CmdRestricted {get; set;}
         public void StartMod()
         {
-            Cmd = "";
-            Def = "";
             Name = "HelloGuys";
             Version = "1.0";
-            CmdType = CT.ShellCommandType.Shell;
             ModPart = "Main";
-            CmdRestricted = False;
-            TWC.W("Hello World", True, ColTypes.Neutral);
+            TWC.W("Hello World", true, ColorTools.ColTypes.Neutral);
         }
         public void StopMod()
         {
-            TWC.W("Goodbye World", True, ColTypes.Neutral);
+            TWC.W("Goodbye World", true, ColorTools.ColTypes.Neutral);
         }
-        public void PerformCmd(string args = "")
+        public void PerformCmd(CommandInfo Command, string args = "")
         {
         }
         public void InitEvents(string ev)
