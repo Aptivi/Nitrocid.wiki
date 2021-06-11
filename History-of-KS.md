@@ -1346,11 +1346,9 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 ## KS 0.0.15.8 (4/14/2021)
 
-1. Fixed NullReferenceException when trying to get symlink target (backported)
+1. Fixed NullReferenceException when trying to get symlink target
 
-## KS 0.0.16.0 (WIP)
-
-This version is WIP as of 2/23/2021
+## KS 0.0.16.0 (6/12/2021)
 
 1. Added new screensavers
 2. Dynamic themes support
@@ -1379,14 +1377,13 @@ This version is WIP as of 2/23/2021
 25. Fixed regression about adduser
 26. Improved help command on remote debug
 27. Added dll support for mods and screensavers
-28. Fixed NullReferenceException when trying to get symlink target
-29. Added support for truecolor in KS
-30. SSH banner will be shown
-31. Added authentication to SSH by private key
-32. Added new languages
-33. Added first-user trigger OOBE
-34. Now providing port is optional in sshell and sshcmd
-35. Added changing port and enabling/disabling RPC
-36. Added cancellation support for executable processes
-37. Enhanced the test shell
-38. And many more changes that will surprise you...
+28. Added support for truecolor in KS
+29. SSH banner will be shown
+30. Added authentication to SSH by private key
+31. Added new languages
+32. Added first-user trigger OOBE
+33. Now providing port is optional in sshell and sshcmd
+34. Added changing port and enabling/disabling RPC
+35. Added cancellation support for executable processes
+36. Enhanced the test shell
+37. And many more changes that will surprise you...
