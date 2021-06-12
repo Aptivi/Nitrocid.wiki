@@ -804,3 +804,142 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.8 - 0.0.15
 - Reason for deletion: Unnecessary
 - Likeliness to come back: Highly unlikely.
+
+#### TemplateSet()
+
+- Name: TemplateSet()
+- Source file: Color.vb
+- Version range: 0.0.4 - 0.0.16
+- Reason for deletion: Dynamic themes
+- Likeliness to come back: Very likely.
+- Returning version: 0.0.16
+- Returning name: ApplyThemeFromResources()
+- Returning file: Color.vb
+
+#### ParseCurrentTheme()
+
+- Name: ParseCurrentTheme()
+- Source file: Color.vb
+- Version range: 0.0.5.7 - 0.0.16
+- Reason for deletion: Dynamic themes
+- Likeliness to come back: Unlikely.
+
+#### ListDrivers()
+
+- Name: ListDrivers()
+- Source file: HardwareProbe.vb
+- Version range: 0.0.3 - 0.0.16
+- Reason for deletion: Duplicate of ListHardware() since 0.0.16
+- Likeliness to come back: Highly unlikely.
+
+#### Class NotEnoughArgumentsException
+
+- Name: NotEnoughArgumentsException
+- Source file: EventsAndExceptions.vb
+- Version range: 0.0.5.9 - 0.0.16
+- Reason for deletion: Harmful to throw exception on not enough arguments supplied
+- Likeliness to come back: Highly unlikely.
+
+#### Class InvalidSynthException
+
+- Name: InvalidSynthException
+- Source file: EventsAndExceptions.vb
+- Version range: 0.0.12 - 0.0.16
+- Reason for deletion: Beep synth removed
+- Likeliness to come back: Highly unlikely.
+
+#### GetCultureFromLang()
+
+- Name: GetCultureFromLang()
+- Source file: Translate.vb
+- Version range: 0.0.12 - 0.0.16
+- Reason for deletion: Constant maintenance for new languages needed
+- Likeliness to come back: Highly unlikely.
+
+#### GetUserEncryptedPassword()
+
+- Name: GetUserEncryptedPassword()
+- Source file: UserManagement.vb
+- Version range: 0.0.12 - 0.0.16
+- Reason for deletion: Deleted as part of user config jsonification
+- Likeliness to come back: Highly unlikely.
+
+#### CheckForUpgrade()
+
+- Name: CheckForUpgrade()
+- Source file: Config.vb
+- Version range: 0.0.4.1 - 0.0.16
+- Reason for deletion: Deleted as part of kernel config jsonification
+- Likeliness to come back: Highly unlikely.
+
+#### UpdateConfig()
+
+- Name: UpdateConfig()
+- Source file: Config.vb
+- Version range: 0.0.4.9 - 0.0.16
+- Reason for deletion: Deleted as part of kernel config jsonification
+- Likeliness to come back: Highly unlikely.
+
+#### UpgradeConfig()
+
+- Name: UpgradeConfig()
+- Source file: OldConfigUp.vb
+- Version range: 0.0.6.13N - 0.0.16
+- Reason for deletion: Moved to KSConverter and deleted as part of kernel config jsonification
+- Likeliness to come back: Highly unlikely.
+
+#### ProbeSynth()
+
+- Name: ProbeSynth()
+- Source file: BeepSynth.vb
+- Version range: 0.0.8 - 0.0.16
+- Reason for deletion: Under investigation
+- Likeliness to come back: Unknown
+
+#### WriteTrueColor()
+
+- Name: WriteTrueColor()
+- Source file: TextWriterColor.vb
+- Version range: 0.0.12 - 0.0.16
+- Reason for deletion: Merged to the Color class
+- Likeliness to come back: Highly unlikely.
+
+#### WriteSlowlyTrueColor()
+
+- Name: WriteSlowlyTrueColor()
+- Source file: TextWriterSlowColor.vb
+- Version range: 0.0.15 - 0.0.16
+- Reason for deletion: Merged to the Color class
+- Likeliness to come back: Highly unlikely.
+
+#### WriteWhereTrueColor()
+
+- Name: WriteWhereTrueColor()
+- Source file: TextWriterWhereColor.vb
+- Version range: 0.0.12 - 0.0.16
+- Reason for deletion: Merged to the Color class
+- Likeliness to come back: Highly unlikely.
+
+#### ParseMods()
+
+- Name: ParseMods()
+- Source file: ModParser.vb
+- Version range: 0.0.4.10 - 0.0.16
+- Reason for deletion: Split to StartMods() and StopMods()
+- Likeliness to come back: Highly unlikely
+
+#### SFTPPromptForPassword()
+
+- Name: SFTPPromptForPassword()
+- Source file: SFTPTools.vb
+- Version range: 0.0.13 - 0.0.16
+- Reason for deletion: Migrated to GetConnectionInfo()
+- Likeliness to come back: Highly unlikely
+
+#### CloseAliasesFile()
+
+- Name: CloseAliasesFile()
+- Source file: AliasManager.vb
+- Version range: 0.0.12 - 0.0.16
+- Reason for deletion: Deleted as part of alias config jsonification
+- Likeliness to come back: Highly unlikely
