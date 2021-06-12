@@ -1388,9 +1388,8 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 36. Enhanced the test shell
 37. And many more changes that will surprise you...
 
-## KS 0.0.16.2 (WIP)
-
-This version is WIP as of 6/12/2021
+## KS 0.0.16.2 (6/12/2021)
 
 1. Fixed NullReferenceException when loading a mod command if one of the loaded mods didn't have any command
 2. Added support for .message MOTD for FTP
+3. Fader and Wipe now exit instantly
