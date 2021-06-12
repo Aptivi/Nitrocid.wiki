@@ -1387,3 +1387,9 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 35. Added cancellation support for executable processes
 36. Enhanced the test shell
 37. And many more changes that will surprise you...
+
+## KS 0.0.16.2 (WIP)
+
+This version is WIP as of 6/12/2021
+
+1. Fixed NullReferenceException when loading a mod command if one of the loaded mods didn't have any command
