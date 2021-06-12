@@ -1393,3 +1393,4 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 This version is WIP as of 6/12/2021
 
 1. Fixed NullReferenceException when loading a mod command if one of the loaded mods didn't have any command
+2. Added support for .message MOTD for FTP
