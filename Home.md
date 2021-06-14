@@ -99,6 +99,6 @@ On the right side, choose a page.
 | v0.0.15.8  |  4/14/2021   |  2/20/2022  | Supported   |
 | v0.0.16.0  |  6/12/2021   |  6/12/2024  | Supported   |
 | v0.0.16.2  |  6/12/2021   |  6/12/2024  | Supported   |
-| v0.0.16.3  |  ???         |  ???        | ???         |
+| v0.0.16.3  |  6/14/2021   |  6/12/2024  | Supported   |
 
-Documentation version 0.0.16.0
+Documentation version 0.0.16.3

@@ -316,4 +316,4 @@ Console.Clear()
 
 ## More examples
 
-If you want to check out more examples, feel free to check them out in the KSModExamples respository on Screensavers folder in GitHub (not ready yet)
+If you want to check out more examples, feel free to check them out in the [KSModExamples](https://github.com/EoflaOE/KSModExamples) respository in GitHub.

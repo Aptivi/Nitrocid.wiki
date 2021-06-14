@@ -339,4 +339,4 @@ End Class
 
 ## More Examples
 
-If you want to check out more examples, feel free to check them out in the KSModExamples respository in GitHub (Not available yet).
+If you want to check out more examples, feel free to check them out in the [KSModExamples](https://github.com/EoflaOE/KSModExamples) respository in GitHub.
