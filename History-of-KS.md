@@ -1398,3 +1398,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Fixed DLL-based screensavers not loading
 2. Fixed external programs (ffmpeg, ...) not using current working directory
+
+## KS 0.0.16.4 (WIP)
+
+This version is WIP as of 6/17/2021
