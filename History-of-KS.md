@@ -1403,3 +1403,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Added support for spaces in commands for mods and aliases
 2. Better mod conflict detection
+
+## KS 0.0.17.0 (WIP)
+
+This version is WIP as of 6/18/2021
