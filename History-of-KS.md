@@ -1407,3 +1407,6 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 ## KS 0.0.17.0 (WIP)
 
 This version is WIP as of 6/18/2021
+
+1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
+2. Added FaderBack
