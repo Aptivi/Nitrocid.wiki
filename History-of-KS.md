@@ -1411,3 +1411,5 @@ This version is WIP as of 6/18/2021
 1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
 2. Added FaderBack
 3. Fade-ins in Fader and FaderBack are now smoother
+4. WebAlerts are now handled in mail shell
+5. General improvements and bug fixes
