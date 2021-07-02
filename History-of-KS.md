@@ -1413,4 +1413,5 @@ This version is WIP as of 6/18/2021
 3. Fade-ins in Fader and FaderBack are now smoother
 4. WebAlerts are now handled in mail shell
 5. Extended information in modinfo
-6. General improvements and bug fixes
+6. Added custom prompt styles for RSS, Text Edit, and ZIP Shell
+7. General improvements and bug fixes
