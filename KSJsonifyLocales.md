@@ -6,7 +6,7 @@ KSJsonifyLocales is the new tool that can convert the language files consisting 
 
 KSJsonifyLocales contains the Translations folder that has the translation text files inside. When this program is run, it reads the entire folder, parses all the files, and converts them to the JSON output, which can be found in Translations/Done folder in the same place as the executable.
 
-If built with COPYTOKS, it will copy the results directly to Kernel Simulator's resources, but it is untested, so use at your own risk.
+If run with `--CopyToResources`, it will copy the results directly to Kernel Simulator's resources, but it is untested, so use at your own risk.
 
 To illustrate this, KSJsonifyLocales will:
 
