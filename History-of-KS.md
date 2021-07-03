@@ -1414,4 +1414,5 @@ This version is WIP as of 6/18/2021
 4. WebAlerts are now handled in mail shell
 5. Extended information in modinfo
 6. Added custom prompt styles for RSS, Text Edit, and ZIP Shell
-7. General improvements and bug fixes
+7. Improvements regarding parsing RSS feeds
+8. General improvements and bug fixes
