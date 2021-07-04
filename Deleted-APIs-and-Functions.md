@@ -12,8 +12,10 @@ It starts with the function name and where and which version range of KS it is f
 - Reason for deletion: Some reason
 - Likeliness to come back: Highly unlikely because blah.
 - Returning version: 0.0.z.z
-- Returning name: RestoredFunction() or RestoredCommand
+- Returning name: RestoredFunction()
 - Returning file: SomeOtherFile.vb
+- Returning mod example name: SomeMod
+- Returning mod example function name: RestoredFunction()
 
 ### The List
 
@@ -895,6 +897,8 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.8 - 0.0.16
 - Reason for deletion: Under investigation
 - Likeliness to come back: Unknown
+- Returning mod example name: BeepSynth
+- Returning mod example function name: TryParseSynth()
 
 #### WriteTrueColor()
 
@@ -943,3 +947,25 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.12 - 0.0.16
 - Reason for deletion: Deleted as part of alias config jsonification
 - Likeliness to come back: Highly unlikely
+
+#### InitTimesInZones()
+
+- Name: InitTimesInZones()
+- Source file: TimeZones.vb
+- Version range: 0.0.4.9 - 0.0.17
+- Reason for deletion: High redundancy (unneeded public declarations of variables)
+- Likeliness to come back: Likely
+- Returning version: 0.0.17
+- Returning name: GetTimeZones()
+- Returning file: TimeZones.vb
+
+#### ShowTimesInZones()
+
+- Name: ShowTimesInZones()
+- Source file: TimeZones.vb
+- Version range: 0.0.4.9 - 0.0.17
+- Reason for deletion: More than one behavior in one sub
+- Likeliness to come back: Likely
+- Returning version: 0.0.17
+- Returning name: ShowTimeZone(), ShowTimeZones(), ShowAllTimeZones()
+- Returning file: TimeZones.vb
