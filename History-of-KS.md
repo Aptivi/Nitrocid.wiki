@@ -1157,6 +1157,10 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 1. Fixed messup on console output redirection
 2. Added notification when config fails to be read
 
+## KS 0.0.11.2 (7/4/2021)
+
+1. Fixed NullReferenceException when trying to get symlink target (Backported)
+
 ## KS 0.0.12.0, a huge release (11/6/2020)
 
 This release is a huge release, so what's new is written below:
