@@ -1159,6 +1159,8 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 
 ## KS 0.0.12.0, a huge release (11/6/2020)
 
+This release is a huge release, so what's new is written below:
+
 1. Updated libraries
 2. Added builtin configuration tool
 3. Added permanent permission support
@@ -1229,7 +1231,7 @@ In development versions of 0.0.12.0, we've upgraded SSH.NET to 2020.0.0-beta1 ho
 
 After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've seen an error message about SSH.NET, so we've installed 2020.0.0-beta1 first, then installed KS, and found that NuGet installed it successfully. Because this brings extra steps and we wanted simplicity, we've decided to downgrade SSH.NET to 2016.1.0 as its latest stable version.
 
-## KS 0.0.12.2 - (11/29/2020)
+## KS 0.0.12.2 (11/29/2020)
 
 1. Reverted to SSH.NET version 2016.1.0 as it fixes NuGet installation error under normal circumstances. For more info, consult "The truth of SSH.NET 2020.0.0 Beta 1"
 2. Bug fixes and general improvements
@@ -1350,6 +1352,8 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 ## KS 0.0.16.0 (6/12/2021)
 
+This release is a huge release, so what's new is written below:
+
 1. Added new screensavers
 2. Dynamic themes support
 3. Added number of times optional argument to ping
@@ -1404,9 +1408,7 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 1. Added support for spaces in commands for mods and aliases
 2. Better mod conflict detection
 
-## KS 0.0.17.0 (WIP)
-
-This version is WIP as of 6/18/2021
+## KS 0.0.17.0 (7/4/2021)
 
 1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
 2. Added FaderBack
