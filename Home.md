@@ -72,7 +72,7 @@ On the right side, choose a page.
 | v0.0.8.0   |  2/22/2020   |  2/22/2023  | Supported   |
 | v0.0.8.1   |  3/16/2020   |  2/22/2023  | Supported   |
 | v0.0.8.5   |  3/22/2020   |  2/22/2023  | Supported   |
-| v0.0.8.6   |  ???         |  2/22/2023  | Supported   |
+| v0.0.8.6   |  7/14/2021   |  2/22/2023  | Supported   |
 | v0.0.9.0   |  4/23/2020   |  4/23/2021  | Reached EOL |
 | v0.0.9.1   |  5/6/2020    |  4/23/2021  | Reached EOL |
 | v0.0.10.0  |  5/19/2020   |  5/19/2021  | Reached EOL |
@@ -105,4 +105,4 @@ On the right side, choose a page.
 | v0.0.16.4  |  6/18/2021   |  6/12/2024  | Supported   |
 | v0.0.17.0  |  7/4/2021    |  7/4/2022   | Supported   |
 
-Documentation version 0.0.17.0
+Documentation version 0.0.17.0-1

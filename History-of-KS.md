@@ -1060,11 +1060,10 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 12. Added SHA1 algorithm to `sumfile` and test shell
 13. Added `sumfiles` command
 
-## KS 0.0.8.6 (WIP)
-
-This version is WIP as of 7/13/2021.
+## KS 0.0.8.6 (7/14/2021)
 
 1. Removed `speak` command
+2. Backported improvements to login and screensaver from 0.0.16.0
 
 ## KS 0.0.9 (4/23/2020)
 
