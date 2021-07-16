@@ -1427,3 +1427,7 @@ This release is a huge release, so what's new is written below:
 6. Added custom prompt styles for RSS, Text Edit, and ZIP Shell
 7. Improvements regarding parsing RSS feeds
 8. General improvements and bug fixes
+
+## KS 0.0.17.1 (WIP)
+
+This version is WIP as of 7/16/2021
