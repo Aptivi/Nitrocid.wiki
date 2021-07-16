@@ -1431,3 +1431,5 @@ This release is a huge release, so what's new is written below:
 ## KS 0.0.17.1 (WIP)
 
 This version is WIP as of 7/16/2021
+
+1. Better handling for empty folders in List
