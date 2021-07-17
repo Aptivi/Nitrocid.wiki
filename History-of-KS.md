@@ -1428,8 +1428,6 @@ This release is a huge release, so what's new is written below:
 7. Improvements regarding parsing RSS feeds
 8. General improvements and bug fixes
 
-## KS 0.0.17.1 (WIP)
-
-This version is WIP as of 7/16/2021
+## KS 0.0.17.1 (7/17/2021)
 
 1. Better handling for empty folders in List
