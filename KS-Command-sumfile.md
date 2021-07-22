@@ -10,9 +10,9 @@ Calculating the hash sum of files is important, because it lets users verify if 
 
 ### Command usage
 
-* sumfile (algorithm) (file)
+* sumfile (algorithm) (file) [outputFile]
 
 ### Examples
 
 * sumfile MD5 DefenseShield.png: Calculates the MD5 sum of an image that has the defensive shield.
-* sumfile SHA256 plasma-desktop_5.16.5-0ubuntu1_amd64.deb: Calculates the SHA256 sum of the Ubuntu/Debian package of KDE Plasma Desktop
+* sumfile SHA256 plasma-desktop_5.16.5-0ubuntu1_amd64.deb plasma.txt: Calculates the SHA256 sum of the Ubuntu/Debian package of KDE Plasma Desktop and outputs it to plasma.txt in the current working directory

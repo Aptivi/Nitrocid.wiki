@@ -1437,4 +1437,5 @@ This release is a huge release, so what's new is written below:
 This version is WIP as of 7/17/2021.
 
 1. Added SHA384 support
-2. General improvements and bug fixes
+2. Added support for output files in `sumfile`
+3. General improvements and bug fixes
