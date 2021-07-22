@@ -6,7 +6,7 @@ We wrote the kernel booting procedure, log-in, and the shell which includes comm
 
 ## KS 0.0.1 (2/22/2018)
 
-In the release of 0.0.1, it originally included the prober and their codes are in the `Kernel.vb` codefile, but that seemed irrelevant and messy.
+In the release of 0.0.1, it originally included the prober and their codes are in the `Kernel.vb` code file, but that seemed irrelevant and messy.
 
 It also included the original log-in and shell, but it seems that on the booting procedure, it has generated the following output on our spare Windows 10 laptop (tried now):
 
@@ -28,7 +28,7 @@ On (2-3), it told us that they have been loaded.
 
 On (4-5), the test account has been created according to the manager and to the kernel.
 
-On (6-9), the two admins has been loaded twice, like it said on (2-3) (bug), and on (8-9), the test account loaded TWICE, not once. It's a bug.
+On (6-9), the two admins have been loaded twice, like it said on (2-3) (bug), and on (8-9), the test account loaded TWICE, not once. It's a bug.
 
 Also, it has made 2 unnecessary newlines between (9) and `Welcome to Kernel!`
 
@@ -36,9 +36,9 @@ The `Username:` prompt is `login:`, meaning that it's difficult for users that h
 
 After you log-in, your prompt looks like this: `[root@kernel] #: `. The colon seems irrelevant.
 
-As soon as you enter "help", it will have a list of commands. However it's uncolored.
+As soon as you enter "help", it will have a list of commands. However, it's uncolored.
 
-Some commands has their own aliases, and some commands report `This kernel is not final.` At almost every command executed, it looks like this:
+Some commands have their own aliases, and some commands report `This kernel is not final.` At almost every command executed, it looks like this:
 
 ```
 (1) 
@@ -52,7 +52,7 @@ Also, it has these 2 screensavers, Disco, and BW Disco `future-eyes-destroyer`
 
 As soon as you run Disco, it will show the amazing disco effect, but it has a bug when you exit when the BG color is other than black that when you press ENTER, the BG color stays and prints the shell prompt then clears the BG color without clearing the screen, and when you type in commands, it has a black box around the written characters. Same thing as the output. When you reboot, everything will be fine.
 
-However BW Disco will destroy your eyes (really) and has the same bug.
+However, BW Disco will destroy your eyes (really) and has the same bug.
 
 Commands has their own prompts, good. But they're removed later.
 
@@ -98,7 +98,7 @@ Sadly, this version has the same exact bugs as the first version.
 
 The changelogs said that its code is re-designed, has more commands, implemented basic Internet, argument system, changing password, and more changes.
 
-Although it has the same shutdown/restart delaying bug and the no newline after the shell message bug, here's how exactly the changes goes:
+Although it has the same shutdown/restart delaying bug and the no newline after the shell message bug, here's how exactly the changes go:
 
 1. The "login:" prompt has changed to "Username:" for easier understanding
 2. There is a kernel argument system, and they're "motd, nohwprobe, chkn=1, preadduser, hostname, and quiet." Let's see what do each argument do:
@@ -119,7 +119,7 @@ Although it has the same shutdown/restart delaying bug and the no newline after 
 
 The changelog says that it fixed a bug for "Command Not Found" message, and added forgotten checking for root in "chhostname" and "chmotd".
 
-There is no extra changes.
+There are no extra changes.
 
 ## KS 0.0.2.2 (4/9/2018)
 
@@ -246,7 +246,7 @@ Whenever we paused the game, we went into the computer, and saw that the downloa
 
 We then tried the Hiren's Boot CD's Mini Windows XP, and that booted successfully. Yet when it tried to access the faulty hard drive, we're hearing clicks and at the same time, MiniXP hangs.
 
-We managed to open the CMD and we have ran the chkdsk program with /F.
+We managed to open the CMD and we have run the chkdsk program with /F.
 
 We saw that it has scanned for errors and fixed them, and when we restarted again, everything went fine.
 
@@ -373,7 +373,7 @@ The changelog says that it has fused "sysinfo" with "lsdrivers", Improved Help d
 7. Added support for listing all computers, even if they're offline
 8. Added VB6 error handler for lscomp, lsnet, and lsnettree
 9. Running Disco Effect now makes the cursor invisible, while if exiting, the background will be reset and the cursor will be visible.
-10. Reduced the amount of times the code block below is run in GetCommand.vb:
+10. Reduced the number of times the code block below is run in GetCommand.vb:
     ```vb
     Dim words = requestedCommand.Split({" "c})
     Dim c As Integer
@@ -487,7 +487,7 @@ However, 0.0.5.5 still supports Windows XP.
 
 This version now uses the MadMilkman.Ini library that you can view in useddeps command.
 
-The changelog said "Re-written config, Forbidden aliases, added missing help entries for "showalises", added more MOTD and MAL placeholders, fixed repeating message of RAM status, and an FTP client has been added, finally!"
+The changelog said "Re-written config, Forbidden aliases, added missing help entries for "showaliases", added more MOTD and MAL placeholders, fixed repeating message of RAM status, and an FTP client has been added, finally!"
 
 This version is also the final version not to work properly under Unix systems.
 
@@ -513,7 +513,7 @@ We recommend JetBrains Rider for Linux 64-bit systems, because it can check for 
 
 The .NET for Mono project however is experimental at this time, but both MonoDevelop and Rider use it.
 
-So we have loaded the project into MonoDevelop, but when we built the project, we got 3 warnings. We fixed them all, but the hardware probing step crashed, because there is no WMI for Linux or Mac, because WMI is only meant for Windows.
+So, we have loaded the project into MonoDevelop, but when we built the project, we got 3 warnings. We fixed them all, but the hardware probing step crashed, because there is no WMI for Linux or Mac, because WMI is only meant for Windows.
 
 After we removed the hardware initialization statement from Kernel.vb, the kernel started up, but there's another problem.
 
@@ -558,7 +558,7 @@ The changelog says "Removed beeping when rebooting and shutting down, Removed "b
 
 This release is the last release to support Windows XP and to be built on Visual Basic 2010 Express Edition. You can find more information about the transition to VS2017 and the usage of the alternative laptop to build.
 
-We know very well that the laptops is slower than computers for something. If you need more information, go to section "The new development looks"
+We know very well that the laptops are slower than computers for something. If you need more information, go to section "The new development looks"
 
 1. Now the hardware probing error messages are extended and more understandable
 2. Now probers will show information anyway, even if hardware probing has failed
@@ -572,13 +572,13 @@ We know very well that the laptops is slower than computers for something. If yo
 
 We began development of 0.0.5.9 in VB2010 Express and Windows XP, and used the MadMilkman.Ini, FluentFTP and Newtonsoft.Json libraries by getting in normal way.
 
-Meanwhile, one of our libraries are severly outdated and should be updated to track the progress bar of upload and download progress. But we can't get the NuGet package manager for VB2010 because the download is failing although the Internet is working and can access sites fine.
+Meanwhile, one of our libraries are severely outdated and should be updated to track the progress bar of upload and download progress. But we can't get the NuGet package manager for VB2010 because the download is failing although the Internet is working and can access sites fine.
 
 We have dual-booted Windows XP with Windows 7 and tried to install VS2017, but it appears that the Installer crashes (Not the installer where it downloads 60 MB of data and unpacking them, but used for installing VS2017). The installer is called "Visual Studio Installer" and you can use it to install VS2017, modify it, or uninstall it at your own needs without having to re-run the setup tool.
 
 We then suspected it was vs_installer.exe trying to access illegal instructions in our non-SSE2 AMD Athlon XP 1500+, so we have tried VS2015, and it worked.
 
-The NuGet package manager worked successfully. We have moved our KS 0.0.5.9 src code to Windows 7 before accessing them in VS2015.
+The NuGet package manager worked successfully. We have moved our KS 0.0.5.9 source code to Windows 7 before accessing them in VS2015.
 
 We removed all old libraries using the outdated way and began using NuGet to put dependency libraries into KS, and we got the latest version of FluentFTP. What's good is that NuGet can update packages.
 
@@ -590,7 +590,7 @@ We re-wrote these 3-4 files, and they worked successfully like the last time we 
 
 ## KS 0.0.5.9 (12/24/2018)
 
-The changelog says "Mods will now be stopped when shutting down, Mods can have their own name and their own version, fixed debugger not closing properly when rebooting or shutting down, Shell now no longer exit the application when an exception happens, Debugging now more sensitive (except for getting commands), Now debugger can debug better if the new line isn't going to be added after the end of the log, You are finally allowed to include spaces in your hostname as well as hostnames that is less than 4 characters like "joe", Deprecated useless and abusive commands, Removed extra checks for IANA timezones resulting in no more registry way, fixed listing networks, Added currency converter that uses the Internet (If we have added local values, we have to release more updates which is time-consuming, so the Internet way conserves time and updates), we have finally allowed users to view debug logs using KS with the debugging off, we have improved FTP client, for those who don't speak English can now set their own language although the default is English, fixed missing help entry for "lscomp", Added kernel manual pages, took out Windows XP support, and more..."
+The changelog says "Mods will now be stopped when shutting down, Mods can have their own name and their own version, fixed debugger not closing properly when rebooting or shutting down, Shell now no longer exit the application when an exception happens, Debugging now more sensitive (except for getting commands), Now debugger can debug better if the new line isn't going to be added after the end of the log, You are finally allowed to include spaces in your hostname as well as hostnames that is less than 4 characters like "joe", Deprecated useless and abusive commands, Removed extra checks for IANA time zones resulting in no more registry way, fixed listing networks, Added currency converter that uses the Internet (If we have added local values, we have to release more updates which is time-consuming, so the Internet way conserves time and updates), we have finally allowed users to view debug logs using KS with the debugging off, we have improved FTP client, for those who don't speak English can now set their own language although the default is English, fixed missing help entry for "lscomp", Added kernel manual pages, took out Windows XP support, and more..."
 
 1. When probing GPU, if the prober can't get video RAM for the GPU, it will return 0
 2. GPU memory variable is changed to UInt64
@@ -598,7 +598,7 @@ The changelog says "Mods will now be stopped when shutting down, Mods can have t
 4. Removed the initializeMainUsers sub because KS only makes a root account now.
 5. If there is no user in the username list, kernel will crash
 6. Now mods will be stopped on shutdown or reboot
-7. Moved every kernel tools to KernelTools.vb
+7. Moved every kernel tool to KernelTools.vb
 8. All strings can now be translated (Currently, you can only change language by changing config file or KS Config Tool)
 9. Added manual pages
 10. Now you can convert currencies (The Internet connection is required)
@@ -641,7 +641,7 @@ We are busy with something else, and we couldn't release 0.0.6 on time for 1-yea
 
 ## Truth about status probing
 
-When we are making KS 0.0.4.5, we have added Status for RAM and for HDD to indicate that they're OK, or if they're failing. But, the readings for the RAM is always "Unknown", and we thought that the HDD probing is a bit redundant, so we have removed them in this release. We thought that this was an accidental addition, and due to it being so early, so the status is redundant and will likely be added in the final release (1.0.0).
+When we are making KS 0.0.4.5, we have added Status for RAM and for HDD to indicate that they're OK, or if they're failing. But, the readings for the RAM are always "Unknown", and we thought that the HDD probing is a bit redundant, so we have removed them in this release. We thought that this was an accidental addition, and due to it being so early, so the status is redundant and will likely be added in the final release (1.0.0).
 
 ## KS 0.0.5.11 (2/18/2019)
 
@@ -729,7 +729,7 @@ The rest, build from source and put the executable file into /usr/bin since the 
 
 ## KS 0.0.5.14 (6/13/2019)
 
-After we got a new PC, the update has came. It has the following changes:
+After we got a new PC, the update has come. It has the following changes:
 
 1. Replaced fake file system with real one (access to your files)
 2. Fixed the wrong "changedir" help command being shown instead of "chdir"
@@ -1124,7 +1124,7 @@ So, we've changed the library that handles sound to VLC in 0.0.8, and it appears
 
 However, when we went to test it on Windows systems whilst developing 0.0.11, it stopped working on the `speak` command. Because there is an instability while the core tries to load the native library for Windows systems, which causes the `You haven't installed the package which provides the native library...` error message to appear, even when installed. We've double-checked that we have that native library for Windows systems.
 
-Today, we didn't believe that both commands can be stable, so we've decided to shutdown those commands as part of the 0.0.11 changes, which resulted in us not having to ship two types of binary packages: Full, and Isolated. We're back to one type: Full! Just before the 0.0.8 packaging method!
+Today, we didn't believe that both commands can be stable, so we've decided to shut down those commands as part of the 0.0.11 changes, which resulted in us not having to ship two types of binary packages: Full, and Isolated. We're back to one type: Full! Just before the 0.0.8 packaging method!
 
 As a result, the build times are faster and doesn't use too much I/O during the build, because of NuGet packaging task during it.
 
@@ -1171,7 +1171,7 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 This release is a huge release, so what's new is written below:
 
 1. Updated libraries
-2. Added builtin configuration tool
+2. Added built-in configuration tool
 3. Added permanent permission support
 4. Removed CI command-line args
 5. Added settings support for screensavers
@@ -1236,7 +1236,7 @@ This release is a huge release, so what's new is written below:
 
 ## The Truth of SSH.NET 2020.0.0 Beta 1
 
-In development versions of 0.0.12.0, we've upgraded SSH.NET to 2020.0.0-beta1 hoping that it would some day have a full release for the SSH library that Kernel Simulator uses. When we've reached the final version of 0.0.12, we've seen that SSH.NET is still on 2020.0.0-beta1 instead of continuing development, so we've left it.
+In development versions of 0.0.12.0, we've upgraded SSH.NET to 2020.0.0-beta1 hoping that it would someday have a full release for the SSH library that Kernel Simulator uses. When we've reached the final version of 0.0.12, we've seen that SSH.NET is still on 2020.0.0-beta1 instead of continuing development, so we've left it.
 
 After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've seen an error message about SSH.NET, so we've installed 2020.0.0-beta1 first, then installed KS, and found that NuGet installed it successfully. Because this brings extra steps and we wanted simplicity, we've decided to downgrade SSH.NET to 2016.1.0 as its latest stable version.
 
@@ -1404,7 +1404,7 @@ This release is a huge release, so what's new is written below:
 ## KS 0.0.16.2 (6/12/2021)
 
 1. Fixed NullReferenceException when loading a mod command if one of the loaded mods didn't have any command
-2. Added support for .message MOTD for FTP
+2. Added support for `.message` MOTD for FTP
 3. Fader and Wipe now exit instantly
 
 ## KS 0.0.16.3 (6/14/2021)
@@ -1431,3 +1431,9 @@ This release is a huge release, so what's new is written below:
 ## KS 0.0.17.1 (7/17/2021)
 
 1. Better handling for empty folders in List
+
+## KS 0.0.18.0 (WIP)
+
+This version is WIP as of 7/17/2021.
+
+1. General improvements and bug fixes
