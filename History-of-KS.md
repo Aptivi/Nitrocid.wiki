@@ -1439,4 +1439,5 @@ This version is WIP as of 7/17/2021.
 1. Added SHA384 support
 2. Added support for output files in `sumfile`
 3. Now `No help for command <cmd>` shows up on all shells
-4. General improvements and bug fixes
+4. Added support for complete string formatting in console writers
+5. General improvements and bug fixes
