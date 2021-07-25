@@ -1417,9 +1417,7 @@ This release is a huge release, so what's new is written below:
 1. Added support for spaces in commands for mods and aliases
 2. Better mod conflict detection
 
-## KS 0.0.16.5 (WIP)
-
-This version is WIP as of 7/25/2021
+## KS 0.0.16.5 (7/25/2021)
 
 1. Added support for complete string formatting in console writers (Backported)
 2. Enhanced a default for Typo (Backported)
