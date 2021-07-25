@@ -1421,6 +1421,8 @@ This release is a huge release, so what's new is written below:
 
 This version is WIP as of 7/25/2021
 
+1. Added support for complete string formatting in console writers (Backported)
+
 ## KS 0.0.17.0 (7/4/2021)
 
 1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
