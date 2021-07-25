@@ -1432,6 +1432,11 @@ This release is a huge release, so what's new is written below:
 
 1. Better handling for empty folders in List
 
+## KS 0.0.17.2 (7/25/2021)
+
+1. Added support for complete string formatting in console writers (Backported)
+2. Enhanced a default for Typo
+
 ## KS 0.0.18.0 (WIP)
 
 This version is WIP as of 7/17/2021.
