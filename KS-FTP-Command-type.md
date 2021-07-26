@@ -14,5 +14,5 @@ If you need to change how the data transfer is made, you can use this command to
 
 ### Examples
 
-* type a: Sets data transfer type to ASCII
-* type b: Sets data transfer type to binary
+* `type a`: Sets data transfer type to ASCII
+* `type b`: Sets data transfer type to binary

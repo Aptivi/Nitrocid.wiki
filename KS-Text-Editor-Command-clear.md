@@ -6,4 +6,4 @@ Clears the text file
 
 ### Command usage
 
-* clear
+* `clear`

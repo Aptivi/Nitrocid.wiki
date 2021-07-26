@@ -12,4 +12,4 @@ This is also useful in scripting (not implemented yet)
 
 ### Command usage
 
-* cls
+* `cls`

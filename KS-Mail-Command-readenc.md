@@ -12,8 +12,8 @@ This command will decrypt the mail message before displaying it, assuming that y
 
 ### Command usage
 
-* readenc (mailid)
+* `readenc <mailid>`
 
 ### Examples
 
-* readenc 6: Shows the contents of an encrypted mail number 6.
+* `readenc 6`: Shows the contents of an encrypted mail number 6.

@@ -6,7 +6,7 @@ Lets you change kernel settings
 
 ### Command usage
 
-* settings
+* `settings`
 
 ### To do
 

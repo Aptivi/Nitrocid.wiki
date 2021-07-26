@@ -10,4 +10,4 @@ You can lock your screen and show your default screensaver to confirm that you'r
 
 ### Command usage
 
-* lockscreen
+* `lockscreen`

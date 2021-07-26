@@ -12,8 +12,8 @@ This command doesn't support decrypting a message. To read encrypted e-mail, you
 
 ### Command usage
 
-* read (mailid)
+* `read <mailid>`
 
 ### Examples
 
-* read 5: Shows the contents of mail number 5.
+* `read 5`: Shows the contents of mail number 5.

@@ -14,4 +14,4 @@ If you want to know what this ZIP file contains, you can use this command to lis
 
 ### Examples
 
-* list Linux: Lists the contents of "Linux"
+* `list Linux`: Lists the contents of "Linux"

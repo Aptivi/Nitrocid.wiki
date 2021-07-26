@@ -10,4 +10,4 @@ This command lets you reload modifications when a change in the source code for 
 
 ### Command usage
 
-* reloadmods
+* `reloadmods`

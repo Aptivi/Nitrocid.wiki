@@ -12,9 +12,9 @@ This command opens a new session to connect your (S)FTP client to any (S)FTP ser
 
 ### Command usage
 
-* connect (address)
+* `connect <address>`
 
 ### Examples
 
-* connect ftp.fabrikam.com: Connects your FTP client to the server named "ftp.fabrikam.com"
-* connect sftp.fabrikam.com: Connects your SFTP client to the server named "ftp.fabrikam.com"
+* `connect ftp.fabrikam.com`: Connects your FTP client to the server named "ftp.fabrikam.com"
+* `connect sftp.fabrikam.com`: Connects your SFTP client to the server named "ftp.fabrikam.com"

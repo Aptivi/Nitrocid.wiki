@@ -12,8 +12,8 @@ If you want to ping an address to see if it's offline or online, or if you want 
 
 ### Command usage
 
-* ping (address)
+* `ping <address>`
 
 ### Examples
 
-* ping www.google.com: Pings www.google.com
+* `ping www.google.com`: Pings www.google.com

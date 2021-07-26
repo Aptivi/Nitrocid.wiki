@@ -14,5 +14,5 @@ If you want to get a single file from the ZIP archive, you can use this command 
 
 ### Examples
 
-* get Linux/KNOPPIX7.iso: Extracts Linux/KNOPPIX7.iso
-* get Windows/Windows10.iso "Windows 10": Extracts Windows/Windows10.iso to a folder called "Windows 10"
+* `get Linux/KNOPPIX7.iso`: Extracts Linux/KNOPPIX7.iso
+* `get Windows/Windows10.iso "Windows 10"`: Extracts Windows/Windows10.iso to a folder called "Windows 10"

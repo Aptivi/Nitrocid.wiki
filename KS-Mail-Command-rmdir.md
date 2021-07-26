@@ -6,8 +6,8 @@ Removes a mail directory
 
 ### Command usage
 
-* rmdir (maildir)
+* `rmdir <maildir>`
 
 ### Examples
 
-* rmdir GitHub: Removes a GitHub mail folder
+* `rmdir GitHub`: Removes a GitHub mail folder

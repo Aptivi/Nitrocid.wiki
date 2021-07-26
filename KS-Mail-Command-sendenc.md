@@ -17,4 +17,4 @@ This command supports encryption, assuming you have a private key.
 
 ### Command usage
 
-* sendenc
+* `sendenc`

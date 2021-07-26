@@ -12,8 +12,8 @@ If you want your theme to be included in the default Kernel Simulator themes, le
 
 ### Command usage
 
-* mktheme (theme)
+* `mktheme <theme>`
 
 ### Exmaples
 
-* mktheme KateLight: Opens a theme studio under the name of KateLight
+* `mktheme KateLight`: Opens a theme studio under the name of KateLight

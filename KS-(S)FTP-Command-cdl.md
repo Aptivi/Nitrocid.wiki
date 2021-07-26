@@ -10,7 +10,7 @@ This command lets you change your local directory in your hard drives to another
 
 ### Command usage
 
-* cdl (directory/..)
+* `cdl <directory/..>`
 
 ### Examples
 

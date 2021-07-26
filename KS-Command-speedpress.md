@@ -10,4 +10,4 @@ This game will test your keystroke speed. It will only give you very little time
 
 ### Command usage
 
-* speedpress
+* `speedpress`

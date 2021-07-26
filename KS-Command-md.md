@@ -12,8 +12,8 @@ This command lets you create a folder in the current working directory.
 
 ### Command usage
 
-* md (folderName)
+* `md <folderName>`
 
 ### Examples
 
-* md Passwords: This command creates a folder named "Passwords" in the current working directory
+* `md Passwords`: This command creates a folder named "Passwords" in the current working directory

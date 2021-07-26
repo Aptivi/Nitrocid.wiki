@@ -10,10 +10,10 @@ If you wanted to create a file, this command is for you. It allows you to create
 
 ### Command usage
 
-* mkfile (anyfile)
+* `mkfile <anyfile>`
 
 ### Examples
 
-* mkfile hello.txt: Creates a file named hello.txt in the current working directory
-* mkfile ../hello.txt: Creates a file named hello.txt in the higher level of the current working directory
-* mkfile Text/hello.txt: Creates a file named Text/hello.txt in the Text folder
+* `mkfile hello.txt`: Creates a file named hello.txt in the current working directory
+* `mkfile ../hello.txt`: Creates a file named hello.txt in the higher level of the current working directory
+* `mkfile Text/hello.txt`: Creates a file named Text/hello.txt in the Text folder

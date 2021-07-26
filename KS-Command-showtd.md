@@ -10,4 +10,4 @@ If you want to know what time is it without repeatedly going into the clock, you
 
 ### Command usage
 
-* showtd
+* `showtd`

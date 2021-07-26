@@ -10,4 +10,4 @@ You can use this command to add a new line at the end of the file with the conte
 
 ### Command usage
 
-* addline `<text>`
+* `addline <text>`

@@ -10,4 +10,4 @@ You can use this command to delete a character using a character number in a spe
 
 ### Command usage
 
-* delcharnum `<charnumber>` `<linenumber>`
+* `delcharnum <charnumber> <linenumber>`

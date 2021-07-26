@@ -12,8 +12,8 @@ It can also open binary files, but we don't recommend doing that, because it isn
 
 ### Command usage
 
-* edit (file)
+* `edit <file>`
 
 ### Examples
 
-* edit readme.txt: Opens a text editor shell to readme.txt
+* `edit readme.txt`: Opens a text editor shell to readme.txt

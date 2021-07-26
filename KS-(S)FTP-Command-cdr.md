@@ -10,7 +10,7 @@ This command lets you change your remote directory in your connected FTP server 
 
 ### Command usage
 
-* cdr (directory/..)
+* `cdr <directory/..>`
 
 ### Examples
 

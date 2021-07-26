@@ -10,4 +10,4 @@ Should you want to get the current local directory in the ZIP shell, you can use
 
 ### Command usage
 
-* cdir
+* `cdir`

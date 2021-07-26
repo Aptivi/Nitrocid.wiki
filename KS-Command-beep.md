@@ -10,8 +10,8 @@ This command lets you make a PC speaker beep using specified time in millisecond
 
 ### Command usage
 
-* beep (frequency) (time)
+* `beep <frequency> <time>`
 
 ### Examples
 
-* beep 1024 100: Beeps in 1024 Hz for 100 ms.
+* `beep 1024 100`: Beeps in 1024 Hz for 100 ms.

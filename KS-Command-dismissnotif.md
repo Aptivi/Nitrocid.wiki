@@ -12,9 +12,9 @@ To show available notifications, consult `shownotifs` command.
 
 ### Command usage
 
-* dismissnotif (number)
+* `dismissnotif <number>`
 
 ### Examples
 
-* dismissnotif 1: Dismisses the first notification
-* dismissnotif 2: Dismisses the second notification
+* `dismissnotif 1`: Dismisses the first notification
+* `dismissnotif 2`: Dismisses the second notification

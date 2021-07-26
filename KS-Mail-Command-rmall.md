@@ -10,8 +10,8 @@ If you no longer want all messages from a recipient in your mail account, use th
 
 ### Command usage
 
-* rmall (sendername)
+* `rmall <sendername>`
 
 ### Examples
 
-* rmall John: Removes all messages from John
+* `rmall John`: Removes all messages from John

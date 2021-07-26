@@ -38,10 +38,10 @@ If no arguments are specified, the text editor shell will open to the path of MA
 
 ### Command usage
 
-* chmal [message]
+* `chmal [message]`
 
 ### Examples
 
-* chmal: It takes you to the text editor shell opened at the path of MAL text file.
-* chmal This computer is turned on at (shortdate) (shorttime): It changes your MOTD after login to the message specified, with the placeholders included in the message.
-* chmal Welcome to the kernel, (user)! Your system time zone is (timezone): It changes your MOTD after login to the message specified, with the `<timezone>` placeholder included in the message to get current standard time zone.
+* `chmal`: It takes you to the text editor shell opened at the path of MAL text file.
+* `chmal This computer is turned on at <shortdate> <shorttime>`: It changes your MOTD after login to the message specified, with the placeholders included in the message.
+* `chmal Welcome to the kernel, <user>! Your system time zone is <timezone>`: It changes your MOTD after login to the message specified, with the `<timezone>` placeholder included in the message to get current standard time zone.

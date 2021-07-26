@@ -10,4 +10,4 @@ You can use this command to replace a word or phrase enclosed in double quotes w
 
 ### Command usage
 
-* replace "<word/phrase>" "<word/phrase>"
+* `replace "<word/phrase>" "<word/phrase>"`

@@ -10,4 +10,4 @@ You can use this command to exit the text editor shell and save any unsaved chan
 
 ### Command usage
 
-* exit
+* `exit`

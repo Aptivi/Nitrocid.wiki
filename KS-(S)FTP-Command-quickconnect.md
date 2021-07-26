@@ -12,4 +12,4 @@ For this, we have implemented this command for easier access to (S)FTP servers.
 
 ### Command usage
 
-* quickconnect
+* `quickconnect`

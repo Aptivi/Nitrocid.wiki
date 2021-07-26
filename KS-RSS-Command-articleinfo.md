@@ -16,4 +16,4 @@ It shows you the article title, the link, the description, and the extra argumen
 
 ### Examples
 
-* articleinfo 4: Shows article information about the fourth article found in the feed.
+* `articleinfo 4`: Shows article information about the fourth article found in the feed.

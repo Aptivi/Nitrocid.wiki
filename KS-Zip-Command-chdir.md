@@ -14,4 +14,4 @@ If you want to interact with the ZIP file in another local directory, you can us
 
 ### Examples
 
-* chdir Systems: Changes the local directory to Systems
+* `chdir Systems`: Changes the local directory to Systems

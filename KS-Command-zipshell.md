@@ -15,7 +15,3 @@ If you wanted to interact with a ZIP file more thoroughly, you can use this comm
 ### Examples
 
 * zipshell "Complex ZIP File.zip": Opens a ZIP shell to "Complex ZIP File.zip"
-
-### Notes
-
-Currently, the ZIP shell commands' documentations aren't available at this time. We'll make them available soon.

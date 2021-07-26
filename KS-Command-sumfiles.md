@@ -10,9 +10,9 @@ Calculating the hash sum of files is important, because it lets users verify if 
 
 ### Command usage
 
-* sumfiles (algorithm) (directory) [outputFile]
+* `sumfiles <algorithm> <directory> [outputFile]`
 
 ### Examples
 
-* sumfiles MD5 Pictures: Calculates the MD5 sum of the Pictures directory.
-* sumfiles SHA256 "Operating Systems" Sums.txt: Calculates the SHA256 sum of the "Operating Systems" directory and outputs them to Sums.txt in the current working directory
+* `sumfiles MD5 Pictures`: Calculates the MD5 sum of the Pictures directory.
+* `sumfiles SHA256 "Operating Systems" Sums.txt`: Calculates the SHA256 sum of the "Operating Systems" directory and outputs them to Sums.txt in the current working directory

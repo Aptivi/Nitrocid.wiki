@@ -10,9 +10,9 @@ This command lets you remove a directory or a file from your current working dir
 
 ### Command usage
 
-* rm (directory/file)
+* `rm <directory/file>`
 
 ### Examples
 
-* rm UnwantedFolder: It removes the UnwantedFolder directory
-* rm UnwantedMod.dll: It removes the UnwantedMod.dll directory
+* `rm UnwantedFolder`: It removes the UnwantedFolder directory
+* `rm UnwantedMod.dll`: It removes the UnwantedMod.dll directory

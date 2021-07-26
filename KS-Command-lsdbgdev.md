@@ -10,4 +10,4 @@ This command lists all the connected IP addresses that are currently receiving d
 
 ### Command usage
 
-* lsdbgdev
+* `lsdbgdev`

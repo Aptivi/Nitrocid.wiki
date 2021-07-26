@@ -14,10 +14,10 @@ For example, if you need to use "Asia/Damascus" on the Unix systems, you will wr
 
 ### Command usage
 
-* showtdzone (TimeZone/all)
+* `showtdzone <TimeZone/all>`
 
 ### Examples
 
-* showtdzone Egypt Standard Time: Displays the current time and date in Egypt on Windows systems
-* showtdzone Asia/Hong_Kong: Displays the current time and date in Hong Kong on Linux systems
-* showtdzone all: Displays all timezones and their times and dates
+* `showtdzone Egypt Standard Time`: Displays the current time and date in Egypt on Windows systems
+* `showtdzone Asia/Hong_Kong`: Displays the current time and date in Hong Kong on Linux systems
+* `showtdzone all`: Displays all timezones and their times and dates

@@ -10,8 +10,8 @@ This command can be used in shell scripts to ask the user a specified question, 
 
 ### Command usage
 
-* input ($variable) (question)
+* `input <$variable> <question>`
 
 ### Examples
 
-* input $answer What's your name?: Asks the user this question, and the answer will be passed to $answer.
+* `input $answer What's your name?`: Asks the user this question, and the answer will be passed to $answer.

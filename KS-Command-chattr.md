@@ -15,9 +15,9 @@ You can use this command to change attributes of a file. Currently, it only supp
 
 ### Command usage
 
-* chattr (filename) -/+(attribute)
+* `chattr <filename> -/+<attribute>`
 
 ### Examples
 
-* chattr ToBeHidden.txt +Hidden: Adds the hidden attribute to the file.
-* chattr ToUnhide.txt -Hidden: Removes the hidden attribute from the file.
+* `chattr ToBeHidden.txt +Hidden`: Adds the hidden attribute to the file.
+* `chattr ToUnhide.txt -Hidden`: Removes the hidden attribute from the file.

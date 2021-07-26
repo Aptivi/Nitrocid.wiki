@@ -10,9 +10,9 @@ Searching for strings in files is a common practice to find messages, unused mes
 
 ### Command usage
 
-* searchword (word) (file)
+* `searchword <word> <file>`
 
 ### Examples
 
-* searchword "Debug Menu" "DEBUG NFS.ELF": Searches for "Debug Menu" in a file "DEBUG NFS.ELF"
-* searchword "Welcome" "hello.txt": Searches for "Welcome" in a file "hello.txt"
+* `searchword "Debug Menu" "DEBUG NFS.ELF"`: Searches for "Debug Menu" in a file "DEBUG NFS.ELF"
+* `searchword "Welcome" "hello.txt"`: Searches for "Welcome" in a file "hello.txt"

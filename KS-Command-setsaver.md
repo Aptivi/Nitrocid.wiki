@@ -27,10 +27,10 @@ You can set your default screensaver as your own screensaver by the modfile or b
 
 ### Command usage
 
-* setsaver ((CustomSaverName)/saver)
+* `setsaver <(CustomSaverName)/saver>`
 
 ### Examples
 
-* setsaver matrix
-* setsaver GameOfLife
-* setsaver Lines.ss.cs
+* `setsaver matrix`
+* `setsaver GameOfLife`
+* `setsaver Lines.ss.cs`

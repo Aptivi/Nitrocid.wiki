@@ -10,4 +10,4 @@ This FTP command tells you what is the local directory you're currently looking 
 
 ### Command usage
 
-* pwdl
+* `pwdl`

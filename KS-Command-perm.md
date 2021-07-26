@@ -12,11 +12,11 @@ This command lets you manage permissions whether the administrative privileges a
 
 ### Command usage
 
-* perm (userName) (Administrator/Disabled) (Allow/Disallow)
+* `perm <userName> <Administrator/Disabled> <Allow/Disallow>`
 
 ### Examples
 
-* perm joe Administrator Allow: It enables "joe" to access administrative commands
-* perm joe Disabled Allow: It causes "joe" to be suspended
-* perm joe Administrator Disallow: It disables "joe" to access administrative commands
-* perm joe Disabled Disallow: It enables "joe" to be logged on
+* `perm joe Administrator Allow`: It enables "joe" to access administrative commands
+* `perm joe Disabled Allow`: It causes "joe" to be suspended
+* `perm joe Administrator Disallow`: It disables "joe" to access administrative commands
+* `perm joe Disabled Disallow`: It enables "joe" to be logged on

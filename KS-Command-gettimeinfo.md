@@ -10,8 +10,8 @@ This shows you the detailed time information, including the time analysis, binar
 
 ### Command usage
 
-* gettimeinfo (date)
+* `gettimeinfo <date>`
 
 ### Exmaples
 
-* gettimeinfo 5/27/2021: Shows the time information for 5/27/2021
+* `gettimeinfo 5/27/2021`: Shows the time information for 5/27/2021

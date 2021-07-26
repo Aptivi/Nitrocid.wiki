@@ -12,10 +12,10 @@ You can also see the list of the files and sub-directories contained in the prev
 
 ### Command usage
 
-* lsl [folder/..]
+* `lsl [folder/..]`
 
 ### Examples
 
-* lsl: Lists the contents in the working directory
-* lsl ..: Lists the contents in the previous working directory
-* lsl cities: Lists the contents of "cities" folder
+* `lsl`: Lists the contents in the working directory
+* `lsl ..`: Lists the contents in the previous working directory
+* `lsl cities`: Lists the contents of "cities" folder

@@ -10,7 +10,7 @@ You can wrap a command so it stops outputting until you press a key if the conso
 
 ### Command usage
 
-* wrap (command)
+* `wrap <command>`
 
 ### Examples
 

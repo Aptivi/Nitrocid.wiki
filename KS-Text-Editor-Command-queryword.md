@@ -10,4 +10,4 @@ You can use this command to query a word and get its number from the specified l
 
 ### Command usage
 
-* queryword `<word-or-phrase>` `<linenum/all>`
+* `queryword <word-or-phrase> <linenum/all>`

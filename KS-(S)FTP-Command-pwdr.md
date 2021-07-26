@@ -10,4 +10,4 @@ This FTP command tells you what is the remote directory in the FTP server you're
 
 ### Command usage
 
-* pwdr
+* `pwdr`

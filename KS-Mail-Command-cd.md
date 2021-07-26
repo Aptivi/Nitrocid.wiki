@@ -10,8 +10,8 @@ This command lets you change your directory in your mail folders to another dire
 
 ### Command usage
 
-* cd (directory)
+* `cd <directory>`
 
 ### Examples
 
-* cd Spam: This will change your directory to `Spam`
+* `cd Spam`: This will change your directory to `Spam`

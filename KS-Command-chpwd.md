@@ -14,8 +14,8 @@ This command requires you to specify your password or someone else's password be
 
 ### Command usage
 
-* chpwd (Username) (UserPass) (newPass) (confirm)
+* `chpwd <Username> <UserPass> <newPass> <confirm>`
 
 ### Examples
 
-* chpwd joe easy1234 p4ssw0rd p4ssw0rd: It changes joe's password to p4ssw0rd from easy1234
+* `chpwd joe easy1234 p4ssw0rd p4ssw0rd`: It changes joe's password to p4ssw0rd from easy1234

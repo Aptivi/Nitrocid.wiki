@@ -10,4 +10,4 @@ You can use this command to remove a specified line by number. You can use the p
 
 ### Command usage
 
-* delline `<linenumber>`
+* `delline <linenumber>`

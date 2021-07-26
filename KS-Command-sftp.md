@@ -12,8 +12,8 @@ You can download files to your computer, upload files to the server, manage file
 
 ### Command usage
 
-* sftp [address]
+* `sftp [address]`
 
 ### Examples
 
-* sftp sftp://sftp.fabrikam.com: Connects your SFTP client to sftp://sftp.fabrikam.com
+* `sftp sftp://sftp.fabrikam.com`: Connects your SFTP client to sftp://sftp.fabrikam.com

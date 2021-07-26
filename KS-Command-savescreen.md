@@ -10,4 +10,4 @@ This command can protect your LCD screen from burn-in and shows you the current 
 
 ### Command usage
 
-* savescreen
+* `savescreen`

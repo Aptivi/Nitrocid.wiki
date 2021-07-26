@@ -10,9 +10,9 @@ It allows you to list all the messages in the current working folder in pages. I
 
 ### Command usage
 
-* list [page]
+* `list [page]`
 
 ### Examples
 
-* list: Lists the first 10 messages
-* list 2: Lists the second 10 messages
+* `list`: Lists the first 10 messages
+* `list 2`: Lists the second 10 messages

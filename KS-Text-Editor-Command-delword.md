@@ -10,4 +10,4 @@ You can use this command to remove an extraneous word or phrase enclosed in doub
 
 ### Command usage
 
-* delword "<word/phrase>" `<linenumber>`
+* `delword "<word/phrase>" <linenumber>`

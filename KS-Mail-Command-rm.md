@@ -10,8 +10,8 @@ If you no longer want a message in your mail account, use this command to remove
 
 ### Command usage
 
-* rm (mailid)
+* `rm <mailid>`
 
 ### Examples
 
-* rm 3: Removes message number 3
+* `rm 3`: Removes message number 3

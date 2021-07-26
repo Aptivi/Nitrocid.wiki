@@ -10,8 +10,8 @@ If you want an additional mail folder to organize your messages there, you can u
 
 ### Command usage
 
-* mkdir (maildir)
+* `mkdir <maildir>`
 
 ### Examples
 
-* mkdir GitHub: Makes a GitHub mail folder
+* `mkdir GitHub`: Makes a GitHub mail folder

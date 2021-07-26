@@ -20,4 +20,4 @@ The sections of the information about adapters:
 
 ### Command usage
 
-* netinfo
+* `netinfo`

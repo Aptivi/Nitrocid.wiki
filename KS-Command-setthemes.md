@@ -17,9 +17,9 @@ You can personalize your kernel using themes, which contains the color sets to s
 
 ### Command usage
 
-* setthemes (Theme)
+* `setthemes <Theme>`
 
 ### Examples
 
-* setthemes Hacker
-* setthemes Bluespire
+* `setthemes Hacker`
+* `setthemes Bluespire`

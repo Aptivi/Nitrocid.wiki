@@ -12,10 +12,10 @@ However if you need to add a person that has admin rights, you should set the pe
 
 ### Command usage
 
-* adduser (userName)
-* adduser (userName) [password] [confirm]
+* `adduser <userName>`
+* `adduser <userName> [password] [confirm]`
 
 ### Examples
 
-* adduser joe: This will create a new account with the name of "joe"
-* adduser test pass1234 pass1234: This will create a new account with the name of "test" and the password of "pass1234"
+* `adduser joe`: This will create a new account with the name of "joe"
+* `adduser test pass1234 pass1234`: This will create a new account with the name of "test" and the password of "pass1234"

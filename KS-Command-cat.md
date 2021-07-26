@@ -10,8 +10,8 @@ This command lets you print the contents of a text file to the console.
 
 ### Command usage
 
-* cat (file)
+* `cat <file>`
 
 ### Examples
 
-* cat text.txt: Prints the contents of text.txt to console
+* `cat text.txt`: Prints the contents of text.txt to console

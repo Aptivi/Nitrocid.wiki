@@ -10,4 +10,4 @@ You can use this command to exit the mail client, but asks you if you need to di
 
 ### Command usage
 
-* exit
+* `exit`

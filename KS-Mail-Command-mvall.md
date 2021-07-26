@@ -10,8 +10,8 @@ It allows you to bulk move all messages from a recipient to a folder. Depending 
 
 ### Command usage
 
-* mvall (sendername) (targetfolder)
+* `mvall <sendername> <targetfolder>`
 
 ### Examples
 
-* mvall SourceForge SourceForge: Moves all messages that SourceForge sent to the SourceForge folder.
+* `mvall SourceForge SourceForge`: Moves all messages that SourceForge sent to the SourceForge folder.

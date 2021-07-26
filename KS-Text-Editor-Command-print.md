@@ -10,4 +10,4 @@ Prints the contents of the file with line numbers to the console. This is useful
 
 ### Command usage
 
-* print
+* `print`

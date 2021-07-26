@@ -14,15 +14,15 @@ You can add or remove the alias to the long command.
 
 ### Command usage
 
-* alias add (aliastype) (alias) (cmd)
-* alias rem (aliastype) (alias)
+* `alias add <aliastype> <alias> <cmd>`
+* `alias rem <aliastype> <alias>`
 
 ### Examples
 
-* alias add Shell stdz showtdzone: This will create a shortcut of "showtdzone" by the name of "stdz"
-* alias add Shell turnoff shutdown: This will create a shortcut of "shutdown" by the name of "turnoff"
-* alias add FTPShell ? help: This will create a shortcut of "help" with the symbol of "help"
-* alias rem Shell signout: This will remove a shortcut that is named "signout" by the command "logout"
-* alias rem Shell savescrn: This will remove a shortcut that is named "savescrn" by the command "savescreen"
-* alias rem Shell clearscrn: This will remove a shortcut that is named "clearscrn" by the command "cls"
-* alias rem Shell lckscrnsvr: This will remove a shortcut that is named "lckscrnsvr" by the command "lockscreen"
+* `alias add Shell stdz showtdzone`: This will create a shortcut of "showtdzone" by the name of "stdz"
+* `alias add Shell turnoff shutdown`: This will create a shortcut of "shutdown" by the name of "turnoff"
+* `alias add FTPShell ? help`: This will create a shortcut of "help" with the symbol of "help"
+* `alias rem Shell signout`: This will remove a shortcut that is named "signout" by the command "logout"
+* `alias rem Shell savescrn`: This will remove a shortcut that is named "savescrn" by the command "savescreen"
+* `alias rem Shell clearscrn`: This will remove a shortcut that is named "clearscrn" by the command "cls"
+* `alias rem Shell lckscrnsvr`: This will remove a shortcut that is named "lckscrnsvr" by the command "lockscreen"

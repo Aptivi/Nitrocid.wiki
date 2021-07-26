@@ -12,9 +12,9 @@ This is because FluentFTP doesn't support `.CopyFile(Source, Destination)` yet.
 
 ### Command usage
 
-* cp (source) (destination)
+* `cp <source> <destination>`
 
 ### Examples
 
-* cp Linux Systems: Copies the Linux folder to the Systems folder
-* cp shanghai.png Cities: Copies the shanghai.png to the Cities folder
+* `cp Linux Systems`: Copies the Linux folder to the Systems folder
+* `cp shanghai.png Cities`: Copies the shanghai.png to the Cities folder

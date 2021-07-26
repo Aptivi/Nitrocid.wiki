@@ -6,4 +6,4 @@ Clears debugging log
 
 ### Command usage
 
-* cdbglog
+* `cdbglog`

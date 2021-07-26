@@ -14,4 +14,4 @@ If you want to go to a folder inside the ZIP archive, you can use this command t
 
 ### Examples
 
-* chadir Linux: Changes the archive directory to Linux
+* `chadir Linux`: Changes the archive directory to Linux

@@ -56,8 +56,8 @@ Available languages:
 
 ### Command usage
 
-* chlang (language)
+* `chlang <language>`
 
 ### Examples
 
-* chlang fre: Changes system language to French
+* `chlang fre`: Changes system language to French

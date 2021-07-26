@@ -12,4 +12,4 @@ This command is useful for bug reports and crash reports.
 
 ### Command usage
 
-* sysinfo
+* `sysinfo`

@@ -10,9 +10,9 @@ This shows you the detailed hardware information, including the CPU information 
 
 ### Command usage
 
-* hwinfo (HardwareType)
+* `hwinfo <HardwareType>`
 
 ### Examples
 
-* hwinfo CPU: Gets hardware information about CPU
-* hwinfo all: Gets all hardware information
+* `hwinfo CPU`: Gets hardware information about CPU
+* `hwinfo all`: Gets all hardware information

@@ -12,4 +12,4 @@ This game will select a random word, then lets you write, which will obviously s
 
 ### Command usage
 
-* spellbee
+* `spellbee`

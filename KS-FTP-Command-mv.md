@@ -10,9 +10,9 @@ If you manage the FTP server and wanted to move a file or a directory from a rem
 
 ### Command usage
 
-* mv (source) (destination)
+* `mv <source> <destination>`
 
 ### Examples
 
-* mv Linux Systems: Moves the Linux folder to the Systems folder
-* mv shanghai.png Cities: Moves the shanghai.png to the Cities folder
+* `mv Linux Systems`: Moves the Linux folder to the Systems folder
+* `mv shanghai.png Cities`: Moves the shanghai.png to the Cities folder

@@ -10,4 +10,4 @@ This command sends the quit command to the (S)FTP server so the server knows tha
 
 ### Command usage
 
-* disconnect
+* `disconnect`

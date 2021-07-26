@@ -10,4 +10,4 @@ You can use this command to prepare your bug report to be sent to GitHub. It onl
 
 ### Command usage
 
-* reportbug
+* `reportbug`

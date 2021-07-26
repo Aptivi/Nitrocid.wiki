@@ -10,10 +10,10 @@ You can change your working directory to another directory to execute listing co
 
 ### Command usage
 
-* chdir (directory)
-* chdir ..
+* `chdir <directory>`
+* `chdir ..`
 
 ### Examples
 
-* chdir boot: It changes your working directory to /boot
-* chdir ..: It goes back to the previous working directory
+* `chdir boot`: It changes your working directory to /boot
+* `chdir ..`: It goes back to the previous working directory

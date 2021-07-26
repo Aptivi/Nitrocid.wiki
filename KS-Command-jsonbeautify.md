@@ -14,4 +14,4 @@ This command parses the JSON file to beautify it. It can be wrapped and saved to
 
 ### Examples
 
-* jsonbeautify metadata.json: Beautifies the json metadata file
+* `jsonbeautify metadata.json`: Beautifies the json metadata file

@@ -19,8 +19,8 @@ You can use this command to view directory information. The information will be 
 
 ### Command usage
 
-* dirinfo (file)
+* `dirinfo <file>`
 
 ### Exmaples
 
-* dirinfo "System ISOs": Shows directory information for a folder called `System ISOs`.
+* `dirinfo "System ISOs"`: Shows directory information for a folder called `System ISOs`.

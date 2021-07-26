@@ -14,4 +14,4 @@ If you have administrative access to the FTP server, you can set the remote file
 
 ### Examples
 
-* perm WorldReadable.txt 777: Sets the remote file permissions of WorldReadable.txt to 777
+* `perm WorldReadable.txt 777`: Sets the remote file permissions of WorldReadable.txt to 777

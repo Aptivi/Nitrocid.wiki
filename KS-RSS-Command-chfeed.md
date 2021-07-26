@@ -14,4 +14,4 @@ If you want to read another feed, you can use this command to provide a second f
 
 ### Examples
 
-* chfeed https://feeds.example.com/feedindex.rss: Changes the feed link to https://feeds.example.com/feedindex.rss
+* `chfeed https://feeds.example.com/feedindex.rss`: Changes the feed link to https://feeds.example.com/feedindex.rss

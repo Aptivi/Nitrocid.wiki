@@ -10,4 +10,4 @@ It shows you a detailed list of fired events with the arguments passed to each o
 
 ### Command usage
 
-* firedevents
+* `firedevents`

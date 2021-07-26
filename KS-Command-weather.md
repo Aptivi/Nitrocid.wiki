@@ -23,7 +23,7 @@ The following information will be displayed:
 
 ### Command usage
 
-* weather (cityid)
+* `weather <cityid>`
 
 ### Examples
 

@@ -19,8 +19,8 @@ You can use this command to view file information. The information will be displ
 
 ### Command usage
 
-* fileinfo (file)
+* `fileinfo <file>`
 
 ### Exmaples
 
-* fileinfo Win10-April2020-x64.iso: Shows file information for the Windows 10 2004 ISO.
+* `fileinfo Win10-April2020-x64.iso`: Shows file information for the Windows 10 2004 ISO.

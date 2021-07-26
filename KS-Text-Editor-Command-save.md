@@ -10,4 +10,4 @@ This command will save any changes made to the text file that is currently open.
 
 ### Command usage
 
-* save
+* `save`

@@ -10,4 +10,4 @@ This command can save your current directory in the main shell to the kernel con
 
 ### Command usage
 
-* savecurrdir
+* `savecurrdir`

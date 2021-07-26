@@ -10,4 +10,4 @@ You can use this command to replace a word or a complete phrase enclosed in doub
 
 ### Command usage
 
-* replaceinline "<word/phrase>" "<word/phrase>" `<linenumber>`
+* `replaceinline "<word/phrase>" "<word/phrase>" <linenumber>`

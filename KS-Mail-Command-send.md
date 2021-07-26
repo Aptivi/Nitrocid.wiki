@@ -17,4 +17,4 @@ This command doesn't support encryption. Use `sendenc` for this functionality.
 
 ### Command usage
 
-* send
+* `send`

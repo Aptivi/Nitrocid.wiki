@@ -10,4 +10,4 @@ This command reloads the kernel settings and tries to conserve restarts and refl
 
 ### Command usage
 
-* reloadconfig
+* `reloadconfig`

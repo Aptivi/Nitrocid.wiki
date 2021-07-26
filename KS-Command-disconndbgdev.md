@@ -10,8 +10,8 @@ This command allows you to disconnect debug devices that are no longer needed. T
 
 ### Command usage
 
-* disconndbgdev (ipAddress)
+* `disconndbgdev <ipAddress>`
 
 ### Examples
 
-* disconndbgdev 192.168.1.104: Disconnects 192.168.1.104 from the debugging server
+* `disconndbgdev 192.168.1.104`: Disconnects 192.168.1.104 from the debugging server

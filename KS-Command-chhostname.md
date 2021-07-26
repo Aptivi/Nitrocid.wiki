@@ -16,9 +16,9 @@ This command is also useful if you're identifying multiple computers/servers, so
 
 ### Command usage
 
-* chhostname (name)
+* `chhostname <name>`
 
 ### Examples
 
-* chhostname joe: It changes your host name to "joe"
-* chhostname comp-1: It changes your host name to "comp-1"
+* `chhostname joe`: It changes your host name to "joe"
+* `chhostname comp-1`: It changes your host name to "comp-1"

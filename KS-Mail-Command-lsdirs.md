@@ -10,4 +10,4 @@ This command lets you list all mail directories in your mail account. It varies 
 
 ### Command usage
 
-* lsdirs
+* `lsdirs`

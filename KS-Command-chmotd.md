@@ -38,10 +38,10 @@ If no arguments are specified, the text editor shell will open to the path of MO
 
 ### Command usage
 
-* chmotd [message]
+* `chmotd [message]`
 
 ### Examples
 
-* chmotd: It takes you to the text editor shell opened at the path of MOTD text file.
-* chmotd This computer is turned on at (shortdate) (shorttime): It changes your MOTD to the message specified, with the placeholders included in the message.
-* chmotd Your system time zone is (timezone): It changes your MOTD to the message specified, with the `<timezone>` placeholder included in the message to get current standard time zone.
+* `chmotd`: It takes you to the text editor shell opened at the path of MOTD text file.
+* `chmotd This computer is turned on at <shortdate> <shorttime>`: It changes your MOTD to the message specified, with the placeholders included in the message.
+* `chmotd Your system time zone is <timezone>`: It changes your MOTD to the message specified, with the `<timezone>` placeholder included in the message to get current standard time zone.

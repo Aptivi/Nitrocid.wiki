@@ -12,9 +12,9 @@ For example, if you're adding the picture of the New Delhi city using the PNG fo
 
 ### Command usage
 
-* put (file)
+* `put <file>`
 
 ### Examples
 
-* put Win10-Sep2021-x64.iso: Puts the "Win10-Sep2021-x64.iso" to the current working server directory
-* put urls.txt: Puts the "urls.txt" to the current working server directory
+* `put Win10-Sep2021-x64.iso`: Puts the "Win10-Sep2021-x64.iso" to the current working server directory
+* `put urls.txt`: Puts the "urls.txt" to the current working server directory

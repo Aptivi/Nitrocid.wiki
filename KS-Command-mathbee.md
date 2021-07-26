@@ -10,4 +10,4 @@ This game will give you an expression, calculates it secretly, and tells you to 
 
 ### Command usage
 
-* mathbee
+* `mathbee`

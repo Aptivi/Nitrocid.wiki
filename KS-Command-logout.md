@@ -12,4 +12,4 @@ This command lets you off your account and sign in as somebody else. When you're
 
 ### Command usage
 
-* logout
+* `logout`

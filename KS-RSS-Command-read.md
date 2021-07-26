@@ -14,4 +14,4 @@ If you want to read more about the article, you can use this command to open you
 
 ### Examples
 
-* read 7: Opens a web browser to the link to the seventh article.
+* `read 7`: Opens a web browser to the link to the seventh article.

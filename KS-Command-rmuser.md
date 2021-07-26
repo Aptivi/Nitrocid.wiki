@@ -12,8 +12,8 @@ However you can't remove your own user that is signed in.
 
 ### Command usage
 
-* rmuser (Username)
+* `rmuser <Username>`
 
 ### Examples
 
-* rmuser joe: Removes "joe" from user dictionary
+* `rmuser joe`: Removes "joe" from user dictionary

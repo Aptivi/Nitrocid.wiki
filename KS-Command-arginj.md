@@ -12,10 +12,10 @@ You can use this command if you need to inject arguments while on the kernel. Yo
 
 ### Command usage
 
-* arginj [Arguments separated by spaces]
+* `arginj [Arguments separated by spaces]`
 
 ### Examples
 
-* arginj debug: Turn on debug mode at the next reboot
-* arginj nohwprobe: Turn off hardware probing at the next reboot
-* arginj quiet nohwprobe: Turn off kernel messages and hardware probing at the next reboot
+* `arginj debug`: Turn on debug mode at the next reboot
+* `arginj nohwprobe`: Turn off hardware probing at the next reboot
+* `arginj quiet nohwprobe`: Turn off kernel messages and hardware probing at the next reboot

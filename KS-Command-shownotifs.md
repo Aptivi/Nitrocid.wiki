@@ -10,4 +10,4 @@ If you need to see recent notifications, you can see them using this command. An
 
 ### Command usage
 
-* shownotifs
+* `shownotifs`

@@ -14,10 +14,10 @@ Unlike lsl, you should connect to the server to use this command, because it lis
 
 ### Command usage
 
-* lsr [folder/..]
+* `lsr [folder/..]`
 
 ### Examples
 
-* lsr: Lists the contents in the working directory
-* lsr ..: Lists the contents in the previous working directory
-* lsr cities: Lists the contents of "cities" folder
+* `lsr`: Lists the contents in the working directory
+* `lsr ..`: Lists the contents in the previous working directory
+* `lsr cities`: Lists the contents of "cities" folder

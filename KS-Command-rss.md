@@ -10,12 +10,8 @@ You can interact with the RSS shell to connect to a feed server and interact wit
 
 ### Command usage
 
-* rss [feedurl]
+* `rss [feedurl]`
 
 ### Examples
 
-* rss https://rss.fabrikam.com/feed.rss: Connects your RSS client to https://rss.fabrikam.com/feed.rss
-
-### Notes
-
-Currently, the RSS shell commands' documentations aren't available at this time. We'll make them available soon.
+* `rss https://rss.fabrikam.com/feed.rss`: Connects your RSS client to https://rss.fabrikam.com/feed.rss

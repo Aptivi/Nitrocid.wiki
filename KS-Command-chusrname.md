@@ -14,9 +14,9 @@ When you're changing your name to someone else's name, you will be logged off fo
 
 ### Command usage
 
-* chusrname (oldUserName) (newUserName)
+* `chusrname <oldUserName> <newUserName>`
 
 ### Examples
 
-* chusrname john JohnSmith: It changes john's username to JohnSmith
-* chusrname admin teacher: It changes admin's username to teacher
+* `chusrname john JohnSmith`: It changes john's username to JohnSmith
+* `chusrname admin teacher`: It changes admin's username to teacher

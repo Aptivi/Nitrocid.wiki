@@ -12,8 +12,8 @@ You can download files to your computer, upload files to the server, manage file
 
 ### Command usage
 
-* ftp [address]
+* `ftp [address]`
 
 ### Examples
 
-* ftp ftp://ftp.us.debian.org: Connects your FTP client to ftp://ftp.us.debian.org, the Debian FTP server.
+* `ftp ftp://ftp.us.debian.org`: Connects your FTP client to ftp://ftp.us.debian.org, the Debian FTP server.

@@ -12,4 +12,4 @@ To download the update, download it using the link provided in this command, shu
 
 ### Command usage
 
-* update
+* `update`

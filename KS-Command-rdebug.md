@@ -14,4 +14,4 @@ For information on how to connect, consult `Remote Debugging Guide`.
 
 ### Command usage
 
-* rdebug
+* `rdebug`

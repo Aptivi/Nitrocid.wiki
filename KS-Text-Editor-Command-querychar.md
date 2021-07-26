@@ -10,4 +10,4 @@ You can use this command to query a character and get its number from the specif
 
 ### Command usage
 
-* querychar `<char>` `<linenum/all>`
+* `querychar <char> <linenum/all>`
