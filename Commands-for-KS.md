@@ -47,6 +47,7 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. `get <URL> [username]`: Downloads a file from the specified URL.
 1. `gettimeinfo <date>`: Gets the time information for the specified time
 1. `hwinfo`: Shows hardware information
+1. `jsonbeautify <jsonfile>`: Beautifies the JSON file
 1. `list [directory]`: You can list your current working directory, or another directory.
 1. `lockscreen`: You can lock your screen and show your default screensaver set by you or by the kernel. Default screensaver is Matrix.
 1. `loteresp`: Starts the Love/Hate comment responder game
