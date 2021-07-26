@@ -969,3 +969,51 @@ Here is the list of all the deleted APIs and functions:
 - Returning version: 0.0.17
 - Returning name: ShowTimeZone(), ShowTimeZones(), ShowAllTimeZones()
 - Returning file: TimeZones.vb
+
+#### InitHelp()
+
+- Name: InitHelp()
+- Source file: HelpSystem.vb
+- Version range: 0.0.6 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### InitTestHelp()
+
+- Name: InitTestHelp()
+- Source file: HelpSystem.vb
+- Version range: 0.0.16 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### InitSFTPHelp()
+
+- Name: InitSFTPHelp()
+- Source file: HelpSystem.vb
+- Version range: 0.0.13 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### InitRSSHelp()
+
+- Name: InitTestHelp()
+- Source file: HelpSystem.vb
+- Version range: 0.0.16 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### InitRDebugHelp()
+
+- Name: InitRDebugHelp()
+- Source file: HelpSystem.vb
+- Version range: 0.0.16 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### IMAPInitHelp()
+
+- Name: IMAPInitHelp()
+- Source file: HelpSystem.vb
+- Version range: 0.0.11 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
