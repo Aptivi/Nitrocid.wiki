@@ -981,7 +981,7 @@ Here is the list of all the deleted APIs and functions:
 #### InitTestHelp()
 
 - Name: InitTestHelp()
-- Source file: HelpSystem.vb
+- Source file: TestHelpSystem.vb
 - Version range: 0.0.16 - 0.0.18
 - Reason for deletion: Avoiding duplicates
 - Likeliness to come back: Highly unlikely
@@ -989,7 +989,7 @@ Here is the list of all the deleted APIs and functions:
 #### InitSFTPHelp()
 
 - Name: InitSFTPHelp()
-- Source file: HelpSystem.vb
+- Source file: SFTPHelpSystem.vb
 - Version range: 0.0.13 - 0.0.18
 - Reason for deletion: Avoiding duplicates
 - Likeliness to come back: Highly unlikely
@@ -997,7 +997,7 @@ Here is the list of all the deleted APIs and functions:
 #### InitRSSHelp()
 
 - Name: InitTestHelp()
-- Source file: HelpSystem.vb
+- Source file: RSSHelpSystem.vb
 - Version range: 0.0.16 - 0.0.18
 - Reason for deletion: Avoiding duplicates
 - Likeliness to come back: Highly unlikely
@@ -1005,7 +1005,7 @@ Here is the list of all the deleted APIs and functions:
 #### InitRDebugHelp()
 
 - Name: InitRDebugHelp()
-- Source file: HelpSystem.vb
+- Source file: RemoteDebugHelpSystem.vb
 - Version range: 0.0.16 - 0.0.18
 - Reason for deletion: Avoiding duplicates
 - Likeliness to come back: Highly unlikely
@@ -1013,7 +1013,31 @@ Here is the list of all the deleted APIs and functions:
 #### IMAPInitHelp()
 
 - Name: IMAPInitHelp()
-- Source file: HelpSystem.vb
+- Source file: MailHelpSystem.vb
+- Version range: 0.0.11 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### InitFTPHelp()
+
+- Name: InitFTPHelp()
+- Source file: FTPHelpSystem.vb
+- Version range: 0.0.6.9 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### ZipShell_UpdateHelp()
+
+- Name: ZipShell_UpdateHelp()
+- Source file: ZipHelpSystem.vb
+- Version range: 0.0.16 - 0.0.18
+- Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### TextEdit_UpdateHelp()
+
+- Name: TextEdit_UpdateHelp()
+- Source file: TextEditHelpSystem.vb
 - Version range: 0.0.11 - 0.0.18
 - Reason for deletion: Avoiding duplicates
 - Likeliness to come back: Highly unlikely
