@@ -1451,4 +1451,6 @@ This version is WIP as of 7/17/2021.
 3. Now `No help for command <cmd>` shows up on all shells
 4. Added support for complete string formatting in console writers
 5. Added new commands
-6. General improvements and bug fixes
+6. Flipped the date and time on upper right corner
+7. Added the GetConfigCategory and SetConfigValueAndWrite APIs
+8. General improvements and bug fixes
