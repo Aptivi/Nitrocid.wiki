@@ -1454,4 +1454,5 @@ This version is WIP as of 7/17/2021.
 6. Flipped the date and time on upper right corner
 7. Added the GetConfigCategory and SetConfigValueAndWrite APIs
 8. Added beats per minute implementation to disco
-9. General improvements and bug fixes
+9. Added BeatFader screensaver
+10. General improvements and bug fixes
