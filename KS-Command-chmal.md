@@ -15,6 +15,7 @@ You can view the placeholders below:
 * `<user>`: Gets the current user name (Ex: joe)
 * `<host>`: Gets the current host name
 * `<currentdirectory>`: Gets the current directory
+* `<currentdirectoryname>`: Gets the current directory name
 * `<shortdate>`: Gets the system date in MM/DD/YYYY format (Ex: 12/7/2018)
 * `<longdate>`: Gets the system date in `<DayName>`, `<MonthName>` DD, YYYY format (Ex: Friday, December 7, 2018)
 * `<shorttime>`: Gets the system time in HH:MM format (Ex: 4:30)
@@ -30,9 +31,11 @@ You can view the placeholders below:
 * `<sftpaddr>`: Gets the current SFTP address
 * `<currentftpdirectory>`: Gets the current FTP remote directory
 * `<currentftplocaldirectory>`: Gets the current FTP local directory
+* `<currentftplocaldirectoryname>`: Gets the current FTP local directory name
 * `<currentmaildirectory>`: Gets the current mail directory
 * `<currentsftpdirectory>`: Gets the current SFTP remote directory
 * `<currentsftplocaldirectory>`: Gets the current SFTP local directory
+* `<currentsftplocaldirectoryname>`: Gets the current SFTP local directory name
 
 If no arguments are specified, the text editor shell will open to the path of MAL text file.
 
