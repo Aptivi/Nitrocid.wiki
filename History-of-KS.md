@@ -1457,4 +1457,5 @@ This version is WIP as of 7/17/2021.
 9. Added BeatFader screensaver
 10. Added new placeholders
 11. Custom startup banner support
-12. General improvements and bug fixes
+12. Added `/clear` to clear the string variable in Settings
+13. General improvements and bug fixes
