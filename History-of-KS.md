@@ -1456,4 +1456,5 @@ This version is WIP as of 7/17/2021.
 8. Added beats per minute implementation to disco
 9. Added BeatFader screensaver
 10. Added new placeholders
-11. General improvements and bug fixes
+11. Custom startup banner support
+12. General improvements and bug fixes
