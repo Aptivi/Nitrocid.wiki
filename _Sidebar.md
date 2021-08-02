@@ -1,3 +1,5 @@
+Choose a page here.
+***
 * **General**
   * [[Home]]
   * [[Introduction|Introduction to the Kernel]]
@@ -33,5 +35,5 @@
   * [[Output Redirection]]
   * [[Studying Payslip Virus|Studying payslip virus]]
   * [[Truth of Directory Structures]]
-
+***
 For more documentation, expand the page list.
