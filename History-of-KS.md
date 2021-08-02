@@ -1422,6 +1422,10 @@ This release is a huge release, so what's new is written below:
 1. Added support for complete string formatting in console writers (Backported)
 2. Enhanced a default for Typo (Backported)
 
+## KS 0.0.16.6 (WIP)
+
+This version is WIP as of 8/2/2021
+
 ## KS 0.0.17.0 (7/4/2021)
 
 1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
