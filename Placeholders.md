@@ -5,7 +5,7 @@ Placeholders in KS is the pre-defined variables for usage with common kernel var
 Currently, these placeholders can be used:
 
 | Placeholder                       | Description                                                                                       | Usages
-|:---------------------------------:|:--------------------------------------------------------------------------------------------------|:-------------------
+|:----------------------------------|:--------------------------------------------------------------------------------------------------|:-------------------
 | `<user>`                          | Gets the current user name (Ex: joe)                                                              | Login, MAL, Shells
 | `<host>`                          | Gets the current host name                                                                        | Everywhere
 | `<currentdirectory>`              | Gets the current directory                                                                        | Shells
