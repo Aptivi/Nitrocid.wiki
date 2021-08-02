@@ -1446,9 +1446,7 @@ This release is a huge release, so what's new is written below:
 
 1. Backported two fixes from version 0.0.18.0
 
-## KS 0.0.18.0 (WIP)
-
-This version is WIP as of 7/17/2021.
+## KS 0.0.18.0 (8/2/2021)
 
 1. Added SHA384 support
 2. Added support for output files in `sumfile`
