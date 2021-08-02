@@ -107,6 +107,7 @@ On the right side, choose a page.
 | v0.0.17.0  |  7/4/2021    |  7/4/2022   | Supported   |
 | v0.0.17.1  |  7/17/2021   |  7/4/2022   | Supported   |
 | v0.0.17.2  |  7/25/2021   |  7/4/2022   | Supported   |
+| v0.0.17.3  |  8/2/2021    |  7/4/2022   | Supported   |
 | v0.0.18.0  |  ???         |  ???        | ???         |
 
-Documentation version 0.0.17.2-5
+Documentation version 0.0.17.3
