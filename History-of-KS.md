@@ -1,14 +1,12 @@
 ## Pre-release
 
-Before the release of 0.0.1, we are working on the PowerPoint OS collection almost 2 years ago, and that used VBA (VB6) macros on Office 2007, and while we are working on the PUNIX-based PPT OS, the macro amount is too much so we have removed the entire OS remaining only 2 OS. In that way, we have learned how to develop VB.NET, and started to think about what did nobody do, and we started to think about the kernels, and because it's impossible to make a bootable kernel except that if we have Cosmos, we have done a simulator that does the equivalent way of booting.
+Before the release of 0.0.1.0, we are working on the PowerPoint OS collection almost 2 years ago, and that used VBA (VB6) macros on Office 2007, and while we are working on the PUNIX-based PPT OS, the macro amount is too much so we have removed the entire OS remaining only 2 OS. In that way, we have learned how to develop VB.NET, and started to think about what did nobody do, and we started to think about the kernels, and because it's impossible to make a bootable kernel except that if we have Cosmos, we have done a simulator that does the equivalent way of booting.
 
 We wrote the kernel booting procedure, log-in, and the shell which includes commands. When we finished, we have initialized our Git repository sitting around the EoflaOE account on GitHub as our coding management system, because it isn't right to release the GNU GPL software WITHOUT the source code.
 
-## KS 0.0.1 (2/22/2018)
+## KS 0.0.1.0 (2/22/2018)
 
-In the release of 0.0.1, it originally included the prober and their codes are in the `Kernel.vb` code file, but that seemed irrelevant and messy.
-
-It also included the original log-in and shell, but it seems that on the booting procedure, it has generated the following output on our spare Windows 10 laptop (tried now):
+In the release of 0.0.1.0, it originally included the prober and their codes are in the `Kernel.vb` code file, but that seemed irrelevant and messy. It also included the original log-in and shell, but it seems that on the booting procedure, it has generated the following output:
 
 ```
 (1) usrmgr: System Usernames: root useradd created.
@@ -22,17 +20,17 @@ It also included the original log-in and shell, but it seems that on the booting
 (9) usrmgr: User demo has been successfully loaded.
 ```
 
-On (1), it told us that these administrators, root, and useradd (test account with admin rights), has been created but not yet initialized.
+On `(1)`, it told us that these administrators, root, and useradd (test account with admin rights), has been created but not yet initialized.
 
-On (2-3), it told us that they have been loaded.
+On `(2-3)`, it told us that they have been loaded.
 
-On (4-5), the test account has been created according to the manager and to the kernel.
+On `(4-5)`, the test account has been created according to the manager and to the kernel.
 
-On (6-9), the two admins have been loaded twice, like it said on (2-3) (bug), and on (8-9), the test account loaded TWICE, not once. It's a bug.
+On `(6-9)`, the two admins have been loaded twice, like on `(2-3)` (bug), and on `(8-9)`, the test account loaded TWICE, not once. It's a bug.
 
 Also, it has made 2 unnecessary newlines between (9) and `Welcome to Kernel!`
 
-The `Username:` prompt is `login:`, meaning that it's difficult for users that hasn't used Linux yet to understand what did "login" mean, however the `password:` prompt is easy to understand for both the starters and experts.
+The `Username:` prompt is `login:`, meaning that it's difficult for users that haven't used Linux yet to understand what did "login" mean. However, the `password:` prompt is easy to understand for both the starters and experts.
 
 After you log-in, your prompt looks like this: `[root@kernel] #: `. The colon seems irrelevant.
 
@@ -46,29 +44,19 @@ Some commands have their own aliases, and some commands report `This kernel is n
 (3)
 ```
 
-Seems that both (1) and (3) newlines are completely unnecessary. Also, the output of `lsdrivers` is somehow colored white when this version of kernel isn't supposed to have colors on outputs.
+Seems that in both `(1)` and `(3)`, these newlines are completely unnecessary. Also, the output of `lsdrivers` is somehow colored white when this version of kernel isn't supposed to have colors on outputs.
 
-Also, it has these 2 screensavers, Disco, and BW Disco `future-eyes-destroyer`
+It has these 2 screensavers, Disco, and BW Disco `future-eyes-destroyer`
 
 As soon as you run Disco, it will show the amazing disco effect, but it has a bug when you exit when the BG color is other than black that when you press ENTER, the BG color stays and prints the shell prompt then clears the BG color without clearing the screen, and when you type in commands, it has a black box around the written characters. Same thing as the output. When you reboot, everything will be fine.
 
 However, BW Disco will destroy your eyes (really) and has the same bug.
 
-Commands has their own prompts, good. But they're removed later.
-
-On Windows 10, the CMD makes the beep through your speaker, not the motherboard speaker that beeps at POST (some motherboards do this)
-
 Listing files has a fake output, although the kernel is not final. It lists boot, bin, dev, etc, lib, proc, usr, var and says "Total number: 8 folders, 0 files." The directory set looks like the Linux dirset.
 
 You can't have arguments added to the command, or KS will assume that the command didn't exist although it exists, saying that for ex. you're trying to execute "ls bin", and it says that "Shell message: The requested command ls bin is not found." Somehow, the message didn't have any unnecessary newline problem.
 
-Also, the startup header says `-+---> Welcome to Eofla Kernel! Version 0.0.1.0 <---+-`
-
-Also, either reboot or shutdown command beeps and delays for 3 secs then does their job. These delays and beeps are useless and time-consuming.
-
-Also, the prober can only detect one disk.
-
-Also, the Login.vb contains many unnecessary variables. It has about 5 variables for username and password, each being from different sources or declaration:
+In `Login.vb`, it contains many unnecessary variables. It has 5 variables for username and password, each being from different sources or declaration:
 
 ```vb
 Public usernamelist As New List(Of String)           (Username list from Login.vb)
@@ -78,7 +66,7 @@ My.Settings.Passwords                                (Password list from My.Sett
 My.Settings.Usernames                                (Username list from My.Settings)
 ```
 
-Unnecessary variables. compared to the 0.0.3 version:
+Unnecessary variables. compared to the 0.0.3.0 version:
 
 ```vb
 Public userword As New Dictionary(Of String, String)         (Dictionary stores Username and Password)
@@ -90,11 +78,12 @@ The changelogs at "Documentation - main page.txt" on src. code claim that it "ad
 
 But which message? According to Meld (file comparison software), it says that the MOTD change done message is changed:
 
-`Done!\nPlease log-out for the changes to take effect.` -> `Done!\nPlease log-out, or use 'showmotd' to see the changes`
+* Before: `Done!\nPlease log-out for the changes to take effect.`
+* After: `Done!\nPlease log-out, or use 'showmotd' to see the changes`
 
 Sadly, this version has the same exact bugs as the first version.
 
-## KS 0.0.2 (3/31/2018)
+## KS 0.0.2.0 (3/31/2018)
 
 The changelogs said that its code is re-designed, has more commands, implemented basic Internet, argument system, changing password, and more changes.
 
@@ -133,10 +122,14 @@ The changelog says that it fixed crash on arguments after reboot, fix bugs, and 
 
 Reason for crash: The simulator tried to initialize the time and date on each reboot.
 
-1. It has fixed newline issues when using frequency that is over 2048 Hz after answering question. Output has changed: Are you sure that you want to beep at this frequency, 2049? (y/N) yBeep Time in seconds that has the limit of 1-3600: => Are you sure that you want to beep at this frequency, 2049? (y/N) y\nBeep Time in seconds that has the limit of 1-3600:
-2. It has fixed newline issues when answering the question wrong on choice command. Output has changed: Do we have this bug? <Y/N> y[root@kernel] # => Do we have this bug? <Y/N> y\n[root@kernel] #
+1. It has fixed newline issues when using frequency that is over 2048 Hz after answering question.
+   * Before: `Are you sure that you want to beep at this frequency, 2049? (y/N) yBeep Time in seconds that has the limit of 1-3600:`
+   * After: `Are you sure that you want to beep at this frequency, 2049? (y/N) y\nBeep Time in seconds that has the limit of 1-3600:`
+2. It has fixed newline issues when answering the question wrong on choice command. 
+   * Before: `Do we have this bug? <Y/N> y[root@kernel] #`
+   * After: `Do we have this bug? <Y/N> y\n[root@kernel] #`
 
-## KS 0.0.3 (4/30/2018)
+## KS 0.0.3.0 (4/30/2018)
 
 The changelog says that it fixed bugs, Log-in system rewritten, added commands, added arguments, added permission system, custom colors, and more.
 
@@ -164,22 +157,22 @@ Console.ReadKey
 
 ## KS 0.0.3.1 (5/2/2018)
 
-The changelog says that it has edited the shell title in preparation for 0.0.4, fix bugs with removing users, fix blank command, and added admin checking. 
+The changelog says that it has edited the shell title in preparation for 0.0.4.0, fix bugs with removing users, fix blank command, and added admin checking. 
 
 The big release was scheduled to release in May 20, 2018, which is 3 days before the hard drive failed in such a horrible way. 
 
 In anyway, in the exact form:
 
 1. In Login.vb, the management subs were moved into UserManagement.vb, leading to only these subs remaining:
-   * Sub LoginPrompt()
-   * Sub showPasswordPrompt(ByVal usernamerequested As String)
-   * Sub signIn(ByVal signedInUser As String)
+   * `Sub LoginPrompt()`
+   * `Sub showPasswordPrompt(ByVal usernamerequested As String)`
+   * `Sub signIn(ByVal signedInUser As String)`
 2. Added the "(Admins Only)" flag on chusrname, editperm, and rmuser
 3. Added the restricted command array
 4. Every command that starts with the space is considered as a comment
 5. Now default permissions is set everytime a user is created
 
-## KS 0.0.4 (5/20/2018)
+## KS 0.0.4.0 (5/20/2018)
 
 This is the big release of KS. The changelog say that it has changed of startup text, customizable settings, Themes, Command-line arguments, Command argument and full parsing, Actual directory system (alpha), more commands, calculator, debugging with stack trace, debugging logs (unfinished), no RAM leak, fix bugs, and more.
 
@@ -214,9 +207,9 @@ It's really big!
 
 ## Big releases
 
-Big releases are releases that has 12+ exact changes or more changes. When the change amount in the version is 24+ or more, it's considered as "Huge" update. If possible, every 4 releases could be a Big update, or a Huge update. But these updates might dramatically increase the size of the executable, depending on the number of the exact changes made.
+Big releases are releases that has 12+ exact changes or more changes. When the change amount in the version is 24+ or more, it's considered as "Huge" update. If possible, every 4 releases could be a Big update, or a Huge update. But these updates might dramatically increase the size of the executable, depending on the number of the striking changes made.
 
-To consider it as a big or huge release, the third part of the version that is divided by 4 should be the number that doesn't have the decimal point, the first release which meets the third version part rule may claim this title, and the exact changes should have more than 12 changes.
+To consider it as a big or huge release, the third part of the version that is divided by 4 should be the number that doesn't have the decimal point, the first release which meets the third version part rule may claim this title, and the striking changes should be more than 12.
 
 ## KS 0.0.4.1 (5/22/2018)
 
@@ -383,7 +376,7 @@ The changelog says that it has fused "sysinfo" with "lsdrivers", Improved Help d
     Dim strArgs As String = requestedCommand.Substring(requestedCommand.IndexOf(" "), c)
     Dim args() As String = strArgs.Split({" "c}, StringSplitOptions.RemoveEmptyEntries)
     ```
-    by moving it to the top with some modifications, resulting in:
+    * by moving it to the top with some modifications, resulting in:
     ```vb
     Dim index As Integer = requestedCommand.IndexOf(" ")
     If (index = -1) Then index = requestedCommand.Length
@@ -396,8 +389,7 @@ The changelog says that it has fused "sysinfo" with "lsdrivers", Improved Help d
 12. Added loadsaver, lockscreen, setsaver and savescreen commands
 13. Replaced lsdrivers with lscomp, and the output of lsdrivers is moved into sysinfo
 14. Now, ExecuteCommand() sub's error handler can say which command failed to execute.
-15. The help definitions are now converted into dictionary
-    This is also a preparation for translated kernels.
+15. The help definitions are now converted into dictionary. This is also a preparation for translated kernels.
 16. Fixed the messy command listing in ShowHelp()
 17. ueshversion variable is removed because it isn't updated since 0.0.4, and the UESH version is now inherited from the version of the kernel
 
@@ -436,7 +428,7 @@ Now, the exact changes:
 
 The changelog only says "Replaced disco command with a screensaver."
 
-## KS 0.0.5 (9/4/2018)
+## KS 0.0.5.0 (9/4/2018)
 
 The changelog says "Removed prompts, fixed MAL username probing, added "showaliases", fixed alias parsing, removed the requirement to provide command to remove alias, and implementation of user-made commands in mods"
 
@@ -517,7 +509,7 @@ So, we have loaded the project into MonoDevelop, but when we built the project, 
 
 After we removed the hardware initialization statement from Kernel.vb, the kernel started up, but there's another problem.
 
-Although Mono's Console.Write(Line) can parse arguments correctly, W(ln) can't.
+Although Mono's Console.Write(Line) can parse arguments correctly, W(ln) can't. However, it's fixed in later versions.
 
 We made everything as necessary to fix this problem, and it succeeded. We fixed other crashing or exception (AmbiguousMatchException) problems.
 
@@ -710,11 +702,15 @@ Debian, and its derivatives:
 
 Red Hat, and its derivatives:
 
-`# dnf/yum install inxi (?)`
+```
+# dnf/yum install inxi (?)
+```
 
 OpenSUSE, and its derivatives:
 
-`# zypper install inxi (?)`
+```
+# zypper install inxi (?)
+```
 
 Arch Linux, and its derivatives:
 
@@ -736,7 +732,7 @@ After we got a new PC, the update has come. It has the following changes:
 3. "cdir," which shows the current directory, is now obsolete
 4. Fixed crash while rebooting the kernel
 
-## KS 0.0.6 (6/19/2019)
+## KS 0.0.6.0 (6/19/2019)
 
 This update is as big as 0.0.4, but we have released this update to fix more problems. It is a service pack for 0.0.5.5 with the following changes:
 
@@ -884,7 +880,7 @@ NOTE: This version is a result of useless modifications to codeblocks that Googl
 1. Deprecated the usermanual command by custom message
 2. Made text sections for MOTD and MAL in sysinfo
 
-## KS 0.0.7 (8/30/2019)
+## KS 0.0.7.0 (8/30/2019)
 
 This release is not as big as all the major releases.
 
@@ -897,7 +893,7 @@ This release is not as big as all the major releases.
 
 ## KS 0.0.7.1 (8/31/2019)
 
-This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0.0.7.12, or 0.0.7.33 is a bug fix update.
+This release is the feature pack to the 0.0.7 series. A version like 0.0.7.11, 0.0.7.12, or 0.0.7.13 is a bug fix update.
 
 1. Updated FluentFTP
 2. Created `get` command to download something from the Internet
@@ -1008,7 +1004,7 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 4. Now cursor won't show up if the custom screensaver runs
 5. Added transliterated Russian language
 
-## KS 0.0.8, a big release (2/22/2020)
+## KS 0.0.8.0, a big release (2/22/2020)
 
 After 4 development months, we are so excited to announce that this version is released as a stable version found in Releases. A full binary (with LibVLC Windows dependencies) and a stripped-down binary (isolated, without LibVLC Windows dependencies) will be provided starting from this release.
 
@@ -1065,7 +1061,7 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 1. Removed `speak` command
 2. Backported improvements to login and screensaver from 0.0.16.0
 
-## KS 0.0.9 (4/23/2020)
+## KS 0.0.9.0 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
 
@@ -1080,7 +1076,7 @@ This release is probably the smallest major release because we have time constra
 1. Updated FluentFTP
 2. Fixed `list` crashing if no page number is specified
 
-## KS 0.0.10 (5/19/2020)
+## KS 0.0.10.0 (5/19/2020)
 
 1. Updated libraries
 2. Fixed mods not being able to access the Encryption class
