@@ -1422,9 +1422,9 @@ This release is a huge release, so what's new is written below:
 1. Added support for complete string formatting in console writers (Backported)
 2. Enhanced a default for Typo (Backported)
 
-## KS 0.0.16.6 (WIP)
+## KS 0.0.16.6 (8/2/2021)
 
-This version is WIP as of 8/2/2021
+1. Backported a fix from version 0.0.18.0
 
 ## KS 0.0.17.0 (7/4/2021)
 
