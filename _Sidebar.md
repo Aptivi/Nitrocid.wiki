@@ -9,6 +9,9 @@ Choose a page here.
   * [[Normal Shell|Commands for KS]]
   * [[(S)FTP Shell|(S)FTP commands for KS]]
   * [[Mail Shell|Mail commands for KS]]
+  * [[RSS Shell|RSS commands for KS]]
+  * [[Text Editor Shell|Text Editor commands for KS]]
+  * [[ZIP Shell|ZIP commands for KS]]
   * [[Test Shell|Kernel Testing and Commands]]
 ***
 * **Development**
