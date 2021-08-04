@@ -176,6 +176,7 @@ Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
 End Sub
 ```
    iii) IMPORTANT NOTICE! Never try to use infinite loops in handlers unless you're making infinite loops that exits if the specified condition is met, or in the test environment. That will lock the kernel up.
+
 11. Make the same event handler code, but this time, with arguments provided:
 ```vb
 Sub InitEvents(ByVal ev As String, ParamArray Args As Object()) Implements IScript.InitEvents
@@ -193,23 +194,24 @@ End Sub
 ## Optional Stuff
 
 1. You can make your subs anywhere on the class, but if:
-   i) they're on the different class, either press Enter on End Class and make a public new class that stores new subs (traditional mod), or make a separate code file for it (dynamic mod):
+   - they're on the different class, either press Enter on End Class and make a public new class that stores new subs (traditional mod), or make a separate code file for it (dynamic mod):
 ```vb
 Public Class AnotherClass
     'Your definitions below, and so your subs, functions, interfaces, etc.
 End Class
 ```
-   ii) they're trying to re-initialize the mod by re-calling StartMod(), Try so on your test environment first, then the production environment if that worked properly.
+   - they're trying to re-initialize the mod by re-calling StartMod(), Try so on your test environment first, then the production environment if that worked properly.
+
 2. The new subs or functions should meet the following conditions:
-   i) They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
-   ii) They shouldn't try to cause errors with the kernel.
-   iii) If you're an exploiter and are making the exploit code for the kernel, do so on your test environment first then the production environment, then make your CVE report so we get attention and fix that quickly.
-   iv) If your mod is going to extend the kernel, place your extension codes on separate subs
-   v) Put your sub call on one of the four subs that implements the IScript interface. Ex. If you're going to make a sub that's going to be called on mod start, place your sub call on the StartMod() sub, and then your code on your sub.
+   - They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
+   - They shouldn't try to cause errors with the kernel.
+   - If you're an exploiter and are making the exploit code for the kernel, do so on your test environment first then the production environment, then make your CVE report so we get attention and fix that quickly.
+   - If your mod is going to extend the kernel, place your extension codes on separate subs
+   - Put your sub call on one of the four subs that implements the IScript interface. Ex. If you're going to make a sub that's going to be called on mod start, place your sub call on the StartMod() sub, and then your code on your sub.
 3. You can put your custom referenced assemblies in the beginning of your code. Refer to the section below for more information.
 4. If you're going to add imports, these rules must be met:
-    1) Don't import "KS" by itself. KS does that automatically
-    2) When importing modules/classes like TextWriterColor, it's written like this: Imports KS.TextWriterColor
+    - Don't import "KS" by itself. KS does that automatically
+    - When importing modules/classes like TextWriterColor, it's written like this: Imports KS.TextWriterColor
 
 ## Custom Referenced Assemblies
 

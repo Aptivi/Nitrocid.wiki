@@ -66,21 +66,22 @@ Now, follow these steps:
 ## Optional stuff
 
 1. You can make your subs anywhere on the class, but if:
-   i) they're on the different class, either press Enter on End Class and make a public new class that stores new subs (traditional mod), or make a separate code file for it (dynamic mod):
+   - they're on the different class, either press Enter on End Class and make a public new class that stores new subs (traditional mod), or make a separate code file for it (dynamic mod):
 ```vb
 Public Class AnotherClass
     'Your definitions below, and so your subs, functions, interfaces, etc.
 End Class
 ```
-   ii) they're trying to re-initialize the screensaver by re-calling InitSaver(), Try so on your test environment first, then the production environment if that worked properly.
+   - they're trying to re-initialize the screensaver by re-calling InitSaver(), Try so on your test environment first, then the production environment if that worked properly.
+
 2. The new subs or functions should meet the following conditions:
-   i) They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
-   ii) They shouldn't try to cause errors with the kernel.
-   iii) Put your sub call on one of the three subs that implements the ICustomSaver interface. Ex. If you're going to make a sub that's going to be called on screensaver display, place your sub call on the ScrnSaver() sub, and then your code on your sub.
+   - They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
+   - They shouldn't try to cause errors with the kernel.
+   - Put your sub call on one of the three subs that implements the ICustomSaver interface. Ex. If you're going to make a sub that's going to be called on screensaver display, place your sub call on the ScrnSaver() sub, and then your code on your sub.
 3. You can put your custom referenced assemblies in the beginning of your code. Refer to the Custom Referenced Assemblies section in Modding guide for more information.
 4. If you're going to add imports, these rules must be met:
-    1) Don't import KS by itself. KS does that automatically
-    2) When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.TextWriterColor`
+    - Don't import KS by itself. KS does that automatically
+    - When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.TextWriterColor`
 
 ## Examples
 
