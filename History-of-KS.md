@@ -1461,3 +1461,7 @@ This release is a huge release, so what's new is written below:
 11. Custom startup banner support
 12. Added `/clear` to clear the string variable in Settings
 13. General improvements and bug fixes
+
+## KS 0.0.18.1 (WIP)
+
+This version is WIP as of 8/6/2021.
