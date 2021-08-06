@@ -1465,3 +1465,5 @@ This release is a huge release, so what's new is written below:
 ## KS 0.0.18.1 (WIP)
 
 This version is WIP as of 8/6/2021.
+
+1. Fixed BeatFader taking time to exit
