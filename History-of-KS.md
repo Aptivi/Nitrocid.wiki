@@ -1467,3 +1467,4 @@ This release is a huge release, so what's new is written below:
 This version is WIP as of 8/6/2021.
 
 1. Fixed BeatFader taking time to exit
+2. Fixed extra newline in separator if location is two lines lower
