@@ -1462,9 +1462,7 @@ This release is a huge release, so what's new is written below:
 12. Added `/clear` to clear the string variable in Settings
 13. General improvements and bug fixes
 
-## KS 0.0.18.1 (WIP)
-
-This version is WIP as of 8/6/2021.
+## KS 0.0.18.1 (8/9/2021)
 
 1. Fixed BeatFader taking time to exit
 2. Fixed extra newline in separator if location is two lines lower
