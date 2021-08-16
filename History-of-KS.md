@@ -1474,4 +1474,5 @@ This version is WIP as of 8/12/2021.
 1. Added folder download/upload to FTP
 2. Added option to write full color code in ColorWheel
 3. Added JSON minifier
-4. General improvements and bug fixes
+4. Added optional output support for jsonbeautify/jsonminify
+5. General improvements and bug fixes
