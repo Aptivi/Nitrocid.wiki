@@ -1475,4 +1475,5 @@ This version is WIP as of 8/12/2021.
 2. Added option to write full color code in ColorWheel
 3. Added JSON minifier
 4. Added optional output support for jsonbeautify/jsonminify
-5. General improvements and bug fixes
+5. Added the Kazakh and Yoruba languages
+6. General improvements and bug fixes
