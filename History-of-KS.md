@@ -1466,3 +1466,10 @@ This release is a huge release, so what's new is written below:
 
 1. Fixed BeatFader taking time to exit
 2. Fixed extra newline in separator if location is two lines lower
+
+## KS 0.0.19.0 (WIP)
+
+This version is WIP as of 8/12/2021.
+
+1. Added folder download/upload to FTP
+2. General improvements and bug fixes
