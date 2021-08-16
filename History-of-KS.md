@@ -1472,4 +1472,5 @@ This release is a huge release, so what's new is written below:
 This version is WIP as of 8/12/2021.
 
 1. Added folder download/upload to FTP
-2. General improvements and bug fixes
+2. Added option to write full color code in ColorWheel
+3. General improvements and bug fixes
