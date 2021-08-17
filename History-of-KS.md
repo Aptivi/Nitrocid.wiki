@@ -1476,4 +1476,5 @@ This version is WIP as of 8/12/2021.
 3. Added JSON minifier
 4. Added optional output support for jsonbeautify/jsonminify
 5. Added the Kazakh and Yoruba languages
-6. General improvements and bug fixes
+6. Added the Linotypo screensaver
+7. General improvements and bug fixes
