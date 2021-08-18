@@ -1479,4 +1479,5 @@ This version is WIP as of 8/12/2021.
 6. Added the Linotypo screensaver
 7. Improvements in Settings
 8. Added reading text files support in supported screensavers (only Linotypo for now)
-9. General improvements and bug fixes
+9. Added the mod manager
+10. General improvements and bug fixes
