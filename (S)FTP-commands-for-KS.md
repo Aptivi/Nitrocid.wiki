@@ -8,6 +8,7 @@ The commands below are available for the (S)FTP client that is built-in to KS. S
 1. [[del|KS (S)FTP Command del]]: You can delete unwanted files from the server
 1. [[mv|KS FTP Command mv]]: Moves a remote file to another remote directory
 1. [[put|KS (S)FTP Command put]]: Send your local file to the server
+1. [[putfolder|KS (S)FTP Command putfolder]]: Send your local folder to the server
 1. [[perm|KS FTP Command perm]]: Sets file permissions. This only works on FTP servers that run on Unix.
 
 ## Normal user commands
@@ -19,6 +20,7 @@ The commands below are available for the (S)FTP client that is built-in to KS. S
 1. [[connect|KS (S)FTP Command connect]]: Lets you communicate with the server, and with the credentials if specified
 1. [[disconnect|KS (S)FTP Command disconnect]]: When you're finished communicating with the server, use this command to let the server know that you're leaving
 1. [[get|KS (S)FTP Command get]]: Gets the remote file from the server to your current local working directory
+1. [[getfolder|KS (S)FTP Command getfolder]]: Gets the remote folder from the server to your current local working directory
 1. [[lsl|KS (S)FTP Command lsl]]: Lists the contents of your current working directory, or specified directory
 1. [[lsr|KS (S)FTP Command lsr]]: Lists the contents of your current working server directory, or specified directory
 1. [[quickconnect|KS (S)FTP Command quickconnect]]: Use the speed dial to quickly connect to any FTP server. Automatically filled when connecting to a server for the first time.

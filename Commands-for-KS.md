@@ -17,6 +17,7 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. [[chusrname|KS Command chusrname]]: You can change your username, or someone else's name, although if you changed your own username to new name, you'll be signed out immediately.
 1. [[disconndbgdev|KS Command disconndbgdev]]: Disconnects a debug device
 1. [[lsdbgdev|KS Command lsdbgdev]]: Lists all debug devices that are connected
+1. [[modman|KS Command modman]]: Manages your mods
 1. [[netinfo|KS Command netinfo]]: You can check your network status and network interface information, including WiFi support. You can also use this for troubleshooting problems with the network, and you can look at the packets that has an error.
 1. [[perm|KS Command perm]]: You can manage user's permission settings. Right now, we only support disabling and enabling accounts, as well as making the specified user administrator.
 1. [[rmuser|KS Command rmuser]]: You can remove usernames, but you can't remove yours, if the specified user doesn't want to use the computer, or is uninvited, or is redundant.
@@ -48,6 +49,7 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. [[gettimeinfo|KS Command gettimeinfo]]: Gets the time information for the specified time
 1. [[hwinfo|KS Command hwinfo]]: Shows hardware information
 1. [[jsonbeautify|KS Command jsonbeautify]]: Beautifies the JSON file
+1. [[jsonminify|KS Command jsonminify]]: Minifies the JSON file
 1. [[list|KS Command list]]: You can list your current working directory, or another directory.
 1. [[lockscreen|KS Command lockscreen]]: You can lock your screen and show your default screensaver set by you or by the kernel. Default screensaver is Matrix.
 1. [[loteresp|KS Command loteresp]]: Starts the Love/Hate comment responder game
