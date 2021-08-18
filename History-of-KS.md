@@ -1478,4 +1478,5 @@ This version is WIP as of 8/12/2021.
 5. Added the Kazakh and Yoruba languages
 6. Added the Linotypo screensaver
 7. Improvements in Settings
-8. General improvements and bug fixes
+8. Added reading text files support in supported screensavers (only Linotypo for now)
+9. General improvements and bug fixes
