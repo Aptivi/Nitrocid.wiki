@@ -30,6 +30,9 @@ Currently, these placeholders can be used:
 | `<currentsftpdirectory>`          | Gets the current SFTP remote directory                                                            | SFTP shell
 | `<currentsftplocaldirectory>`     | Gets the current SFTP local directory                                                             | SFTP shell
 | `<currentsftplocaldirectoryname>` | Gets the current SFTP local directory name                                                        | SFTP shell
+| `<newline>`                       | This is the newline                                                                               | Everywhere
 | `<f:<foregroundcolor>>`           | Manipulates with the foreground color                                                             | Everywhere
 | `<b:<backgroundcolor>>`           | Manipulates with the background color                                                             | Everywhere
+| `<f:reset>`                       | Resets the foreground color                                                                       | Everywhere
+| `<b:reset>`                       | Resets the background color                                                                       | Everywhere
 | `<$<variable>>`                   | Uses the UESH variable                                                                            | Everywhere
