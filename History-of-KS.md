@@ -1265,9 +1265,9 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Added current directory placeholder
 
-## KS 0.0.13.2 (WIP)
+## KS 0.0.13.2 (8/19/2021)
 
-This version is WIP as of 8/19/2021
+1. Backported fixes from 0.0.16.0 and 0.0.19.0
 
 ## KS 0.0.14.0 (1/21/2021)
 
