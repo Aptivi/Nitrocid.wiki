@@ -1476,7 +1476,7 @@ This version is WIP as of 8/12/2021.
 3. Added JSON minifier
 4. Added optional output support for jsonbeautify/jsonminify
 5. Added the Kazakh and Yoruba languages
-6. Added the Linotypo screensaver
+6. Added the Linotypo and Typewriter screensavers
 7. Improvements in Settings
 8. Added reading text files support in supported screensavers (only Linotypo for now)
 9. Added the mod manager
