@@ -1430,6 +1430,10 @@ This release is a huge release, so what's new is written below:
 
 1. Backported a fix from version 0.0.18.0
 
+## KS 0.0.16.7 (8/19/2021)
+
+1. Backported fixes from 0.0.19.0
+
 ## KS 0.0.17.0 (7/4/2021)
 
 1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
