@@ -74,7 +74,9 @@ KS fires an event after its own actions which can be seen below:
 |TextPostExecuteCommand           |Fired after text edit command execution                   |Command                                                            |
 |TextCommandError                 |Fired on text edit command error                          |Command, Exception                                                 |
 |NotificationSent                 |Fired on notification being sent                          |Notification                                                       |
+|NotificationsSent                |Fired on notifications being sent                         |Notification                                                       |
 |NotificationReceived             |Fired on notification being received                      |Notification                                                       |
+|NotificationsReceived            |Fired on notifications being received                     |Notification                                                       |
 |NotificationDismissed            |Fired on notification being dismissed                     |-                                                                  |
 |ConfigSaved                      |Fired when config is saved                                |-                                                                  |
 |ConfigRead                       |Fired when config is read                                 |-                                                                  |
