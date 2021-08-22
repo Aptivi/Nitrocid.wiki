@@ -1495,4 +1495,5 @@ This version is WIP as of 8/12/2021.
 10. Added missed character support in typo screensavers
 11. Added debugging support to screensaver
 12. Restored Turkish language
-13. General improvements and bug fixes
+13. Fixed cancellation not working properly in some situations
+14. General improvements and bug fixes
