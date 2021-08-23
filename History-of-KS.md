@@ -1061,6 +1061,10 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 1. Removed `speak` command
 2. Backported improvements to login and screensaver from 0.0.16.0
 
+## KS 0.0.8.7 (8/22/2021)
+
+1. Backported improvements
+
 ## KS 0.0.9.0 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
