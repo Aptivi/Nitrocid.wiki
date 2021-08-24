@@ -1499,3 +1499,7 @@ This release is a huge release, so what's new is written below:
 12. Restored Turkish language
 13. Fixed cancellation not working properly in some situations
 14. General improvements and bug fixes
+
+## Second-generation KS releases
+
+For second-gen releases, go to [[Release Notes for Second Generation KS]].

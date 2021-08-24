@@ -2,7 +2,9 @@ Welcome to the wiki where it will explain everything about KS! It talks about av
 
 On the right side, choose a page.
 
-## List of versions, their release dates, and their EOLs
+## List of versions
+
+### First-generation (API v1.0)
 
 | Version    | Release date | EOL date    | EOL status  |
 |:----------:|:------------:|:-----------:|:-----------:|
@@ -117,4 +119,8 @@ On the right side, choose a page.
 | v0.0.18.1  |  8/9/2021    |  8/2/2022   | Supported   |
 | v0.0.19.0  |  8/24/2021   |  8/24/2022  | Supported   |
 
-Documentation version 0.0.19.0
+### Second-generation (API v2.0)
+
+There is no release planned at this time.
+
+##### Documentation version 0.0.19.0-1
