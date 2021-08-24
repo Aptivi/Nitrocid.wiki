@@ -1487,6 +1487,8 @@ This release is a huge release, so what's new is written below:
 
 This release is WIP as of 8/24/2021
 
+1. Backported fixes from 0.0.19.0
+
 ## KS 0.0.19.0 (8/24/2021)
 
 1. Added folder download/upload to FTP
