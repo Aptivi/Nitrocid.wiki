@@ -1065,9 +1065,7 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 
 1. Backported improvements
 
-## KS 0.0.8.8 (WIP)
-
-This version is WIP as of 8/24/2021
+## KS 0.0.8.8 (8/24/2021)
 
 1. Fixed parsing user line created in later versions of KS (<=0.0.15)
 2. Improved the output of list command
