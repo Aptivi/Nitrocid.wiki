@@ -1514,6 +1514,10 @@ This release is a huge release, so what's new is written below:
 13. Fixed cancellation not working properly in some situations
 14. General improvements and bug fixes
 
+## KS 0.0.19.1 (WIP)
+
+This version is WIP as of 8/25/2021.
+
 ## Second-generation KS releases
 
 For second-gen releases, go to [[Release Notes for Second Generation KS]].
