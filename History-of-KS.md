@@ -1468,6 +1468,10 @@ This release is a huge release, so what's new is written below:
 
 1. Backported two fixes from version 0.0.18.0
 
+## KS 0.0.17.4 (8/25/2021)
+
+1. Backported fixes from 0.0.19.0
+
 ## KS 0.0.18.0 (8/2/2021)
 
 1. Added SHA384 support
