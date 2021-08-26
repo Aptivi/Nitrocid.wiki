@@ -1519,6 +1519,7 @@ This release is a huge release, so what's new is written below:
 This version is WIP as of 8/25/2021.
 
 1. Made a shortcut to KS for Windows systems (Chocolatey)
+2. Added the FlashColor screensaver
 
 ## Second-generation KS releases
 
