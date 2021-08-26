@@ -1520,6 +1520,7 @@ This version is WIP as of 8/25/2021.
 
 1. Made a shortcut to KS for Windows systems (Chocolatey)
 2. Added the FlashColor screensaver
+3. Added the Gujarati language
 
 ## Second-generation KS releases
 
