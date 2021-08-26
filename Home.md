@@ -121,7 +121,7 @@ On the right side, choose a page.
 | v0.0.18.1  |  8/9/2021    |  8/2/2022   | Supported   |
 | v0.0.18.2  |  8/24/2021   |  8/2/2022   | Supported   |
 | v0.0.19.0  |  8/24/2021   |  8/24/2022  | Supported   |
-| v0.0.19.1  |  ???         |  8/24/2022  | Supported   |
+| v0.0.19.1  |  8/26/2021   |  8/24/2022  | Supported   |
 
 ### Second-generation (API v2.0)
 

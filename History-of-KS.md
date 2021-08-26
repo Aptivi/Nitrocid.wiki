@@ -1514,9 +1514,7 @@ This release is a huge release, so what's new is written below:
 13. Fixed cancellation not working properly in some situations
 14. General improvements and bug fixes
 
-## KS 0.0.19.1 (WIP)
-
-This version is WIP as of 8/25/2021.
+## KS 0.0.19.1 (8/26/2021)
 
 1. Made a shortcut to KS for Windows systems (Chocolatey)
 2. Added the FlashColor screensaver
