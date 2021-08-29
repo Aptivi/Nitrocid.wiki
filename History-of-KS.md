@@ -1310,6 +1310,10 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Added mitigation for Windows 10 NTFS corruption and BSOD
 
+## KS 0.0.14.3 (WIP)
+
+This version is WIP as of 8/29/2021.
+
 ## KS 0.0.15.0 (2/22/2021)
 
 1. Added BedOS, 3Y-Diamond, and TealerOS colors
