@@ -1377,6 +1377,10 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Fixed NullReferenceException when trying to get symlink target
 
+## KS 0.0.15.9 (8/29/2021)
+
+1. Backported fixes from 0.0.19.0
+
 ## KS 0.0.16.0 (6/12/2021)
 
 This release is a huge release, so what's new is written below:
