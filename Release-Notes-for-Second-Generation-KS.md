@@ -5,3 +5,7 @@ Because the API was having mixed code of between refactored and unrefactored, we
 Please note that the API that the second-generation KS has will not be backwards-compatible with the first-generation API, so we urge all mod and screensaver developers to update their mod to fully support second-generation and optionally provide the first-generation version.
 
 Meanwhile, we plan to keep supporting the first generation KS until 2024.
+
+## KS 0.0.20.0 (WIP)
+
+This version is WIP as of 9/1/2021.

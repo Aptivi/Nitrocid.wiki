@@ -4,6 +4,7 @@ Choose a page here.
   * [[Home]]
   * [[Introduction|Introduction to the Kernel]]
   * [[Release History|History of KS]]
+  * [[Release History (Second-gen)|Release Notes for Second Generation KS]]
 ***
 * **Commands**
   * [[Normal Shell|Commands for KS]]

@@ -127,4 +127,6 @@ On the right side, choose a page.
 
 ### Second-generation (API v2.0)
 
-There is no release planned at this time.
+| Version    | Release date | EOL date    | EOL status  |
+|:----------:|:------------:|:-----------:|:-----------:|
+| v0.0.20.0  |  ???         |  ???        | ???         |
