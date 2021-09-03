@@ -9,3 +9,6 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ## KS 0.0.20.0 (WIP)
 
 This version is WIP as of 9/1/2021.
+
+1. Removed obsolete commands
+2. Updated libraries
