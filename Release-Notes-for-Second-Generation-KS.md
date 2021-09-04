@@ -10,5 +10,32 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
 This version is WIP as of 9/1/2021.
 
+### Breaking API changes
+
+This version of KS contains breaking changes as explained here:
+
+#### Unified help system to support every shell (workaround not available yet)
+
+We have unified the help system to support every shell provided in KS. This results in us having to do these changes:
+
+* Breaking changes as of commit 9e7c40c:
+  - Removed TextEdit_GetHelp()
+  - Removed ZipShell_GetHelp()
+  - Removed FTPShowHelp()
+  - Removed IMAPShowHelp()
+  - Removed RSSShowHelp()
+  - Removed SFTPShowHelp()
+  - Removed TestShowHelp()
+  - Changed constructor of CommandInfo to allow help usage writing
+
+#### Improved naming of injected commands
+
+During the re-write of kernel argument parser, we've done these changes:
+
+* Breaking changes as of commit 9dab7dae:
+  - Replaced argcommands and argcmds() with InjectedCommands() in public API
+
+### Other changes
+
 1. Removed obsolete commands
 2. Updated libraries
