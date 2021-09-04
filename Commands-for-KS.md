@@ -23,7 +23,6 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. [[rmuser|KS Command rmuser]]: You can remove usernames, but you can't remove yours, if the specified user doesn't want to use the computer, or is uninvited, or is redundant.
 1. [[rdebug|KS Command rdebug]]: Enables or disables remote debugging functionality
 1. [[reloadconfig|KS Command reloadconfig]]: You can reload the configuration file to read the new changes, but the changes will be applied after you restart the kernel.
-1. [[reloadmods|KS Command reloadmods]]: Reloads all the kernel modifications
 1. [[reloadsaver|KS Command reloadsaver]]: Reloads the specified screensaver mod file
 1. [[rexec|KS Command rexec]]: Remotely executes a command in another kernel instance (other PC)
 1. [[savecurrdir|KS Command savecurrdir]]: Saves the current directory information to kernel config.
@@ -59,7 +58,6 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. [[md|KS Command md]]: You can make your directory on the root directory.
 1. [[mkfile|KS Command mkfile]]: You can create your file under any name.
 1. [[mktheme|KS Command mktheme]]: Makes a new theme.
-1. [[modinfo|KS Command modinfo]]: Gets mod information for specified mod
 1. [[move|KS Command move]]: Moves the source file to the destination
 1. [[ping|KS Command ping]]: Pings addresses.
 1. [[put|KS Command put]]: Uploads a file to the URL using a file.
