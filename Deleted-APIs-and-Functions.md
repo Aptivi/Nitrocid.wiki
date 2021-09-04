@@ -996,7 +996,7 @@ Here is the list of all the deleted APIs and functions:
 
 #### InitRSSHelp()
 
-- Name: InitTestHelp()
+- Name: InitRSSHelp()
 - Source file: RSSHelpSystem.vb
 - Version range: 0.0.16 - 0.0.18
 - Reason for deletion: Avoiding duplicates
@@ -1040,4 +1040,60 @@ Here is the list of all the deleted APIs and functions:
 - Source file: TextEditHelpSystem.vb
 - Version range: 0.0.11 - 0.0.18
 - Reason for deletion: Avoiding duplicates
+- Likeliness to come back: Highly unlikely
+
+#### TextEdit_GetHelp()
+
+- Name: TextEdit_GetHelp()
+- Source file: TextEditHelpSystem.vb
+- Version range: 0.0.11 - 0.0.20
+- Reason for deletion: Unifying the help systems
+- Likeliness to come back: Highly unlikely
+
+#### ZipShell_GetHelp()
+
+- Name: ZipShell_GetHelp()
+- Source file: ZipHelpSystem.vb
+- Version range: 0.0.16 - 0.0.20
+- Reason for deletion: Unifying the help systems
+- Likeliness to come back: Highly unlikely
+
+#### FTPShowHelp()
+
+- Name: FTPShowHelp()
+- Source file: FTPHelpSystem.vb
+- Version range: 0.0.5.5 - 0.0.20
+- Reason for deletion: Unifying the help systems
+- Likeliness to come back: Highly unlikely
+
+#### IMAPShowHelp()
+
+- Name: IMAPShowHelp()
+- Source file: MailHelpSystem.vb
+- Version range: 0.0.11 - 0.0.20
+- Reason for deletion: Unifying the help systems
+- Likeliness to come back: Highly unlikely
+
+#### RSSShowHelp()
+
+- Name: RSSShowHelp()
+- Source file: RSSHelpSystem.vb
+- Version range: 0.0.16 - 0.0.20
+- Reason for deletion: Unifying the help systems
+- Likeliness to come back: Highly unlikely
+
+#### SFTPShowHelp()
+
+- Name: SFTPShowHelp()
+- Source file: SFTPHelpSystem.vb
+- Version range: 0.0.13 - 0.0.20
+- Reason for deletion: Unifying the help systems
+- Likeliness to come back: Highly unlikely
+
+#### TestShowHelp()
+
+- Name: TestShowHelp()
+- Source file: TestHelpSystem.vb
+- Version range: 0.0.16 - 0.0.20
+- Reason for deletion: Unifying the help systems
 - Likeliness to come back: Highly unlikely
