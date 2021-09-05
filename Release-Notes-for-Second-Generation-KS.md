@@ -35,7 +35,22 @@ During the re-write of kernel argument parser, we've done these changes:
 * Breaking changes as of commit 9dab7dae:
   - Replaced argcommands and argcmds() with InjectedCommands() in public API
 
+#### Prefixed the FTP shell variables with "Ftp"
+
+We needed to reduce the ambiguity of the FTP shell variables to minimize the risk of bugs, so we have prefixed these variables:
+
+* Affected variables:
+  - connected -> FtpConnected
+  - initialized -> FtpInitialized
+  - currDirect -> FtpCurrentDirectory
+  - currentremoteDir -> FtpCurrentRemoteDir
+  - user -> FtpUser
+  - pass -> FtpPass
+  - strcmd -> FtpCommand
+
 ### Other changes
 
 1. Removed obsolete commands
 2. Updated libraries
+3. Many API changes and improvements
+4. General improvements and bug fixes
