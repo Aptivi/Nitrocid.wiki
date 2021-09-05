@@ -48,6 +48,11 @@ We needed to reduce the ambiguity of the FTP shell variables to minimize the ris
   - pass -> FtpPass
   - strcmd -> FtpCommand
 
+#### Relocated Client(S)FTP to their Shell.vb files
+
+- Moved ClientSFTP from SFTPGetCommand.vb to SFTPShell.vb
+- Moved ClientFTP from FTPGetCommand.vb to FTPShell.vb
+
 ### Other changes
 
 1. Removed obsolete commands
