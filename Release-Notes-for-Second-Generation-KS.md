@@ -58,5 +58,6 @@ We needed to reduce the ambiguity of the FTP shell variables to minimize the ris
 1. Removed obsolete commands
 2. Updated libraries
 3. Fixed incorrect current working directory in (S)FTP's lsl
+4. Added new screensavers
 4. Many API changes and improvements
 5. General improvements and bug fixes
