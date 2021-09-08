@@ -53,6 +53,11 @@ We needed to reduce the ambiguity of the FTP shell variables to minimize the ris
 - Moved ClientSFTP from SFTPGetCommand.vb to SFTPShell.vb
 - Moved ClientFTP from FTPGetCommand.vb to FTPShell.vb
 
+#### Reworked on how to create notifications
+
+- NotifyCreate made obsolete
+- Notification class moved to its individual file (`Notifications.Notification` moved to `Notification` for upcoming namespace changes)
+
 ### Other changes
 
 1. Removed obsolete commands
