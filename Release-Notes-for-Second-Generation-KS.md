@@ -65,6 +65,13 @@ paths() used to store all the kernel paths, but it was implemented insecurely, s
 * Affected variables:
   - paths() replaced with GetKernelPath and GetOtherPath
 
+#### Debug now uses the DebugLevel enumerator
+
+We no longer use Chars to indicate the debug level. Instead, we provide the DebugLevel enumerator to accurately represent debug levels that are available.
+
+* Affected functions:
+  - Wdbg(), WdbgConditional(), and WdbgDeviecesOnly() now take a DebugLevel enum value instead of char
+
 ### Other changes
 
 1. Removed obsolete commands
