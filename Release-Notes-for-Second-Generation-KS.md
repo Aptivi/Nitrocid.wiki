@@ -58,6 +58,13 @@ We needed to reduce the ambiguity of the FTP shell variables to minimize the ris
 - NotifyCreate made obsolete
 - Notification class moved to its individual file (`Notifications.Notification` moved to `Notification` for upcoming namespace changes)
 
+#### Made getting kernel paths more secure
+
+paths() used to store all the kernel paths, but it was implemented insecurely, so we decided to replace it with something more secure.
+
+* Affected variables:
+  - paths() replaced with GetKernelPath and GetOtherPath
+
 ### Other changes
 
 1. Removed obsolete commands
