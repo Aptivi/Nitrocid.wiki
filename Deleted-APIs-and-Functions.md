@@ -1097,3 +1097,11 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.16 - 0.0.20
 - Reason for deletion: Unifying the help systems
 - Likeliness to come back: Highly unlikely
+
+### RDebugShowHelp()
+
+- Name: RDebugShowHelp()
+- Source file: RemoteDebugHelpSystem.vb
+- Version range: 0.0.16 - 0.0.20
+- Reason for deletion: Unifying the help systems
+- Likeliness to come back: Highly unlikely

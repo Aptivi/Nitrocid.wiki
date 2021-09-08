@@ -14,7 +14,7 @@ This version is WIP as of 9/1/2021.
 
 This version of KS contains breaking changes as explained here:
 
-#### Unified help system to support every shell (workaround not available yet)
+#### Unified help system to support every shell
 
 We have unified the help system to support every shell provided in KS. This results in us having to do these changes:
 
@@ -26,6 +26,7 @@ We have unified the help system to support every shell provided in KS. This resu
   - Removed RSSShowHelp()
   - Removed SFTPShowHelp()
   - Removed TestShowHelp()
+  - Removed RDebugShowHelp()
   - Changed constructor of CommandInfo to allow help usage writing
 
 #### Improved naming of injected commands
