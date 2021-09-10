@@ -73,11 +73,23 @@ We no longer use Chars to indicate the debug level. Instead, we provide the Debu
 * Affected functions:
   - Wdbg(), WdbgConditional(), and WdbgDeviecesOnly() now take a DebugLevel enum value instead of char
 
+#### Rewritten command handler
+
+As we're moving to the second generation, many API changes needed to be done, so we've rewritten the command parser to divide the command codes into their separate code files.
+
+* Affected functions:
+  - ExecuteCommand() from FTPGetCommand has been removed
+  - ExecuteCommand() from SFTPGetCommand has been removed
+
+* Affected variables:
+  - CommandBase has been implemented. Just pass `null` to it from now in mods.
+  - Moved `*CommandThread` thread vars to `ShellStartThreads`. Consider publicizing it later.
+
 ### Other changes
 
 1. Removed obsolete commands
 2. Updated libraries
 3. Fixed incorrect current working directory in (S)FTP's lsl
 4. Added new screensavers
-4. Many API changes and improvements
-5. General improvements and bug fixes
+5. Many API changes and improvements
+6. General improvements and bug fixes
