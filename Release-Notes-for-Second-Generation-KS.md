@@ -85,11 +85,16 @@ As we're moving to the second generation, many API changes needed to be done, so
   - CommandBase has been implemented. Just pass `null` to it from now in mods.
   - Moved `*CommandThread` thread vars to `ShellStartThreads`. Consider publicizing it later.
 
+#### Moved IsOn* to PlatformDetector
+
+This is a breaking change for platform detection functions. We've moved them to PlatformDetector.
+
 ### Other changes
 
 1. Removed obsolete commands
 2. Updated libraries
 3. Fixed incorrect current working directory in (S)FTP's lsl
 4. Added new screensavers
-5. Many API changes and improvements
-6. General improvements and bug fixes
+5. Fixed kernel continuing to boot even if argument/hardware probe code failed
+6. Many API changes and improvements
+7. General improvements and bug fixes

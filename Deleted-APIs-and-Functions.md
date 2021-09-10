@@ -1105,3 +1105,19 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.16 - 0.0.20
 - Reason for deletion: Unifying the help systems
 - Likeliness to come back: Highly unlikely
+
+### ExecuteCommand()
+
+- Name: ExecuteCommand()
+- Source file: FTPGetCommand.vb
+- Version range: 0.0.5.5 - 0.0.20
+- Reason for deletion: Rewritten the command handler
+- Likeliness to come back: Highly unlikely
+
+### ExecuteCommand()
+
+- Name: ExecuteCommand()
+- Source file: SFTPGetCommand.vb
+- Version range: 0.0.13 - 0.0.20
+- Reason for deletion: Rewritten the command handler
+- Likeliness to come back: Highly unlikely
