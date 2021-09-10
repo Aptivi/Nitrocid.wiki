@@ -96,5 +96,6 @@ This is a breaking change for platform detection functions. We've moved them to 
 3. Fixed incorrect current working directory in (S)FTP's lsl
 4. Added new screensavers
 5. Fixed kernel continuing to boot even if argument/hardware probe code failed
-6. Many API changes and improvements
-7. General improvements and bug fixes
+6. Added the JSON shell
+7. Many API changes and improvements
+8. General improvements and bug fixes
