@@ -99,5 +99,6 @@ This is a breaking change for platform detection functions. We've moved them to 
 6. Added the JSON shell
 7. Fixed some RSS feeds causing RSS feed parser to fail
 8. Added new languages
-9. Many API changes and improvements
-10. General improvements and bug fixes
+9. Updated the icon for Chocolatey installations
+10. Many API changes and improvements
+11. General improvements and bug fixes
