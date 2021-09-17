@@ -89,6 +89,10 @@ As we're moving to the second generation, many API changes needed to be done, so
 
 This is a breaking change for platform detection functions. We've moved them to PlatformDetector.
 
+#### Split ICustomSaver to separate codefile
+
+You can now reference the ICustomSaver within the KS namespace.
+
 ### Other changes
 
 1. Removed obsolete commands
