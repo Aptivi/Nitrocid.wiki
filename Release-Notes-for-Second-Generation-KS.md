@@ -105,5 +105,6 @@ You can now reference the ICustomSaver within the KS namespace.
 8. Added new languages
 9. Updated the icon for Chocolatey installations
 10. Now color ID is shown on color wheel for easier identification
-11. Many API changes and improvements
-12. General improvements and bug fixes
+11. Added notification borders
+12. Many API changes and improvements
+13. General improvements and bug fixes
