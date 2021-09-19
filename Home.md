@@ -4,6 +4,12 @@ On the right side, choose a page.
 
 ## List of versions
 
+### Compatibility warnings
+
+0.0.16.x or later is not backwards-compatible with 0.0.15.x or below. To remedy this issue, use the KSConverter application supplied within Kernel Simulator.
+
+Second-generation versions of KS is not backwards-compatible with the first-generation versions. Upgrade your mods to support the latest API changes.
+
 ### First-generation (API v1.0)
 
 | Version    | Release date | EOL date    | EOL status  |
