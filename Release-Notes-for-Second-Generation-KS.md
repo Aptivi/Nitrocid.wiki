@@ -149,5 +149,6 @@ As part of the clean-up process, we've removed MOTDStreamR and MOTDStreamW as ac
 11. Added notification borders
 12. Added manual page viewer for mods
 13. Added UTC support (partial)
-13. Many API changes and improvements
-14. General improvements and bug fixes
+14. You can now specify custom text file as MOTD
+15. Many API changes and improvements
+16. General improvements and bug fixes
