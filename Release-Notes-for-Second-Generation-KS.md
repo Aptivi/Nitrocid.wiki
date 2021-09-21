@@ -107,5 +107,6 @@ You can now reference the ICustomSaver within the KS namespace.
 10. Now color ID is shown on color wheel for easier identification
 11. Added notification borders
 12. Added manual page viewer for mods
+13. Added UTC support (partial)
 13. Many API changes and improvements
 14. General improvements and bug fixes
