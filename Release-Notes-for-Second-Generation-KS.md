@@ -93,6 +93,47 @@ This is a breaking change for platform detection functions. We've moved them to 
 
 You can now reference the ICustomSaver within the KS namespace.
 
+#### Renamed variables in public API
+
+This renames some of the variables to something more meaningful, and, optionally, honors the Camel-Case standards.
+
+- defSaverName -> DefSaverName
+- CSvrdb -> CustomSavers
+- finalSaver -> FinalSaver
+- ScrnSvrdb -> Screensavers
+- colorTemplates -> ColorTemplates
+- setRootPasswd -> SetRootPassword
+- RootPasswd -> RootPassword
+- maintenance -> Maintenance
+- argsOnBoot -> ArgsOnBoot
+- clsOnLogin -> ClearOnLogin
+- showMOTD -> ShowMOTD
+- simHelp -> SimHelp
+- slotProbe -> SlotProbe
+- CornerTD -> CornerTimeDate
+- instanceChecked -> InstanceChecked
+- HName -> HostName
+- currentLang -> CurrentLanguage
+- dbgWriter -> DebugWriter
+- dbgStackTraces -> DebugStackTraces
+- ftpsite -> FtpSite
+- ftpexit -> FtpExit
+- dbgConns -> DebugConnections
+- sftpsite -> SFTPSite
+- sftpexit -> SFTPExit
+- DRetries -> DownloadRetries
+- URetries -> UploadRetries
+- modcmnds -> ModCommands
+
+#### Made some cleanups regarding MOTD parser
+
+As part of the clean-up process, we've removed MOTDStreamR and MOTDStreamW as accidental public API variables.
+
+* Affected variables:
+  - Removed MOTDStreamR
+  - Removed MOTDStreamW
+  - Renamed ReadMOTDFromFile to ReadMOTD
+
 ### Other changes
 
 1. Removed obsolete commands
