@@ -151,5 +151,6 @@ As part of the clean-up process, we've removed MOTDStreamR and MOTDStreamW as ac
 13. Added UTC support (partial)
 14. You can now specify custom text file as MOTD
 15. Added mod blacklist support
-16. Many API changes and improvements
-17. General improvements and bug fixes
+16. You can (really) remove a value from the list in `settings`.
+17. Many API changes and improvements
+18. General improvements and bug fixes
