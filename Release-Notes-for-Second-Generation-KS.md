@@ -152,5 +152,6 @@ As part of the clean-up process, we've removed MOTDStreamR and MOTDStreamW as ac
 14. You can now specify custom text file as MOTD
 15. Added mod blacklist support
 16. You can (really) remove a value from the list in `settings`.
-17. Many API changes and improvements
-18. General improvements and bug fixes
+17. Removed AptErrorSim and HackUserFromAD screensavers
+18. Many API changes and improvements
+19. General improvements and bug fixes
