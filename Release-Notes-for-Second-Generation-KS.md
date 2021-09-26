@@ -153,5 +153,6 @@ As part of the clean-up process, we've removed MOTDStreamR and MOTDStreamW as ac
 15. Added mod blacklist support
 16. You can (really) remove a value from the list in `settings`.
 17. Removed AptErrorSim and HackUserFromAD screensavers
-18. Many API changes and improvements
-19. General improvements and bug fixes
+18. High customization
+19. Many API changes and improvements
+20. General improvements and bug fixes
