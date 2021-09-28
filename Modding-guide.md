@@ -215,7 +215,7 @@ End Class
 
 ## Custom Referenced Assemblies
 
-If you want to reference either an extra dependency on either the GAC or as a aeparate file, you can do so by placing either of the following comments in the beginning of your traditional mod code:
+If you want to reference either an extra dependency on either the GAC or as a separate file, you can do so by placing either of the following comments in the beginning of your traditional mod code:
 
 * `' Reference GAC: <ref>`: A reference, `<ref>`, that is found on the GAC will be loaded. For example, if you want to implement a mod that uses the `System.IO.Compression.dll`, you can write it like this: `' Reference GAC: System.IO.Compression.dll`
 * `' Reference File: <ref>`: A file path to the existing reference. If said reference is not found, the kernel warns about it. You can also use one of the libraries that Kernel Simulator ships, like `Newtonsoft.Json.dll`, `Extensification.dll`, etc.

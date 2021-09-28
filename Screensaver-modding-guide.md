@@ -83,6 +83,13 @@ End Class
     - Don't import KS by itself. KS does that automatically
     - When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.TextWriterColor`
 
+## Custom Referenced Assemblies
+
+If you want to reference either an extra dependency on either the GAC or as a separate file, you can do so by placing either of the following comments in the beginning of your traditional screensaver code:
+
+* `' Reference GAC: <ref>`: A reference, `<ref>`, that is found on the GAC will be loaded. For example, if you want to implement a screensaver that uses the `System.IO.Compression.dll`, you can write it like this: `' Reference GAC: System.IO.Compression.dll`
+* `' Reference File: <ref>`: A file path to the existing reference. If said reference is not found, the kernel warns about it. You can also use one of the libraries that Kernel Simulator ships, like `Newtonsoft.Json.dll`, `Extensification.dll`, etc.
+
 ## Examples
 
 Here are two examples of how to make a screensaver:
