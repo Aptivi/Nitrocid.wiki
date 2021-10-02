@@ -155,5 +155,6 @@ As part of the clean-up process, we've removed MOTDStreamR and MOTDStreamW as ac
 17. Removed AptErrorSim and HackUserFromAD screensavers
 18. High customization
 19. Added reference support for custom screensavers (codefiles only)
-20. Many API changes and improvements
-21. General improvements and bug fixes
+20. Added new commands
+21. Many API changes and improvements
+22. General improvements and bug fixes
