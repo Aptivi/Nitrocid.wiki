@@ -134,6 +134,20 @@ As part of the clean-up process, we've removed MOTDStreamR and MOTDStreamW as ac
   - Removed MOTDStreamW
   - Renamed ReadMOTDFromFile to ReadMOTD
 
+#### Split GetConnectionInfo
+
+This splits GetConnectionInfo into two separate functions:
+
+* New functions:
+  - GetConnectionInfo (added AuthMethods argument)
+  - PromptConnectionInfo
+
+This renames GetConnectionInfo to PromptConnectionInfo.
+
+#### Changed how mail listing works
+
+Using StringBuilder to make lists in MailListMessages is disgusting enough to warrant a change.
+
 ### Other changes
 
 1. Removed obsolete commands
