@@ -1,4 +1,4 @@
-## lsmail command
+## mail command
 
 ### Summary
 

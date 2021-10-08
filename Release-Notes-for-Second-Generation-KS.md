@@ -171,5 +171,6 @@ Using StringBuilder to make lists in MailListMessages is disgusting enough to wa
 19. Added reference support for custom screensavers (codefiles only)
 20. Added new commands
 21. Added support for POP3 (experimental)
-22. Many API changes and improvements
-23. General improvements and bug fixes
+22. Changed mail command name from `lsmail` to `mail` for relevancy
+23. Many API changes and improvements
+24. General improvements and bug fixes
