@@ -172,5 +172,6 @@ Using StringBuilder to make lists in MailListMessages is disgusting enough to wa
 20. Added new commands
 21. Added support for POP3 (experimental)
 22. Changed mail command name from `lsmail` to `mail` for relevancy
-23. Many API changes and improvements
-24. General improvements and bug fixes
+23. Added switches for commands
+24. Many API changes and improvements
+25. General improvements and bug fixes
