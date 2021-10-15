@@ -167,29 +167,25 @@ The removal of NotifyCreate() is needed because it mimics the constructor, which
 
 ### Other changes
 
-1. Removed obsolete commands
-2. Updated libraries
-3. Fixed incorrect current working directory in (S)FTP's lsl
-4. Added new screensavers
-5. Fixed kernel continuing to boot even if argument/hardware probe code failed
-6. Added the JSON shell
-7. Fixed some RSS feeds causing RSS feed parser to fail
-8. Added new languages
-9. Updated the icon for Chocolatey installations
-10. Now color ID is shown on color wheel for easier identification
-11. Added notification borders
-12. Added manual page viewer for mods
-13. Added UTC support (partial)
-14. You can now specify custom text file as MOTD
-15. Added mod blacklist support
-16. You can (really) remove a value from the list in `settings`.
-17. Removed AptErrorSim and HackUserFromAD screensavers
-18. High customization
-19. Added reference support for custom screensavers (codefiles only)
-20. Added new commands
-21. Added support for POP3 (experimental)
-22. Changed mail command name from `lsmail` to `mail` for relevancy
-23. Added switches for commands
-24. Many API changes and improvements
-25. General improvements and bug fixes
-26. And many surprises...
+1. High customization
+2. Added new commands
+3. Added new screensavers
+4. Added new languages
+5. Added notification borders
+6. Added manual page viewer for mods
+7. Added UTC support (partial)
+8. Added mod blacklist support
+9. Added reference support for custom screensavers (codefiles only)
+10. Added support for POP3 (experimental)
+11. Added switches for commands
+12. Updated libraries
+13. Updated the icon for Chocolatey installations
+14. Changed mail command name from `lsmail` to `mail` for relevancy
+15. Removed obsolete commands
+16. Removed AptErrorSim and HackUserFromAD screensavers
+17. Fixed incorrect current working directory in (S)FTP's lsl
+18. Fixed kernel continuing to boot even if argument/hardware probe code failed
+19. Fixed some RSS feeds causing RSS feed parser to fail
+20. Many API changes and improvements
+21. General improvements and bug fixes
+22. And many surprises...
