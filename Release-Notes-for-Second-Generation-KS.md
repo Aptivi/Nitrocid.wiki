@@ -173,7 +173,7 @@ The removal of NotifyCreate() is needed because it mimics the constructor, which
 4. Added new languages
 5. Added notification borders
 6. Added manual page viewer for mods
-7. Added UTC support (partial)
+7. Added UTC support
 8. Added mod blacklist support
 9. Added reference support for custom screensavers (codefiles only)
 10. Added support for POP3 (experimental)
