@@ -148,6 +148,23 @@ This renames GetConnectionInfo to PromptConnectionInfo.
 
 Using StringBuilder to make lists in MailListMessages is disgusting enough to warrant a change.
 
+#### Changed how reading contents API works
+
+Moved the original logic to PrintContents(), causing ReadContents() to consist of a function with the return type of String() that contains the file contents.
+
+* Affected functions:
+  - ReadContents()
+
+* New functions:
+  - PrintContents() + two overloads
+
+#### Removed NotifyCreate()
+
+The removal of NotifyCreate() is needed because it mimics the constructor, which is unnecessary. We've already made the constructor of the Notification class, and we thought that it's necessary to remove NotifyCreate().
+
+* Affected functions:
+  - NotifyCreate()
+
 ### Other changes
 
 1. Removed obsolete commands
@@ -175,3 +192,4 @@ Using StringBuilder to make lists in MailListMessages is disgusting enough to wa
 23. Added switches for commands
 24. Many API changes and improvements
 25. General improvements and bug fixes
+26. And many surprises...

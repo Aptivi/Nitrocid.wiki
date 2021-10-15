@@ -1121,3 +1121,11 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.13 - 0.0.20
 - Reason for deletion: Rewritten the command handler
 - Likeliness to come back: Highly unlikely
+
+### NotifyCreate()
+
+- Name: NotifyCreate()
+- Source file: Notifications.vb
+- Version range: 0.0.15 - 0.0.20
+- Reason for deletion: Mimicking the constructor
+- Likeliness to come back: Highly unlikely
