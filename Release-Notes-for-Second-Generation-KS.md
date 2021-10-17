@@ -173,6 +173,16 @@ The removal of NotifyCreate() is needed because it mimics the constructor, which
   - SetColors (theme overload) -> SetColorsTheme
   - ColorTemplates -> Themes
 
+#### Implemented help helpers for commands and args
+
+We saw that providing hard-coded extra help wasn't a good idea, so why not make "help helpers" and get rid of hardcoded and irrelevant varibles once and for all?
+
+But, the "help helpers" aren't on their appropriate interfaces, because, on CommandInfo and ArgumentInfo, the default was null.
+
+- Affected classes:
+  - ArgumentInfo
+  - CommandInfo
+
 ### Other changes
 
 1. High customization
