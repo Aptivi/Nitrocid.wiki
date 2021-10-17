@@ -179,9 +179,18 @@ We saw that providing hard-coded extra help wasn't a good idea, so why not make 
 
 But, the "help helpers" aren't on their appropriate interfaces, because, on CommandInfo and ArgumentInfo, the default was null.
 
-- Affected classes:
+* Affected classes:
   - ArgumentInfo
   - CommandInfo
+
+#### Enumerized the reasons for the three events
+
+This makes it easier to distinguish the reasons. It has been set accordingly so that they could be combined.
+
+* Affected events:
+  - LoginError
+  - ThemeSetError
+  - ColorSetError
 
 ### Other changes
 
