@@ -165,6 +165,14 @@ The removal of NotifyCreate() is needed because it mimics the constructor, which
 * Affected functions:
   - NotifyCreate()
 
+#### Split the theme-related tools from ColorTools
+
+* Affected functions:
+  - ApplyThemeFromResources
+  - ApplyThemeFromFile
+  - SetColors (theme overload) -> SetColorsTheme
+  - ColorTemplates -> Themes
+
 ### Other changes
 
 1. High customization
