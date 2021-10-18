@@ -196,6 +196,15 @@ This makes it easier to distinguish the reasons. It has been set accordingly so 
 
 All the functions and variables which define the custom screensaver code are affected by this change. Compiler-related functions are moved to CustomSaverCompiler, while the tools are moved to CustomSaverTools.
 
+#### Moved few variables regarding mods
+
+This is to split a few variables from ModParser.
+
+* Affected variables:
+  - All mod definitions, like ModDefs, TestModDefs, and so on are moved to HelpSystem.
+  - Scripts dictionary has been moved to ModManager
+  - IScript moved from ModParser to its individual file
+
 ### Other changes
 
 1. High customization
