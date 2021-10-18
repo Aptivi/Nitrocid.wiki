@@ -209,6 +209,10 @@ This is to split a few variables from ModParser.
 
 This name was misleading as it only has Screensaver, so you may think that it was a class meant for normal screensavers when it's really for custom screensavers. It's been renamed to CustomSaverInfo.
 
+#### Cleaned some flags up
+
+We see that making StopPanicAndGoToDoublePanic and InstanceChecked flags exposed to the public API (mods) is meaningless, so we've demoted these two to KernelTools as a friend. P/Invokes, if any, are moved to the top of KernelTools.
+
 ### Other changes
 
 1. High customization
