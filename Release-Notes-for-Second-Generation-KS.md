@@ -192,6 +192,10 @@ This makes it easier to distinguish the reasons. It has been set accordingly so 
   - ThemeSetError
   - ColorSetError
 
+#### Split the custom screensaver code
+
+All the functions and variables which define the custom screensaver code are affected by this change. Compiler-related functions are moved to CustomSaverCompiler, while the tools are moved to CustomSaverTools.
+
 ### Other changes
 
 1. High customization
