@@ -205,6 +205,10 @@ This is to split a few variables from ModParser.
   - Scripts dictionary has been moved to ModManager
   - IScript moved from ModParser to its individual file
 
+#### Renamed ScreensaverInfo for relevancy
+
+This name was misleading as it only has Screensaver, so you may think that it was a class meant for normal screensavers when it's really for custom screensavers. It's been renamed to CustomSaverInfo.
+
 ### Other changes
 
 1. High customization
