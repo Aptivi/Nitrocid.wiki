@@ -213,6 +213,10 @@ This name was misleading as it only has Screensaver, so you may think that it wa
 
 We see that making StopPanicAndGoToDoublePanic and InstanceChecked flags exposed to the public API (mods) is meaningless, so we've demoted these two to KernelTools as a friend. P/Invokes, if any, are moved to the top of KernelTools.
 
+#### Implemented HelpUsages() to replace HelpUsage
+
+This gives a better support for commands with multiple usages.
+
 ### Other changes
 
 1. High customization
