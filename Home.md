@@ -96,9 +96,9 @@ Second-generation versions of KS is not backwards-compatible with the first-gene
 | v0.0.12.2  |  11/29/2020  |  11/5/2023  | Supported   |
 | v0.0.12.3  |  12/8/2020   |  11/5/2023  | Supported   |
 | v0.0.12.4  |  8/19/2021   |  11/5/2023  | Supported   |
-| v0.0.13.0  |  12/20/2020  |  12/20/2021 | Supported   |
-| v0.0.13.1  |  12/24/2020  |  12/20/2021 | Supported   |
-| v0.0.13.2  |  8/19/2021   |  12/20/2021 | Supported   |
+| v0.0.13.0  |  12/20/2020  |  12/20/2021 | Reached EOL |
+| v0.0.13.1  |  12/24/2020  |  12/20/2021 | Reached EOL |
+| v0.0.13.2  |  8/19/2021   |  12/20/2021 | Reached EOL |
 | v0.0.14.0  |  1/21/2021   |  1/21/2022  | Supported   |
 | v0.0.14.1  |  1/29/2021   |  1/21/2022  | Supported   |
 | v0.0.14.2  |  2/1/2021    |  1/21/2022  | Supported   |
