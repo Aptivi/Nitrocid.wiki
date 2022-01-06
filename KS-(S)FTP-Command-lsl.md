@@ -12,7 +12,7 @@ You can also see the list of the files and sub-directories contained in the prev
 
 ### Command usage
 
-* `lsl [folder/..]`
+* `lsl [-showdetails|-suppressmessages] [folder/..]`
 
 ### Examples
 

@@ -2,6 +2,8 @@
 
 Placeholders in KS is the pre-defined variables for usage with common kernel variables, like the current directory. They're enclosed in these characters `<` and `>`, surrounding the specific placeholder.
 
+They can also be used in the configuration entries that support them.
+
 Currently, these placeholders can be used:
 
 | Placeholder                       | Description                                                                                       | Usages
@@ -14,6 +16,8 @@ Currently, these placeholders can be used:
 | `<longdate>`                      | Gets the system date in `<DayName>`, `<MonthName>` DD, YYYY format (Ex: Friday, December 7, 2018) | Everywhere
 | `<shorttime>`                     | Gets the system time in HH:MM format (Ex: 4:30)                                                   | Everywhere
 | `<longtime>`                      | Gets the system time in HH:MM:SS AM/PM format (Ex: 4:30:10 PM)                                    | Everywhere
+| `<date>`                          | Gets the system date in the current format                                                        | Everywhere
+| `<time>`                          | Gets the system time in the current format                                                        | Everywhere
 | `<timezone>`                      | Gets the system standard time zone (Ex: Egypt Standard Time)                                      | Everywhere
 | `<summertimezone>`                | Gets the system daylight saving time zone (Ex: Syria Daylight Time)                               | Everywhere
 | `<system>`                        | Gets the operating system                                                                         | Everywhere

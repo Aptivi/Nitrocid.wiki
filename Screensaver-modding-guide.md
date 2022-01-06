@@ -1,5 +1,7 @@
 ## What is the screensaver for the kernel?
 
+TODO: Rewrite for 0.0.20.0
+
 The screensaver is the idle process that will activate if your computer went idle. You can also see the default screensaver by savescreen that is set by you or by the kernel.
 
 The screensaver can also be customized, and we'll teach you how to make your first screensaver, to make from the simplest screensaver to legendary ones.

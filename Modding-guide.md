@@ -1,5 +1,7 @@
 ## What is the mod for the kernel?
 
+TODO: Rewrite for 0.0.20.0
+
 The mod is the source code file that loads on boot, and can add extensions to the kernel, the shell, and everything. It can also respond to events. However, the mod can only have one command, and a command code.
 
 This is useful if you want to add your own extensions to the kernel, like event handlers for the kernel.

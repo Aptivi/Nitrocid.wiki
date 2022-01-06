@@ -14,7 +14,7 @@ Unlike lsl, you should connect to the server to use this command, because it lis
 
 ### Command usage
 
-* `lsr [folder/..]`
+* `lsr [-showdetails] [folder/..]`
 
 ### Examples
 

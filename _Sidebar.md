@@ -30,6 +30,7 @@ Choose a page here.
 ***
 * **Configuration**
   * [[Kernel Configuration|Configuration for KS]]
+  * [[Screensaver Configuration|Screensaver settings for KS]]
 ***
 * **Utilities**
   * [[KSConverter]]

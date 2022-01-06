@@ -1,14 +1,18 @@
-Welcome to the wiki where it will explain everything about KS! It talks about available commands, our history, the configuration, and so on.
+Kernel Simulator is an application which simulates our future-planned kernel as we've imagined it. It has all the usual applications, including filesystem manipulation, kernel mods, basic scripting, and many more awesome features.
 
-On the right side, choose a page.
+In the right side, choose an article to help you get started with the kernel.
 
-## List of versions
+## List of supported versions
+
+Here are all the listed versions of Kernel Simulator which is either supported or out of support. You can also see the release date and the expected end of life date.
+
+If your kernel has the status of Reached EOL, you must upgrade to the supported version. Otherwise, you can get support from us as long as the version you're running is supported.
 
 ### Compatibility warnings
 
-0.0.16.x or later is not backwards-compatible with 0.0.15.x or below. To remedy this issue, use the KSConverter application supplied within Kernel Simulator.
+KS 0.0.16.x series or later is not backwards-compatible with the 0.0.16.x series or below. To remedy this issue, use the KSConverter application supplied within Kernel Simulator.
 
-Second-generation versions of KS is not backwards-compatible with the first-generation versions. Upgrade your mods to support the latest API changes.
+Second-generation versions of KS is not backwards-compatible with the first-generation versions. Upgrade your mods to support the latest API changes, making changes if necessary.
 
 ### First-generation (API v1.0)
 

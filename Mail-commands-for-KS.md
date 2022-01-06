@@ -1,6 +1,6 @@
 ## Brief overview of mail shell
 
-The mail shell, invoked by `lsmail`, is one of the shells available in the kernel that provides you basic mail functions, such as reading mail, reading encrypted mail, sending mail, listing mail, and so on. It supports folder management.
+The mail shell, invoked by `mail`, is one of the shells available in the kernel that provides you basic mail functions, such as reading mail, reading encrypted mail, sending mail, listing mail, and so on. It supports folder management.
 
 ## All mail commands
 

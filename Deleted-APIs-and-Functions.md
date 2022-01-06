@@ -1,10 +1,10 @@
 ## Deleted APIs and Functions
 
-During the lifecycle of Kernel Simulator, new versions tend to appear frequently. This causes some of the functions and APIs that we think are no longer relevant to be deleted. It doesn't list fields and screensaver codes, though.
+During the lifecycle of Kernel Simulator, new versions tend to appear frequently. This causes some of the functions and APIs that we think are no longer relevant to be deleted. It doesn't list fields and screensaver codes, although they may be part of the API, because they're out of scope for this document.
 
 ### How to Read the List
 
-It starts with the function name and where and which version range of KS it is found. It'll then tell you why it's deleted and if it's going to come back (likeliness). If said function or API has came back, it'll tell you which version, which function, and which file contains it. The format is as follows:
+It starts with the function name and where and which version range of KS it is found. It'll then tell you why it's deleted and if it's going to come back (likeliness). If said function or API has came back, it'll tell you which version, which function, and which file has it. The format is as follows:
 
 - Name: DeletedFunction()
 - Source file: SomeFile.vb
@@ -17,9 +17,11 @@ It starts with the function name and where and which version range of KS it is f
 - Returning mod example name: SomeMod
 - Returning mod example function name: RestoredFunction()
 
-### The List
+## The List
 
-Here is the list of all the deleted APIs and functions:
+Here is the list of all the deleted APIs and functions by generation:
+
+### First-generation
 
 #### ResetTimeDate()
 
@@ -567,6 +569,8 @@ Here is the list of all the deleted APIs and functions:
 - Reason for deletion: Incompatible with Unix and is error-prone
 - Likeliness to come back: Highly unlikely.
 
+### First-generation, Revision 1
+
 #### CheckSSEs()
 
 - Name: CheckSSEs()
@@ -638,6 +642,8 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.8 - 0.0.11
 - Reason for deletion: See "Truth about Sound Libraries" for more details
 - Likeliness to come back: Highly unlikely.
+
+### First-generation, Revision 2
 
 #### ProbeHW()
 
@@ -806,6 +812,8 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.8 - 0.0.15
 - Reason for deletion: Unnecessary
 - Likeliness to come back: Highly unlikely.
+
+### First-generation, Revision 3
 
 #### TemplateSet()
 
@@ -1041,6 +1049,8 @@ Here is the list of all the deleted APIs and functions:
 - Version range: 0.0.11 - 0.0.18
 - Reason for deletion: Avoiding duplicates
 - Likeliness to come back: Highly unlikely
+
+### Second-generation
 
 #### TextEdit_GetHelp()
 

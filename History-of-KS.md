@@ -1,8 +1,12 @@
 ## Pre-release
 
-Before the release of 0.0.1.0, we are working on the PowerPoint OS collection almost 2 years ago, and that used VBA (VB6) macros on Office 2007, and while we are working on the PUNIX-based PPT OS, the macro amount is too much so we have removed the entire OS remaining only 2 OS. In that way, we have learned how to develop VB.NET, and started to think about what did nobody do, and we started to think about the kernels, and because it's impossible to make a bootable kernel except that if we have Cosmos, we have done a simulator that does the equivalent way of booting.
+Before the release of 0.0.1.0, we were working on the PowerPoint OS collection almost 2 years ago (as of 2019), and that used VBA (VB6) macros on Office 2007. While we were working on it, the macro wasn't maintainable thanks to the restrictions of Visual Basic 6, so we have cancelled it.
 
-We wrote the kernel booting procedure, log-in, and the shell which includes commands. When we finished, we have initialized our Git repository sitting around the EoflaOE account on GitHub as our coding management system, because it isn't right to release the GNU GPL software WITHOUT the source code.
+In that way, we have learned how to develop VB.NET, and started to think about the kernels, and because it's impossible to make a bootable kernel except that if we have Cosmos, we have done the simulator that does the equivalent way of booting.
+
+We wrote the kernel booting procedure, log-in, and the shell which includes commands, making that four source code files compared to now. When we finished, we have initialized our Git repository sitting around the EoflaOE account on GitHub as our coding management system, because it isn't right to release the GNU GPL software WITHOUT the source code.
+
+# First-generation
 
 ## KS 0.0.1.0 (2/22/2018)
 
@@ -233,8 +237,6 @@ We published the 0.0.4.1 version publicly in case there is an HDD failure.
 
 After that, we are trying to learn more about kernels, and how are they built, using old Linux CD-ROMs, and the one happened to be Mandrake Linux, was downloading. On our Android tablet, the Internet connection slowed down, so we went to pause a download, hoping that it goes fine.
 
-The game we're playing in our tablet happened to be HackMe.
-
 Whenever we paused the game, we went into the computer, and saw that the download paused, like usual. We saw the HDD light always being on, and also the WiFi light. We tried to move the mouse but we can't, so we did the hard reboot and now our development environment started to get bluescreens during the startup.
 
 We then tried the Hiren's Boot CD's Mini Windows XP, and that booted successfully. Yet when it tried to access the faulty hard drive, we're hearing clicks and at the same time, MiniXP hangs.
@@ -265,26 +267,9 @@ See more at: [https://www.bleepingcomputer.com/forums/t/678191/windows-xp-sp3-sl
 
 After the drive has died, we decided to unplug the dead drive from the computer, and set the working drive settings to Master, we went into Hiren's BootCD's Partition Magic, and set up appropriate settings so that we have 2 partitions without wiping our data drive.
 
-After that, we installed Windows XP and configured everything as appropriate, as long as we didn't wipe everything on the data partition, because if it was wiped, then all of the hard work are lost forever, just like it happened to us when we didn't bother to release News 22-24 and News 26-29 publicly into our Dropbox account, and we accidentally wiped our system without taking care of these files. The system username before the wipe was "<real name removed> win7."
+After that, we installed Windows XP and configured everything as appropriate, as long as we didn't wipe everything on the data partition, because if it was wiped, then all of the hard work are lost forever.
 
 We set up VB2010 as appropriate.
-
-## 5/29/2018
-
-We are faced into another problem. When we turn on the PC, the BIOS hangs on "Detecting Secondary Master Drive..." message for few minutes, then returns undetected, resulting in the message that says (Not exact message):
-
-```
-Checking for Boot Record on CD-ROM... Not Found
-
-Boot Failure
-Insert the BOOT diskette into drive A:
-or insert the system disk into the disk.
-Press any key when ready.
-```
-
-## 8/??/2018
-
-We fixed that problem by setting the jumper of the drive from Master to Cable Select
 
 ## KS 0.0.4.5 (7/15/2018)
 
@@ -434,7 +419,7 @@ The changelog says "Removed prompts, fixed MAL username probing, added "showalia
 
 This release is the final 2 releases to be released without any library dependencies.
 
-1. Removed prompts for commands and arguments, resulting in the massive file-size reduction (0.0.4.12: 306KB -> 0.0.5: 292KB)
+1. Removed prompts for commands and arguments, resulting in the slight file-size reduction (0.0.4.12: 306KB -> 0.0.5: 292KB)
 2. Added 2 color variables for storing help command list and definitions
 3. Added Black to available colors
 4. Setting colors are now permanent
@@ -564,9 +549,9 @@ We know very well that the laptops are slower than computers for something. If y
 
 We began development of 0.0.5.9 in VB2010 Express and Windows XP, and used the MadMilkman.Ini, FluentFTP and Newtonsoft.Json libraries by getting in normal way.
 
-Meanwhile, one of our libraries are severely outdated and should be updated to track the progress bar of upload and download progress. But we can't get the NuGet package manager for VB2010 because the download is failing although the Internet is working and can access sites fine.
+Meanwhile, one of our libraries were severely outdated and should be updated to track the progress bar of upload and download progress. But we couldn't get the NuGet package manager for VB2010 because the download was failing although the Internet was working and can access sites fine.
 
-We have dual-booted Windows XP with Windows 7 and tried to install VS2017, but it appears that the Installer crashes (Not the installer where it downloads 60 MB of data and unpacking them, but used for installing VS2017). The installer is called "Visual Studio Installer" and you can use it to install VS2017, modify it, or uninstall it at your own needs without having to re-run the setup tool.
+We have dual-booted Windows XP with Windows 7 and tried to install VS2017, but it appears that the Installer crashed (Not the installer where it downloads 60 MB of data and unpacking them, but used for installing VS2017). The installer was called "Visual Studio Installer" and you can use it to install VS2017, modify it, or uninstall it at your own needs without having to re-run the setup tool.
 
 We then suspected it was vs_installer.exe trying to access illegal instructions in our non-SSE2 AMD Athlon XP 1500+, so we have tried VS2015, and it worked.
 
@@ -614,8 +599,6 @@ The changelog says "Mods will now be stopped when shutting down, Mods can have t
 
 ## KS 0.0.5.10 (2/16/2019)
 
-We are busy with something else, and we couldn't release 0.0.6 on time for 1-year anniversary, so this release is a 1-year anniversary. Here's the changelogs in any way:
-
 1. Improved readability of manual pages (vbTab is now filtered and will not cause issues)
 2. Now the translator prints debug info when a string is not found in the translation list
 3. Hardware Prober: Stop spamming "System.__ComObject" to debugger to allow easy reading
@@ -633,11 +616,11 @@ We are busy with something else, and we couldn't release 0.0.6 on time for 1-yea
 
 ## Truth about status probing
 
-When we are making KS 0.0.4.5, we have added Status for RAM and for HDD to indicate that they're OK, or if they're failing. But, the readings for the RAM are always "Unknown", and we thought that the HDD probing is a bit redundant, so we have removed them in this release. We thought that this was an accidental addition, and due to it being so early, so the status is redundant and will likely be added in the final release (1.0.0).
+When we were developing KS 0.0.4.5, we have added Status for RAM and for HDD to indicate that they're OK, or if they're failing. But, the readings for the RAM were always "Unknown", and we thought that the HDD status probing was a bit redundant, so we have removed them in this release. We thought that this was an accidental addition, and due to it being so early, so the status was redundant and will likely be added in the future.
 
 ## KS 0.0.5.11 (2/18/2019)
 
-This version is released as the hotfix for 0.0.5.10, removing more obsolete things and slimming before 0.0.6. However, this version's slimming process has removed the status probing for RAM and for HDD.
+This version was released as the hotfix for 0.0.5.10, removing more obsolete things and slimming before 0.0.6. However, this version's slimming process has removed the status probing for RAM and for HDD.
 
 1. Made GPU and BIOS probing `<Obsolete>`
 2. No more COM calls when probing hardware
@@ -657,7 +640,7 @@ This version is released as the hotfix for 0.0.5.10, removing more obsolete thin
 
 ## KS 0.0.5.12 (2/22/2019)
 
-This version is released to fix more bugs and do more improvements, including the fix for Environment.OS for Windows 10. This release is a 1-year anniversary for KS
+This version was released to fix more bugs and do more improvements, including the fix for Environment.OS for Windows 10. This release is a 1-year anniversary for KS
 
 1. Now createConf cmdline arg only creates config if the config file isn't found
 2. Some preparations for 0.0.6 (slimming down only)
@@ -866,7 +849,7 @@ NOTE: This version is a result of useless modifications to codeblocks that Googl
 
 ## KS 0.0.6.13 (8/13/2019, 0.0.6.13N: 8/16/2019)
 
-1. Improved Time and Date probations (Now two fields, one DateTime, one String, are made into one)
+1. Improved Time and Date probers (Now two fields, one DateTime, one String, are made into one)
 2. MOTD and MAL parsing using files to better support newlines
 3. Fixed `chmal` and `chmotd` only taking one word
 4. Fixed casting issues on kernel error
@@ -1004,6 +987,8 @@ Congratulations to us because we got access to GitHub Package Registry Beta. Now
 4. Now cursor won't show up if the custom screensaver runs
 5. Added transliterated Russian language
 
+# First-generation, Revision 1
+
 ## KS 0.0.8.0, a big release (2/22/2020)
 
 After 4 development months, we are so excited to announce that this version is released as a stable version found in Releases. A full binary (with LibVLC Windows dependencies) and a stripped-down binary (isolated, without LibVLC Windows dependencies) will be provided starting from this release.
@@ -1122,7 +1107,7 @@ This release is probably the smallest major release because we have time constra
 
 Several releases ago, we have released `speak` and `soundtest` commands using NAudio as the library to handle sounds. It has worked fine in our test environment that's running Windows. We have assumed that everything is fine, until we've done the following:
 
-Testing these commands for Linux compatibility
+- Testing these commands for Linux compatibility
 
 Apparently, because NAudio is only for Windows for its core functions such as playing audio, it doesn't work for Linux because it tries to locate mfplat.dll which is non-existent for non-Windows systems.
 
@@ -1171,6 +1156,8 @@ We can't support terrorism, so we've removed Turkish language as part of the cha
 ## KS 0.0.11.2 (7/4/2021)
 
 1. Fixed NullReferenceException when trying to get symlink target (Backported)
+
+# First-generation, Revision 2
 
 ## KS 0.0.12.0, a huge release (11/6/2020)
 
@@ -1381,6 +1368,8 @@ After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've 
 
 1. Backported fixes from 0.0.19.0
 
+# First-generation, Revision 3
+
 ## KS 0.0.16.0 (6/12/2021)
 
 This release is a huge release, so what's new is written below:
@@ -1528,6 +1517,6 @@ This release is a huge release, so what's new is written below:
 2. Added the FlashColor screensaver
 3. Added the Gujarati language
 
-## Second-generation KS releases
+## Second-generation
 
 For second-gen releases, go to [[Release Notes for Second Generation KS]].

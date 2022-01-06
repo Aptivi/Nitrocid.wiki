@@ -4,6 +4,8 @@ Remote debugging is the way of viewing debug information about one device on ano
 
 By default, it listens on port 3014, and can not be changed unless the source code modifications have been made. The debugging output will be the same as the output file, but missing all the messages before you connected. The first message you will get is `Debug device <LocalIP> joined`.
 
+It not only provides facilities to look at the debug output live, but you can also chat with the other debuggers to discuss about the current problem that happened, like asking questions, and more.
+
 ## How can I connect to debug?
 
 Since all the connections are established using the raw text mode, there's no need to authenticate. All you need is the IP address of the remote machine and the port, 3014.
