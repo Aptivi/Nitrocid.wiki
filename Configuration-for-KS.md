@@ -220,7 +220,7 @@ These screensavers are built-in directly to Kernel Simulator and are always avai
 
 | Name | Type | Values | Description
 |:-----------------------------------------------------|:----------|:-------------------------------------|:---
-| Show Time/Date on Upper Right Corner                 | `boolean` | `true` or `false`                    | You can establish the live time/date banner that's updating, and the position is on the upper-right corner. It can take either True or False.
+| Show Time/Date on Upper Right Corner                 | `boolean` | `true` or `false`                    | You can establish the live time/date banner that's updating, and the position is on the upper-right corner.
 | Marquee on startup                                   | `boolean` | `true` or `false`                    | Whether or not to activate banner animation.
 | Long Time and Date                                   | `boolean` | `true` or `false`                    | Whether or not to render time and date using long.
 | Preferred Unit for Temperature                       | `string`  | UnitMeasurement value string         | Select the preferred unit for temperature. One of Kelvin (1), Metric (2), or Imperial (3) is accepted.
@@ -257,3 +257,7 @@ These screensavers are built-in directly to Kernel Simulator and are always avai
 | Default JSON formatting for JSON shell               | `string`  | Format value string                  | Selects the default JSON formatting (beautified or minified) for the JSON shell to save.
 | Enable Figlet for timer                              | `boolean` | `true` or `false`                    | If enabled, will use figlet for timer. Please note that it needs a big console screen in order to render the time properly with Figlet enabled.
 | Figlet font for timer                                | `string`  | Figlet font name supported by Figgle | Write a figlet font that is supported by the Figgle library. Consult the library documentation for more information
+| Show the commands count on help                      | `boolean` | `true` or `false`                    | Shows the commands count in the command list, controlled by the three count show switches for different kinds of commands.
+| Show the shell commands count on help                | `boolean` | `true` or `false`                    | Self-explanatory
+| Show the mod commands count on help                  | `boolean` | `true` or `false`                    | Self-explanatory
+| Show the aliases count on help                       | `boolean` | `true` or `false`                    | Self-explanatory
