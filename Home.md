@@ -16,6 +16,8 @@ Second-generation versions of KS is not backwards-compatible with the first-gene
 
 ### First-generation (API v1.0)
 
+This revision of the first-generation version is no longer supported as of 5/20/2021.
+
 | Version    | Release date | EOL date    | EOL status  |
 |:----------:|:------------:|:-----------:|:-----------:|
 | v0.0.1.0   |  2/22/2018   |  3/8/2019   | Reached EOL |
@@ -81,6 +83,13 @@ Second-generation versions of KS is not backwards-compatible with the first-gene
 | v0.0.7.5   |  10/24/2019  |  8/30/2020  | Reached EOL |
 | v0.0.7.6   |  10/29/2019  |  8/30/2020  | Reached EOL |
 | v0.0.7.61  |  10/30/2019  |  8/30/2020  | Reached EOL |
+
+### First-generation (API v1.1)
+
+This revision of the first-generation version is supported until 2/22/2023.
+
+| Version    | Release date | EOL date    | EOL status  |
+|:----------:|:------------:|:-----------:|:-----------:|
 | v0.0.8.0   |  2/22/2020   |  2/22/2023  | Supported   |
 | v0.0.8.1   |  3/16/2020   |  2/22/2023  | Supported   |
 | v0.0.8.5   |  3/22/2020   |  2/22/2023  | Supported   |
@@ -95,6 +104,13 @@ Second-generation versions of KS is not backwards-compatible with the first-gene
 | v0.0.11.0  |  7/25/2020   |  7/25/2021  | Reached EOL |
 | v0.0.11.1  |  8/6/2020    |  7/25/2021  | Reached EOL |
 | v0.0.11.2  |  7/4/2021    |  7/25/2021  | Reached EOL |
+
+### First-generation (API v1.2)
+
+This revision of the first-generation version is supported until 11/5/2023.
+
+| Version    | Release date | EOL date    | EOL status  |
+|:----------:|:------------:|:-----------:|:-----------:|
 | v0.0.12.0  |  11/6/2020   |  11/5/2023  | Supported   |
 | v0.0.12.1  |  11/22/2020  |  11/5/2023  | Supported   |
 | v0.0.12.2  |  11/29/2020  |  11/5/2023  | Supported   |
@@ -117,6 +133,13 @@ Second-generation versions of KS is not backwards-compatible with the first-gene
 | v0.0.15.7  |  3/21/2021   |  2/20/2022  | Supported   |
 | v0.0.15.8  |  4/14/2021   |  2/20/2022  | Supported   |
 | v0.0.15.9  |  8/29/2021   |  2/20/2022  | Supported   |
+
+### First-generation (API v1.3)
+
+This revision of the first-generation version is supported until 6/12/2024.
+
+| Version    | Release date | EOL date    | EOL status  |
+|:----------:|:------------:|:-----------:|:-----------:|
 | v0.0.16.0  |  6/12/2021   |  6/12/2024  | Supported   |
 | v0.0.16.2  |  6/12/2021   |  6/12/2024  | Supported   |
 | v0.0.16.3  |  6/14/2021   |  6/12/2024  | Supported   |
@@ -136,6 +159,8 @@ Second-generation versions of KS is not backwards-compatible with the first-gene
 | v0.0.19.1  |  8/26/2021   |  8/24/2022  | Supported   |
 
 ### Second-generation (API v2.0)
+
+This revision of the second-generation version is still under active development.
 
 | Version    | Release date | EOL date    | EOL status  |
 |:----------:|:------------:|:-----------:|:-----------:|
