@@ -233,6 +233,40 @@ Your mods might break if any of them uses the console writing functions from KS,
 
 When writing such functions, you'll discover that the arguments parsing is stricter than the previous, due to how we've implemented the message argument. Make explicit casts while we're testing the new overloads to make sure that everything is the same as before.
 
+#### Actually removed AliasType
+
+It's basically a carbon-copy of ShellCommandType
+
+#### Reworked on the fetch kernel update API
+
+Affected functions:
+
+- FetchKernelUpdates() has its return value changed to its dedicated class, KernelUpdate
+
+#### Removed the RGB class
+
+The RGB class was obsolete because the Color class does its job properly.
+
+#### Removed unnecessary OtherPath and its Get function
+
+This kind of path was unnecessary.
+
+#### Reworked on how to use the Color class
+
+All of the kernel color variables will now use the Color type instead of a string. This ensures easier usage of such variables.
+
+However, things will break if your mods still use the old traditional way of how to use such variables.
+
+#### Increased security of the "scripts" variable
+
+We have made the above variable private so that no mod can modify it for malicious purposes.
+
+#### [G|S]etConfig* functions and subs are now obsolete
+
+They are just derivatives of the already existing SetValue, GetValue, and GetPropertyValueInVariable with slight changes. Trying to avoid code repeats by warning.
+
+This will give mod devs a chance to move to the FieldManager versions before being removed in early cycles of RC2.
+
 ### Other changes
 
 1. High customization
