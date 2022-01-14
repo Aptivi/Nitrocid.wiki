@@ -267,6 +267,10 @@ They are just derivatives of the already existing SetValue, GetValue, and GetPro
 
 This will give mod devs a chance to move to the FieldManager versions before being removed in early cycles of RC2.
 
+#### Made IShell and shell stacks to handle shells
+
+This removes all kinds of InitializeShell() in all the shell common files to reduce confusion. Adjustments will be made to finish the implementation.
+
 ### Other changes
 
 1. High customization
