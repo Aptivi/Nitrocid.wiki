@@ -271,6 +271,10 @@ This will give mod devs a chance to move to the FieldManager versions before bei
 
 This removes all kinds of InitializeShell() in all the shell common files to reduce confusion. Adjustments will be made to finish the implementation.
 
+#### Cleaned up GetLine() so strcommand is first
+
+It feels that ArgsMode was only used for one purpose, and it felt so unnecessary that it shouldn't have been implemented in the first place.
+
 ### Other changes
 
 1. High customization
