@@ -279,6 +279,10 @@ It feels that ArgsMode was only used for one purpose, and it felt so unnecessary
 
 It was used for many purposes other than the commands.
 
+#### Moved all the GetLine() for shells to the master GetLine()
+
+This removes all the GetLine specially crafted for the shells, because they're just repeated code taken from the master GetLine().
+
 ### Other changes
 
 1. High customization
