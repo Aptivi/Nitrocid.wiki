@@ -275,6 +275,10 @@ This removes all kinds of InitializeShell() in all the shell common files to red
 
 It feels that ArgsMode was only used for one purpose, and it felt so unnecessary that it shouldn't have been implemented in the first place.
 
+#### Renamed ShellCommandType to ShellType
+
+It was used for many purposes other than the commands.
+
 ### Other changes
 
 1. High customization
