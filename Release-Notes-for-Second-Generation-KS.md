@@ -283,6 +283,10 @@ It was used for many purposes other than the commands.
 
 This removes all the GetLine specially crafted for the shells, because they're just repeated code taken from the master GetLine().
 
+#### Moved GetTerminalEmulator() to ConsoleExtensions
+
+It's now part of the console extensions module, because it doesn't change how the kernel works.
+
 ### Other changes
 
 1. High customization
