@@ -48,6 +48,7 @@ The below commands for Kernel Simulator can be used in the normal UESH shell, th
 1. [[dismissnotif|KS Command dismissnotif]]: Dismisses a specific notification.
 1. [[dismissnotifs|KS Command dismissnotifs]]: Dismisses all notifications TODO
 1. [[edit|KS Command edit]]: Opens the text editor shell to an existing text file.
+1. [[exit|KS Command exit]]: Exits the subshell
 1. [[fileinfo|KS Command fileinfo]]: Gets file information
 1. [[find|KS Command find]]: Finds a specified file TODO
 1. [[firedevents|KS Command firedevents]]: Lists all fired events
