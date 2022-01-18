@@ -293,6 +293,7 @@ It's now part of the console extensions module, because it doesn't change how th
 2. Added new commands
 3. Added new screensavers
 4. Added new languages
+5. Added new themes
 5. Added notification borders
 6. Added manual page viewer for mods
 7. Added UTC support
