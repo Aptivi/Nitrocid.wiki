@@ -8,8 +8,8 @@ For more information about every command, click on the command.
 
 | Command                                    | Description
 |:-------------------------------------------|:------------
-| [[articleinfo|KS RSS Command articleinfo]] | Gets the article information.
-| [[chfeed|KS RSS Command chfeed]]           | Changes the RSS feed.
-| [[feedinfo|KS RSS Command feedinfo]]       | Gets the feed information.
-| [[list|KS RSS Command list]]               | Lists articles.
-| [[read|KS RSS Command read]]               | Opens a link to the article.
+| [[articleinfo\|KS RSS Command articleinfo]] | Gets the article information.
+| [[chfeed\|KS RSS Command chfeed]]           | Changes the RSS feed.
+| [[feedinfo\|KS RSS Command feedinfo]]       | Gets the feed information.
+| [[list\|KS RSS Command list]]               | Lists articles.
+| [[read\|KS RSS Command read]]               | Opens a link to the article.

@@ -1,6 +1,6 @@
 ## Compatibility notes
 
-The second-generation versions of Kernel Simulator are not backwards-compatible with the first-generation versions, due to too many stuctural changes as outlined below. Here are the breaking changes per generation.
+The second-generation versions of Kernel Simulator are not backwards-compatible with the first-generation versions, due to too many structural changes as outlined below. Here are the breaking changes per generation.
 
 ### Breaking API changes (Second-generation, Revision 0)
 
@@ -284,6 +284,102 @@ This removes all the GetLine specially crafted for the shells, because they're j
 ##### Moved GetTerminalEmulator() to ConsoleExtensions
 
 It's now part of the console extensions module, because it doesn't change how the kernel works.
+
+##### Split the exceptions to separate codefiles
+
+This will break mods that handle any kernel exceptions. They're now located in the Kernel.Exceptions namespace. However, this required a change to the Kernel class that involves namespacing it from KS.Kernel to KS.Kernel.Kernel.
+
+##### Renamed newline field to NewLine from vbNewLine
+
+Because `vbNewLine` sounded like it came from Visual Basic 6.0 (not .NET), a COM-based Windows-only language which we'll never support, and because of the below namespace changes that causes Microsoft.VisualBasic namespace to break things related to vbNewLine, we decided to change it to just `NewLine`.
+
+##### Namespaced the entire codebase
+
+To further organize the codebase, we decided to namespace each one of them based on the folders in the source code. This way, we'll have the following namespaces:
+
+* Namespaces created:
+  - KS.Arguments
+  - KS.Arguments.ArgumentBase
+  - KS.Arguments.CommandLineArguments
+  - KS.Arguments.KernelArguments
+  - KS.Arguments.PreBootCommandLineArguments
+  - KS.ConsoleBase
+  - KS.ConsoleBase.Themes
+  - KS.ConsoleBase.Themes.Studio
+  - KS.Files
+  - KS.Hardware
+  - KS.Kernel
+  - KS.Kernel.Exceptions
+  - KS.Languages
+  - KS.Login
+  - KS.ManPages
+  - KS.Misc
+  - KS.Misc.Beautifiers
+  - KS.Misc.Calendar
+  - KS.Misc.Calendar.Events
+  - KS.Misc.Calendar.Reminders
+  - KS.Misc.Configuration
+  - KS.Misc.Encryption
+  - KS.Misc.Execution
+  - KS.Misc.Forecast
+  - KS.Misc.Games
+  - KS.Misc.JsonShell
+  - KS.Misc.JsonShell.Commands
+  - KS.Misc.Notifiers
+  - KS.Misc.Platform
+  - KS.Misc.Probers
+  - KS.Misc.Reflection
+  - KS.Misc.Screensaver
+  - KS.Misc.Screensaver.Customized
+  - KS.Misc.Screensaver.Displays
+  - KS.Misc.Splash
+  - KS.Misc.Splash.Splashes
+  - KS.Misc.TextEdit
+  - KS.Misc.TextEdit.Commands
+  - KS.Misc.Threading
+  - KS.Misc.Timers
+  - KS.Misc.Writers
+  - KS.Misc.Writers.ConsoleWriters
+  - KS.Misc.Writers.DebugWriters
+  - KS.Misc.Writers.FancyWriters
+  - KS.Misc.Writers.FancyWriters.Tools
+  - KS.Misc.Writers.MiscWriters
+  - KS.Misc.ZipFile
+  - KS.Misc.ZipFile.Commands
+  - KS.Modifications
+  - KS.Network
+  - KS.Network.FTP
+  - KS.Network.FTP.Commands
+  - KS.Network.FTP.Filesystem
+  - KS.Network.FTP.Transfer
+  - KS.Network.HTTP
+  - KS.Network.HTTP.Commands
+  - KS.Network.Mail
+  - KS.Network.Mail.Commands
+  - KS.Network.Mail.Directory
+  - KS.Network.Mail.PGP
+  - KS.Network.Mail.Transfer
+  - KS.Network.RemoteDebug
+  - KS.Network.RemoteDebug.Commands
+  - KS.Network.RemoteDebug.Interface
+  - KS.Network.RPC
+  - KS.Network.RSS
+  - KS.Network.RSS.Commands
+  - KS.Network.RSS.Instance
+  - KS.Network.SFTP
+  - KS.Network.SFTP.Commands
+  - KS.Network.SFTP.Filesystem
+  - KS.Network.SFTP.Transfer
+  - KS.Network.SSH
+  - KS.Scripting
+  - KS.Scripting.Interaction
+  - KS.Shell
+  - KS.Shell.Commands
+  - KS.Shell.ShellBase
+  - KS.Shell.Shells
+  - KS.TestShell
+  - KS.TestShell.Commands
+  - KS.TimeDate
 
 ##### Technical information
 
