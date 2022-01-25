@@ -2,12 +2,14 @@
 
 The RSS shell, invoked by `rss`, is one of the shells available in the kernel that provides you basic RSS functions, such as reading mail, listing mail, and so on.
 
-## All RSS commands
+For more information about every command, click on the command.
 
-1. [[articleinfo|KS RSS Command articleinfo]]: Gets the article information.
-1. [[chfeed|KS RSS Command chfeed]]: Changes the RSS feed.
-1. [[feedinfo|KS RSS Command feedinfo]]: Gets the feed information.
-1. [[list|KS RSS Command list]]: Lists articles.
-1. [[read|KS RSS Command read]]: Opens a link to the article.
+### All RSS commands
 
-For more information about every command, click the command.
+| Command                                    | Description
+|:-------------------------------------------|:------------
+| [[articleinfo|KS RSS Command articleinfo]] | Gets the article information.
+| [[chfeed|KS RSS Command chfeed]]           | Changes the RSS feed.
+| [[feedinfo|KS RSS Command feedinfo]]       | Gets the feed information.
+| [[list|KS RSS Command list]]               | Lists articles.
+| [[read|KS RSS Command read]]               | Opens a link to the article.

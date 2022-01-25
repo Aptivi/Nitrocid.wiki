@@ -4,13 +4,13 @@ You can run these arguments to make the simulator behave differently, by running
 ```cmd
 choco install ks
 "Kernel Simulator.exe" debug
-"Kernel Simulator.exe" testMod ModToBeTested.vb
 ```
 
 ### Useful arguments
 
-1. testMod: Checks the integrity of the mod by compiling then exits.
-1. testInteractive: Opens the test interactive shell.
-1. debug: Alternative way to turn on kernel debugging.
-1. args: Makes the kernel prompt the user to write arguments on boot.
-1. help: Opens help page for command-line arguments
+| Argument        | Description
+|:----------------|:------------
+| testInteractive | Opens the test interactive shell.
+| debug           | Alternative way to turn on kernel debugging.
+| args            | Makes the kernel prompt the user to write arguments on boot.
+| help            | Opens help page for command-line arguments
