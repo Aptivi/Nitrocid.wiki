@@ -39,7 +39,6 @@ For more information about every command, click the command.
 | [[reloadsaver\|KS Command reloadsaver]]     | Reloads the specified screensaver mod file
 | [[rexec\|KS Command rexec]]                 | Remotely executes a command in another kernel instance (other PC)
 | [[savecurrdir\|KS Command savecurrdir]]     | Saves the current directory information to kernel config.
-| [[saversettings\|KS Command saversettings]] | Changes specific Screensaver settings TODO
 | [[setsaver\|KS Command setsaver]]           | You can set your screensaver of your choice or your customized one as the default one, and if you plan to use customized screensavers, you should name your extension as `<ScreensaverName>SS.m` to be recognized as a screensaver, not as an extension.
 | [[settings\|KS Command settings]]           | Changes kernel settings.
 | [[testshell\|KS Command testshell]]         | Opens a test shell TODO

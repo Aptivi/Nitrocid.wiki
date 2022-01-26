@@ -117,27 +117,28 @@ But, not all distros install inxi by default, so if you don't have it installed,
 Debian, and its derivatives:
 
 ```
-## apt update
-## apt install inxi
+# apt update
+# apt install inxi
 ```
 
 Red Hat, and its derivatives:
 
 ```
-## dnf/yum install inxi (?)
+# dnf/yum install epel-release (?)
+# dnf/yum install inxi (?)
 ```
 
 OpenSUSE, and its derivatives:
 
 ```
-## zypper install inxi (?)
+# zypper install inxi (?)
 ```
 
 Arch Linux, and its derivatives:
 
 ```
-## pacman -Syu (?)
-## pacman -i inxi (?)
+# pacman -Syu (?)
+# pacman -i inxi (?)
 ```
 
 The rest, build from source and put the executable file into /usr/bin since the prober only looks in that directory, or use your package managers to install it.

@@ -18,6 +18,14 @@ In the string or long string values, if you used the `/clear` value, it will bla
 
 We've made sure that this application is user-friendly.
 
+For the screensaver and splashes, refer to the command usage below.
+
 ### Command usage
 
-* `settings`
+* `settings [-saver|-splash]`
+
+### Examples
+
+* `settings`: Opens the kernel settings
+* `settings -saver`: Opens the screensaver settings
+* `settings -splash`: Opens the splash settings

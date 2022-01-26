@@ -1,4 +1,4 @@
-## getfolder (S)FTP command
+## getfolder FTP command
 
 ### Summary
 
