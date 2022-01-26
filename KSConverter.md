@@ -23,7 +23,7 @@ KSConverter can convert the following configurations:
 | kernelConfig.ini    | 0.0.4.x -> 0.0.5.4   | KernelConfig.json
 | kernelConfig.ini    | 0.0.5.5 -> 0.0.15.x  | KernelConfig.json
 | blocked_devices.csv | 0.0.12.x -> 0.0.15.x | DebugDeviceNames.json
-| ftp_speeddial.csv.  | 0.0.11.x -> 0.0.15.x | FTP_SpeedDial.json
+| ftp_speeddial.csv   | 0.0.11.x -> 0.0.15.x | FTP_SpeedDial.json
 | users.csv           | 0.0.4 -> 0.0.15.x    | Users.json
 | aliases.csv         | 0.0.6 -> 0.0.15.x    | Aliases.json
 

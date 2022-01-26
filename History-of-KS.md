@@ -144,6 +144,10 @@ The rest, build from source and put the executable file into /usr/bin since the 
 
 (?): Untested. If anybody tested, send a PR to edit this manual page with the correct commands.
 
+### KS is now inside GitHub Package Registry Beta
+
+Congratulations to us because we got access to GitHub Package Registry Beta. Now, we have three sources instead of two, which are the following: Chocolatey Gallery, NuGet, and GitHub Package Registry.
+
 ## 2020
 
 ### Truth about sound libraries
@@ -167,3 +171,27 @@ As a result, the build times are faster and doesn't use too much I/O during the 
 In development versions of 0.0.12.0, we've upgraded SSH.NET to 2020.0.0-beta1 hoping that it would someday have a full release for the SSH library that Kernel Simulator uses. When we've reached the final version of 0.0.12, we've seen that SSH.NET is still on 2020.0.0-beta1 instead of continuing development, so we've left it.
 
 After we've released 0.0.12.1, we've tested installing KS from NuGet, and we've seen an error message about SSH.NET, so we've installed 2020.0.0-beta1 first, then installed KS, and found that NuGet installed it successfully. Because this brings extra steps and we wanted simplicity, we've decided to downgrade SSH.NET to 2016.1.0 as its latest stable version.
+
+### Goodbye, directory structure parsing
+
+We have let KS parse the entire directory structure since the actual file system was implemented on 0.0.5.14, which is a pre-release version of 0.0.6. The `InitFS()` (previously `Init()`) function involved initializing the file structure by parsing the entire Home directory and all its subdirectories and files.
+
+We thought this is good, but over time, its usage (not the entire FS, but its structures) starts to decrease. Examples are listed below:
+
+* You have `SetCurrDir()` that doesn't use the FS structure list to see if the folder exists or not
+* You have `copy` command that uses `{Directory|File}.Exists()` to check for directory or file existence
+* You have `md` command that uses `Directory.Exists()` to check for directory existence
+* You have `read` command that uses `File.Exists()` to check for file existence
+
+Also, the filesystem structures are initialized every startup and every directory change. This causes additional load on the hard drive, especially on the first cold startup, making startup times longer than usual. The problem gets worse if your filesystem is too big and contains many directories and files, as it scans the entire directory, files, the subdirectories, and what's inside them. If this happens, then it's like you're telling the hard drive to read the entire directory structure.
+
+We have fears of hard drives thrashing, especially the SSDs that they have read and write limits and if exceeded, would no longer work properly, so we have to put an end to the directory structure parsing function. If this happens, the below happens:
+
+* Hard drive usage will be decreased
+* Faster start-up times
+* Faster directory change
+* Increases the lifespan of both hard drives and SSDs
+
+#### Removal history
+
+* Removed filesystem parsing according to commit [a9fc2de6](https://github.com/EoflaOE/Kernel-Simulator/commit/a9fc2de6cfa79c4580331fa5bea5c7e5ad9326fe)

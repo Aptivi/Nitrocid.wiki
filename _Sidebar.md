@@ -14,7 +14,7 @@ Choose a page to explore.
   * [[RSS Shell|RSS commands for KS]]
   * [[Text Editor Shell|Text Editor commands for KS]]
   * [[ZIP Shell|ZIP commands for KS]]
-  * [[Test Shell|Kernel Testing and Commands]]
+  * [[Test Shell|Test commands for KS]]
   * [[HTTP Shell|HTTP commands for KS]]
   * [[JSON Shell|JSON commands for KS]]
 ***
@@ -30,7 +30,7 @@ Choose a page to explore.
   * [[Pre-boot Command-line Arguments|Preboot Command line arguments for KS]]
   * [[Command-line Arguments|Command line arguments for KS]]
   * [[Kernel Arguments|Kernel arguments for KS]]
-  * [[Kernel Testing|Kernel Testing and Commands]]
+  * [[Kernel Testing]]
   * [[Remote Debugging Guide]]
 ***
 * **Configuration**
@@ -44,7 +44,7 @@ Choose a page to explore.
 ***
 * **Misc**
   * [[Output Redirection]]
-  * [[Studying Payslip Virus|Studying payslip virus]]
-  * [[Truth of Directory Structures]]
+  * [[Splashes]]
+  * [[Studying the "Payslip" Virus|Studying payslip virus]]
 ***
 For more documentation, expand the page list.

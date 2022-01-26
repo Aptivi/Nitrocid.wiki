@@ -776,10 +776,6 @@ Chat system for remote debugger is added, but rather unstable, because it is "ta
 
 This release fixes the chat system "taking turns", so the chat is upgraded to version 0.1.1. Commands for chat might come soon in future releases.
 
-### KS is now inside GitHub Package Registry Beta
-
-Congratulations to us because we got access to GitHub Package Registry Beta. Now, we have three sources instead of two, which are the following: Chocolatey Gallery, NuGet, and GitHub Package Registry.
-
 ### KS 0.0.7.2 (9/23/2019)
 
 1. Updated FluentFTP

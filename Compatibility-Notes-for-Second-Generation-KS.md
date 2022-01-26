@@ -69,7 +69,7 @@ paths() used to store all the kernel paths, but it was implemented insecurely, s
 We no longer use Chars to indicate the debug level. Instead, we provide the DebugLevel enumerator to accurately represent debug levels that are available.
 
 * Affected functions:
-  - Wdbg(), WdbgConditional(), and WdbgDeviecesOnly() now take a DebugLevel enum value instead of char
+  - Wdbg(), WdbgConditional(), and WdbgDevicesOnly() now take a DebugLevel enum value instead of char
 
 ##### Rewritten command handler
 
