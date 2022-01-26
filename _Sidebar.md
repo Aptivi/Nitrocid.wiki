@@ -23,6 +23,7 @@ Choose a page to explore.
   * [[Modding Guide|Modding guide]]
   * [[Screensaver Modding Guide|Screensaver modding guide]]
   * [[Shell Scripting|Shell scripting]]
+  * [[UESH Conditions]]
   * [[Compatibility Notes for First Generation KS]]
   * [[Compatibility Notes for Second Generation KS]]
 ***

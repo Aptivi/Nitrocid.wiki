@@ -2,7 +2,7 @@
 
 ### Summary
 
-Executes commands once the UESH expressions are satisfied
+Executes commands once the [[UESH expressions|UESH Conditions]] are satisfied
 
 ### Command usage
 
