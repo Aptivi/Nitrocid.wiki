@@ -20,14 +20,14 @@ This revision of the first-generation version is no longer supported as of 5/20/
 
 | Version    | Release date | EOL date    | EOL status  |
 |:----------:|:------------:|:-----------:|:-----------:|
-| v0.0.1.0   |  2/22/2018   |  3/8/2019   | Reached EOL |
-| v0.0.1.1   |  3/16/2018   |  3/8/2019   | Reached EOL |
+| v0.0.1.0   |  2/22/2018   |  2/22/2019  | Reached EOL |
+| v0.0.1.1   |  3/16/2018   |  2/22/2019  | Reached EOL |
 | v0.0.2.0   |  3/31/2018   |  3/31/2019  | Reached EOL |
 | v0.0.2.1   |  4/5/2018    |  3/31/2019  | Reached EOL |
 | v0.0.2.2   |  4/9/2018    |  3/31/2019  | Reached EOL |
 | v0.0.2.3   |  4/11/2018   |  3/31/2019  | Reached EOL |
-| v0.0.3.0   |  4/30/2018   |  5/1/2019   | Reached EOL |
-| v0.0.3.1   |  5/2/2018    |  5/1/2019   | Reached EOL |
+| v0.0.3.0   |  4/30/2018   |  4/30/2019  | Reached EOL |
+| v0.0.3.1   |  5/2/2018    |  4/30/2019  | Reached EOL |
 | v0.0.4.0   |  5/20/2018   |  5/20/2021  | Reached EOL |
 | v0.0.4.1   |  5/22/2018   |  5/20/2021  | Reached EOL |
 | v0.0.4.5   |  7/15/2018   |  5/20/2021  | Reached EOL |
@@ -38,13 +38,13 @@ This revision of the first-generation version is no longer supported as of 5/20/
 | v0.0.4.10  |  8/1/2018    |  9/4/2018   | Reached EOL |
 | v0.0.4.11  |  8/3/2018    |  9/4/2018   | Reached EOL |
 | v0.0.4.12  |  8/16/2018   |  9/4/2018   | Reached EOL |
-| v0.0.5.0   |  9/4/2018    |  9/6/2019   | Reached EOL |
-| v0.0.5.1   |  9/6/2018    |  9/6/2019   | Reached EOL |
-| v0.0.5.2   |  9/9/2018    |  9/6/2019   | Reached EOL |
-| v0.0.5.5   |  9/22/2018   |  9/6/2019   | Reached EOL |
-| v0.0.5.6   |  10/12/2018  |  9/6/2019   | Reached EOL |
-| v0.0.5.7   |  10/13/2018  |  9/6/2019   | Reached EOL |
-| v0.0.5.8   |  11/1/2018   |  9/6/2019   | Reached EOL |
+| v0.0.5.0   |  9/4/2018    |  9/4/2019   | Reached EOL |
+| v0.0.5.1   |  9/6/2018    |  9/4/2019   | Reached EOL |
+| v0.0.5.2   |  9/9/2018    |  9/4/2019   | Reached EOL |
+| v0.0.5.5   |  9/22/2018   |  9/4/2019   | Reached EOL |
+| v0.0.5.6   |  10/12/2018  |  9/4/2019   | Reached EOL |
+| v0.0.5.7   |  10/13/2018  |  9/4/2019   | Reached EOL |
+| v0.0.5.8   |  11/1/2018   |  9/4/2019   | Reached EOL |
 | v0.0.5.9   |  12/24/2018  |  6/19/2019  | Reached EOL |
 | v0.0.5.10  |  2/16/2019   |  6/19/2019  | Reached EOL |
 | v0.0.5.11  |  2/18/2019   |  6/19/2019  | Reached EOL |
@@ -96,6 +96,7 @@ This revision of the first-generation version is supported until 2/22/2023.
 | v0.0.8.6   |  7/14/2021   |  2/22/2023  | Supported   |
 | v0.0.8.7   |  8/22/2021   |  2/22/2023  | Supported   |
 | v0.0.8.8   |  8/24/2021   |  2/22/2023  | Supported   |
+| v0.0.8.9   |  ???         |  2/22/2023  | Supported   |
 | v0.0.9.0   |  4/23/2020   |  4/23/2021  | Reached EOL |
 | v0.0.9.1   |  5/6/2020    |  4/23/2021  | Reached EOL |
 | v0.0.10.0  |  5/19/2020   |  5/19/2021  | Reached EOL |
@@ -111,11 +112,12 @@ This revision of the first-generation version is supported until 11/5/2023.
 
 | Version    | Release date | EOL date    | EOL status  |
 |:----------:|:------------:|:-----------:|:-----------:|
-| v0.0.12.0  |  11/6/2020   |  11/5/2023  | Supported   |
-| v0.0.12.1  |  11/22/2020  |  11/5/2023  | Supported   |
-| v0.0.12.2  |  11/29/2020  |  11/5/2023  | Supported   |
-| v0.0.12.3  |  12/8/2020   |  11/5/2023  | Supported   |
-| v0.0.12.4  |  8/19/2021   |  11/5/2023  | Supported   |
+| v0.0.12.0  |  11/6/2020   |  11/6/2023  | Supported   |
+| v0.0.12.1  |  11/22/2020  |  11/6/2023  | Supported   |
+| v0.0.12.2  |  11/29/2020  |  11/6/2023  | Supported   |
+| v0.0.12.3  |  12/8/2020   |  11/6/2023  | Supported   |
+| v0.0.12.4  |  8/19/2021   |  11/6/2023  | Supported   |
+| v0.0.12.5  |  ???         |  11/6/2023  | Supported   |
 | v0.0.13.0  |  12/20/2020  |  12/20/2021 | Reached EOL |
 | v0.0.13.1  |  12/24/2020  |  12/20/2021 | Reached EOL |
 | v0.0.13.2  |  8/19/2021   |  12/20/2021 | Reached EOL |
@@ -147,16 +149,20 @@ This revision of the first-generation version is supported until 6/12/2024.
 | v0.0.16.5  |  7/25/2021   |  6/12/2024  | Supported   |
 | v0.0.16.6  |  8/2/2021    |  6/12/2024  | Supported   |
 | v0.0.16.7  |  8/19/2021   |  6/12/2024  | Supported   |
+| v0.0.16.8  |  ???         |  6/12/2024  | Supported   |
 | v0.0.17.0  |  7/4/2021    |  7/4/2022   | Supported   |
 | v0.0.17.1  |  7/17/2021   |  7/4/2022   | Supported   |
 | v0.0.17.2  |  7/25/2021   |  7/4/2022   | Supported   |
 | v0.0.17.3  |  8/2/2021    |  7/4/2022   | Supported   |
 | v0.0.17.4  |  8/25/2021   |  7/4/2022   | Supported   |
+| v0.0.17.5  |  ???         |  7/4/2022   | Supported   |
 | v0.0.18.0  |  8/2/2021    |  8/2/2022   | Supported   |
 | v0.0.18.1  |  8/9/2021    |  8/2/2022   | Supported   |
 | v0.0.18.2  |  8/24/2021   |  8/2/2022   | Supported   |
+| v0.0.18.3  |  ???         |  8/2/2022   | Supported   |
 | v0.0.19.0  |  8/24/2021   |  8/24/2022  | Supported   |
 | v0.0.19.1  |  8/26/2021   |  8/24/2022  | Supported   |
+| v0.0.19.2  |  ???         |  8/24/2022  | Supported   |
 
 ### Second-generation (API v2.0)
 
@@ -164,4 +170,4 @@ This revision of the second-generation version is still under active development
 
 | Version    | Release date | EOL date    | EOL status  |
 |:----------:|:------------:|:-----------:|:-----------:|
-| v0.0.20.0  |  ???         |  ???        | ???         |
+| v0.0.20.0  |  2/22/2022   |  ???        | ???         |
