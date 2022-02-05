@@ -1349,6 +1349,10 @@ This release is a huge release, so what's new is written below:
 2. Added the FlashColor screensaver
 3. Added the Gujarati language
 
+### KS 0.0.19.2 (2/5/2022)
+
+1. Updated the kernel update check for second-gen KS
+
 ## Second-generation
 
 For second-gen releases, go to [[Release Notes for Second Generation KS]].
