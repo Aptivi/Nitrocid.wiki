@@ -148,7 +148,7 @@ This revision of the first-generation version is supported until 6/12/2024.
 | v0.0.16.5  |  7/25/2021   |  6/12/2024  | Supported   |
 | v0.0.16.6  |  8/2/2021    |  6/12/2024  | Supported   |
 | v0.0.16.7  |  8/19/2021   |  6/12/2024  | Supported   |
-| v0.0.16.8  |  ???         |  6/12/2024  | Supported   |
+| v0.0.16.8  |  2/5/2022    |  6/12/2024  | Supported   |
 | v0.0.17.0  |  7/4/2021    |  7/4/2022   | Supported   |
 | v0.0.17.1  |  7/17/2021   |  7/4/2022   | Supported   |
 | v0.0.17.2  |  7/25/2021   |  7/4/2022   | Supported   |
