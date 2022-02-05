@@ -10,9 +10,10 @@ If your kernel has the status of Reached EOL, you must upgrade to the supported 
 
 ### Compatibility warnings
 
-KS 0.0.16.x series or later is not backwards-compatible with the 0.0.16.x series or below. To remedy this issue, use the KSConverter application supplied within Kernel Simulator.
+Each revision of the kernel API has several incompatibilities that break the existing mods. The examples are:
 
-Second-generation versions of KS is not backwards-compatible with the first-generation versions. Upgrade your mods to support the latest API changes, making changes if necessary.
+- KS 0.0.16.x series or later is not backwards-compatible with the 0.0.16.x series or below. To remedy this issue for kernel configurations, use the KSConverter application supplied within Kernel Simulator.
+- Second-generation versions of KS are not backwards-compatible with the first-generation versions. Upgrade your mods to support the latest API changes, making changes if necessary.
 
 ### First-generation (API v1.0)
 
