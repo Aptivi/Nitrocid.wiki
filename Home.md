@@ -116,7 +116,7 @@ This revision of the first-generation version is supported until 11/5/2023.
 | v0.0.12.2  |  11/29/2020  |  11/6/2023  | Supported   |
 | v0.0.12.3  |  12/8/2020   |  11/6/2023  | Supported   |
 | v0.0.12.4  |  8/19/2021   |  11/6/2023  | Supported   |
-| v0.0.12.5  |  ???         |  11/6/2023  | Supported   |
+| v0.0.12.5  |  2/5/2022    |  11/6/2023  | Supported   |
 | v0.0.13.0  |  12/20/2020  |  12/20/2021 | Reached EOL |
 | v0.0.13.1  |  12/24/2020  |  12/20/2021 | Reached EOL |
 | v0.0.13.2  |  8/19/2021   |  12/20/2021 | Reached EOL |

@@ -1085,6 +1085,10 @@ This release is a huge release, so what's new is written below:
 
 1. Backported fixes from 0.0.16.0 and 0.0.19.0
 
+### KS 0.0.12.5 (2/5/2022)
+
+1. Updated the kernel update check for second-gen KS
+
 ### KS 0.0.13.0 (12/20/2020)
 
 1. Added SHA512 encryption algorithm
