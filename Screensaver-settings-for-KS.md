@@ -21,9 +21,10 @@ Generally, almost all screensavers have the color and delay settings. However, s
 ### Disco
 
 | Name | Type | Values | Description 
-|:-------------|:----------|:------------------|:---
-| Cycle colors | `boolean` | `true` or `false` | Specifies whether to cycle the colors
-| Use BPM      | `boolean` | `true` or `false` | Specifies whether to use Beats per Minute for delays
+|:----------------------------|:----------|:------------------|:---
+| Cycle colors                | `boolean` | `true` or `false` | Specifies whether to cycle the colors
+| Use BPM                     | `boolean` | `true` or `false` | Specifies whether to use Beats per Minute for delays
+| Enable Black and White Mode | `boolean` | `true` or `false` | Enables the fed-like black and white mode. This really hurts your eyes. Don't enable if you have photosensitivity seizure.
 
 ### Lines
 
