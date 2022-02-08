@@ -910,6 +910,10 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 2. Improved the output of list command
 3. Reading contents now not blocking
 
+### KS 0.0.8.9 (2/8/2022)
+
+1. Updated the kernel update check for second-gen KS
+
 ### KS 0.0.9.0 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
