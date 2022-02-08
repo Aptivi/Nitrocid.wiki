@@ -6,6 +6,8 @@ The screensaver is the idle process that will activate if your computer went idl
 
 The screensaver can also be customized, and we'll teach you how to make your first screensaver, to make from the simplest screensavers to the legendary ones. The custom screensavers are glorified dynamic mods.
 
+To get started to our Kernel Simulator API, visit [this page](https://eoflaoe.github.io/Kernel-Simulator/).
+
 ## How to start your own screensaver on Visual Studio?
 
 If you're going to make a screensaver, you can follow these steps:

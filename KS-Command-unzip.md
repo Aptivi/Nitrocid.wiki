@@ -8,6 +8,10 @@ Extracts a ZIP file
 
 If you wanted to extract the contents of a ZIP file, you can use this command to gain access to the compressed files stored inside it.
 
+| Switches | Description
+|:-----------|:------------
+| -createdir | Extracts the archive to the new directory that has the same name as the archive
+
 ### Command usage
 
 * `unzip <zipfile> [path] [-createdir]`

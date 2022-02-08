@@ -8,6 +8,10 @@ Opens the mod manual
 
 If the mod has a manual page which you can refer to, you can use them by this command.
 
+| Switches | Description
+|:---------|:------------
+| -list    | Lists all installed mod manuals
+
 ### Command usage
 
 * `modmanual [-list] <ManualTitle>`

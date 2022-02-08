@@ -6,12 +6,16 @@ You can list contents inside the current directory, or specified folder
 
 ### Description
 
-If you don't know what's in the directory, or on the current directory, you can use this command to list folder contents in the colorful way.
+If you don't know what's in the directory, or in the current directory, you can use this command to list folder contents in the colorful way.
+
+| Switches | Description
+|:------------------|:------------
+| -showdetails      | Shows the details of the files and folders
+| -suppressmessages | Suppresses the "unauthorized" messages
 
 ### Command usage
 
-* `list`
-* `list [directory]`
+* `list [-showdetails|-suppressmessages] [directory]`
 
 ### Examples
 

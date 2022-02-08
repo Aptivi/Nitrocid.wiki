@@ -10,6 +10,11 @@ You can see the list of the files and sub-directories contained in the current w
 
 You can also see the list of the files and sub-directories contained in the previous directory of your current position.
 
+| Switches | Description
+|:------------------|:------------
+| -showdetails      | Shows the details of the files and folders
+| -suppressmessages | Suppresses the "unauthorized" messages
+
 ### Command usage
 
 * `lsl [-showdetails|-suppressmessages] [folder/..]`

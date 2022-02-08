@@ -8,9 +8,14 @@ Prints files to console.
 
 This command lets you print the contents of a text file to the console.
 
+| Switches | Description
+|:---------|:------------
+| -lines   | Prints the line numbers alongside the contents
+| -nolines | Prints only the contents
+
 ### Command usage
 
-* `cat <file>`
+* `cat [-lines|-nolines] <file>`
 
 ### Examples
 

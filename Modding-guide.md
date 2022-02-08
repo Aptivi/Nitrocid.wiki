@@ -6,9 +6,7 @@ The mod is the source code file that loads on boot, and can add extensions to th
 
 This is useful if you want to add your own extensions to the kernel, like event handlers for the kernel.
 
-## Can I make my own screensaver?
-
-Yes, but refer to the `Screensaver modding guide` manual page for instructions on how to add your screensaver.
+To get started to our Kernel Simulator API, visit [this page](https://eoflaoe.github.io/Kernel-Simulator/).
 
 ## Mod format
 

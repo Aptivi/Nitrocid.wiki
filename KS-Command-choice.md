@@ -8,9 +8,18 @@ Lets the user make a choice
 
 This command can be used in scripting file that end in .uesh file extension. It lets the user choose the correct answers when answering this question and passes the chosen answer to the specified variable.
 
+| Switches | Description
+|:----------|:------------
+| -multiple | The output can be more than a character
+| -single   | The output can be only one character
+| -o        | One line choice style
+| -t        | Two lines choice style
+| -m        | Modern choice style
+| -a        | Table choie style
+
 ### Command usage
 
-* `choice <$variable> <c/h/o/i/c/e/s> <question>`
+* `choice [-o|-t|-m|-a] [-multiple|-single] <$variable> <a/n/s/w/e/r/s> <input> [answertitle1] [answertitle2] ...`
 
 ### Examples
 

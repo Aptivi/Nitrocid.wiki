@@ -6,8 +6,9 @@ This command will repeat back the string that you have entered. It is used in sc
 
 ### Command usage
 
-* `echo <message>`
+* `echo [message]`
 
 ### Examples
 
 * `echo Hello world!`: Prints specified text to console
+* `echo`: Prints a new line

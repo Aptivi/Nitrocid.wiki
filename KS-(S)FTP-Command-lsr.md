@@ -12,6 +12,10 @@ You can also see the list of the files and sub-directories contained in the prev
 
 Unlike lsl, you should connect to the server to use this command, because it lists directories in the server, not in the local hard drive.
 
+| Switches | Description
+|:------------------|:------------
+| -showdetails      | Shows the details of the files and folders
+
 ### Command usage
 
 * `lsr [-showdetails] [folder/..]`

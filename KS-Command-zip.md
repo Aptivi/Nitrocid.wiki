@@ -8,9 +8,15 @@ Makes a ZIP file
 
 If you wanted to make a ZIP file containing the contents you want to compress, you can use this command.
 
+| Switches | Description
+|:-----------|:------------
+| -fast      | Uses fast compression
+| -nocomp    | No compression
+| -nobasedir | Don't create base directory on the archive
+
 ### Command usage
 
-* `zip <zipfile> <path> [-fast/-nocomp] [-nobasedir]`
+* `zip <zipfile> <path> [-fast|-nocomp|-nobasedir]`
 
 ### Examples
 
