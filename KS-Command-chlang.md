@@ -13,10 +13,11 @@ The system language can be changed either by manually editing configuration file
 | -alwaystransliterated | Always use the transliterated version of the language. Must be transliterable.
 | -alwaystranslated     | Always use the translated version of the language. Must be transliterable.
 | -force                | Forces the language to be set.
+| -list                 | Lists the installed languages.
 
 ### Command usage
 
-* `chlang [-alwaystransliterated|-alwaystranslated|-force] <language>`
+* `chlang [-alwaystransliterated|-alwaystranslated|-force|-list] <language>`
 
 ### Examples
 
