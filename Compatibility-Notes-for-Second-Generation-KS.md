@@ -392,6 +392,20 @@ We see that it's sometimes easy to make mistakes when trying to define the extra
 
 * Affected classes:
   - CommandExecutor
+  
+##### Removed built-in string evaluators
+
+For a variety of reasons:
+
+1. It was already done in Extensification, which will be moved to `Extensification.Legacy` soon
+2. They're insecure and slow, especially the normal `Evaluate()` function
+
+* Affected classes:
+  - StringEvaluators
+  
+* Affected functions:
+  - Evaluate()
+  - EvaluateFast()
 
 ##### Technical information
 
