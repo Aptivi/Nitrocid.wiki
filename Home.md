@@ -169,6 +169,6 @@ This revision of the first-generation version is supported until 6/12/2024.
 
 This revision of the second-generation version is still under active development.
 
-| Version    | Release date | EOL date    | EOL status  |
-|:----------:|:------------:|:-----------:|:-----------:|
-| v0.0.20.0  |  2/22/2022   |  ???        | ???         |
+| Version    | Release date | EOL date    | Security EOL date | EOL status  |
+|:----------:|:------------:|:-----------:|:-----------------:|:-----------:|
+| v0.0.20.0  |  2/22/2022   |  2/22/2025  |  2/22/2027        | Under development |
