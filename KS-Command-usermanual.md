@@ -2,8 +2,12 @@
 
 ### Summary
 
-Opens the web browser to this wiki.
+Opens the web browser to this wiki or to the KS API for mods.
+
+| Switches | Description
+|:---------|:------------
+| -modapi  | Opens the KS API for reference
 
 ### Command usage
 
-* `usermanual`
+* `usermanual [-modapi]`
