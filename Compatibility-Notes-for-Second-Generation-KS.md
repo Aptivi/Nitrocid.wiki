@@ -8,8 +8,6 @@ Each breaking change have their own workarounds and description, including the r
 
 #### 0.0.20.0 notes
 
-TODO: Consolidate the breaking changes from 0.0.19.2 to final
-
 When upgrading your mods to support 0.0.20.0, you must follow the compatibility notes to ensure that your mod works with 0.0.20.0. If you want to support the first-generation KS, you must separate your mod codebase to two parts: one for the first-gen and the other for the second-gen. They can't coexist with each other in your KSMods directory.
 
 ##### Unified help system to support every shell
