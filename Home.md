@@ -171,4 +171,4 @@ This revision of the second-generation version is still under active development
 
 | Version    | Release date | EOL date    | Security EOL date | EOL status  |
 |:----------:|:------------:|:-----------:|:-----------------:|:-----------:|
-| v0.0.20.0  |  2/22/2022   |  2/22/2025  |  2/22/2027        | Under development |
+| v0.0.20.0  |  2/22/2022   |  2/22/2025  |  2/22/2027        | Supported   |
