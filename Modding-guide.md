@@ -217,10 +217,11 @@ End Class
 ```
 6. The code should look like this in VB:
 ```vb
-    Imports KS.ModParser
-    Imports KS.TextWriterColor
-    Imports KS.CommandType
-    Imports System.Collections.Generic
+    Imports KS.ConsoleBase.ColorTools
+    Imports KS.Misc.Writers.ConsoleWriters
+    Imports KS.Modifications
+    Imports KS.Shell.ShellBase
+
     Public Class HelloGuys
         Implements IScript
         Property Commands As Dictionary(Of String, CommandInfo) Implements IScript.Commands
@@ -231,16 +232,16 @@ End Class
             Name = "HelloGuys"
             Version = "1.0"
             ModPart = "Main"
-            W("Hello World", True, ColTypes.Neutral)
+            Write("Hello World", True, ColTypes.Neutral)
         End Sub
         Sub StopMod() Implements IScript.StopMod
-            W("Goodbye World", True, ColTypes.Neutral)
+            Write("Goodbye World", True, ColTypes.Neutral)
         End Sub
-        Sub PerformCmd(ByVal Command As CommandInfo, Optional ByVal args As String = "") Implements IScript.PerformCmd
+        Sub PerformCmd(Command As CommandInfo, Optional args As String = "") Implements IScript.PerformCmd
         End Sub
-        Sub InitEvents(ByVal ev As String) Implements IScript.InitEvents
+        Sub InitEvents(ev As String) Implements IScript.InitEvents
         End Sub
-        Sub InitEvents(ByVal ev As String, ParamArray Args As Object()) Implements IScript.InitEvents
+        Sub InitEvents(ev As String, ParamArray Args As Object()) Implements IScript.InitEvents
         End Sub
     End Class
 ```
