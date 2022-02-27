@@ -1,7 +1,5 @@
 ## What is the mod for the kernel?
 
-TODO: Rewrite for 0.0.20.0
-
 The mod is the source code file that loads on boot, and can add extensions to the kernel, the shell, and everything. It can also respond to events. However, the mod can only have one command, and a command code.
 
 This is useful if you want to add your own extensions to the kernel, like event handlers for the kernel.
@@ -14,15 +12,15 @@ The mods have the file extension of `.dll`, and can support more than one code f
 
 ## How to start your own mod on Visual Studio?
 
+We recommend following the template repository for making your own mod [here](https://github.com/EoflaOE/KSModTemplate).
+
 If you're going to make your mod, follow these steps:
 
-1. On the Start Page, click on New Project
-2. Click on Class Library (.NET Framework), select VB or C#, and name your mod or modpack. When you're finished, click OK.
+1. On the Start Page, click on `New Project`
+2. Click on `Class Library (.NET Framework)`, select VB or C#, and name your mod or modpack. Select Framework as `.NET Framework 4.8`. When you're finished, click `Create`.
 3. Right-click on References on the Solution Explorer, and press `Manage NuGet packages...`
-4. Find `KS` and install it. Choose any version that's compatible with your mod.
+4. Go to `Browse`, and find `Kernel Simulator` and install it.
 5. You will see that your KS executable files are added to the references.
-6. Expand the References section on the Solution Explorer
-7. Set the Copy Local setting to False as you have the executable so you don't make an extra copy
 
 Now, follow these steps to create your first mod:
 
@@ -45,7 +43,7 @@ Property Version As String Implements IScript.Version
 ```vb
 Sub StartMod() Implements IScript.StartMod
     'If you're going to add commands, write your commands here. Explain what are your commands and what they're going to do.
-    Commands = New Dictionary(Of String, CommandInfo) From {{"", New CommandInfo("", ShellCommandType.TestShell, "", False, 0)}, ...}
+    Commands = New Dictionary(Of String, CommandInfo) From {{"command", New CommandInfo("command", ShellType.Shell, "", {"<Required> [Optional]"}, True, 1, Nothing)}, ...}
     Name = "ModName"                 'Replace ModName with your mod name whatever you like, but it SHOULD reflect the mod purpose. You can also use verbs, adjectives, space galaxy names, and so on. This field is required.
     Version = "1.0"                  'You can specify your mod version, but it should follow the versioning guidelines and you can find it on the Internet. This field is required.
     CmdType = ShellCommandType.Shell 'Specify the shell command type
@@ -248,27 +246,28 @@ End Class
 ```
 ...Or in C#:
 ```cs
-    using MP = KS.ModParser;
-    using TWC = KS.TextWriterColor;
-    using CT = KS.CommandType;
-    using ColorTools = KS.ColorTools;
     using System.Collections.Generic;
-    public class HelloGuys : MP.IScript
+    using KS.ConsoleBase;
+    using KS.Modifications;
+    using KS.Shell.ShellBase;
+    using KS.Misc.Writers.ConsoleWriters;
+
+    public class HelloGuys : IScript
     {
-        public Dictionary<string, CommandInfo> Commands {get; set;}
-        public string ModPart {get; set;}
-        public string Name {get; set;}
-        public string Version {get; set;}
+        public Dictionary<string, CommandInfo> Commands { get; set; }
+        public string ModPart { get; set; }
+        public string Name { get; set; }
+        public string Version { get; set; }
         public void StartMod()
         {
             Name = "HelloGuys";
             Version = "1.0";
             ModPart = "Main";
-            TWC.W("Hello World", true, ColorTools.ColTypes.Neutral);
+            TextWriterColor.Write("Hello World", true, ColorTools.ColTypes.Neutral);
         }
         public void StopMod()
         {
-            TWC.W("Goodbye World", true, ColorTools.ColTypes.Neutral);
+            TextWriterColor.Write("Goodbye World", true, ColorTools.ColTypes.Neutral);
         }
         public void PerformCmd(CommandInfo Command, string args = "")
         {

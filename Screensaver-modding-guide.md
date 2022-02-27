@@ -1,7 +1,5 @@
 ## What is the screensaver for the kernel?
 
-TODO: Rewrite for 0.0.20.0
-
 The screensaver is the idle process that will activate if your computer went idle. You can also see the default screensaver by savescreen that is set by you or by the kernel.
 
 The screensaver can also be customized, and we'll teach you how to make your first screensaver, to make from the simplest screensavers to the legendary ones. The custom screensavers are glorified dynamic mods.
@@ -10,9 +8,11 @@ To get started to our Kernel Simulator API, visit [this page](https://eoflaoe.gi
 
 ## How to start your own screensaver on Visual Studio?
 
+We recommend following the template repository for making your own screensaver [here](https://github.com/EoflaOE/KSScreensaverTemplate).
+
 If you're going to make a screensaver, you can follow these steps:
 
-1. Repeat steps 1-7 from the Modding guide, as well as steps 1-3 from the creation steps, but replace the Imports KS.ModParser with Imports KS.Screensaver
+1. Repeat steps 1-5 from the Modding guide, as well as steps 1-3 from the creation steps, but replace the Imports KS.ModParser with Imports KS.Screensaver
 
 Now, follow these steps:
 
@@ -166,36 +166,38 @@ The back message box screensaver tells people that the computer owner is gone, o
 ```
 9. The code should look like this:
 ```vb
-    Imports System
     Imports System.Threading
-    Imports System.Collections.Generic
-    Imports KS.Screensaver
-    Imports KS.TextWriterColor
-    Imports KS.Login
+    Imports KS.ConsoleBase.ColorTools
+    Imports KS.Misc.Probers
+    Imports KS.Misc.Screensaver
+    Imports KS.Misc.Writers.ConsoleWriters
+
     Public Class SoonOvernightRude
         Implements ICustomSaver
         Public Property Initialized As Boolean Implements ICustomSaver.Initialized
         Public Property DelayForEachWrite As Integer Implements ICustomSaver.DelayForEachWrite
         Public Property SaverName As String Implements ICustomSaver.SaverName
         Public Property SaverSettings As Dictionary(Of String, Object) Implements ICustomSaver.SaverSettings
-        Public SOR_Random As New Random() 'Initializes the random number generator
-        Public S_Random As New Random() 'Initializes the random number generator
-        Public O_Random As New Random() 'Initializes the random number generator
-        Public R_Random As New Random() 'Initializes the random number generator
+
+        Public SOR_Random As New Random()
+        Public S_Random As New Random()
+        Public O_Random As New Random()
+        Public R_Random As New Random()
+
         Sub InitSaver() Implements ICustomSaver.InitSaver
-            W("Set this screensaver as default using ""setsaver SORSS""", True, ColTypes.Neutral)
+            Write("Set this screensaver as default using ""setsaver SORSS""", True, ColTypes.Neutral)
             SaverName = "SORSS"
             Initialized = True
         End Sub
+
         Sub PreDisplay() Implements ICustomSaver.PreDisplay
         End Sub
+
         Sub PostDisplay() Implements ICustomSaver.PostDisplay
         End Sub
+
         Sub ScrnSaver() Implements ICustomSaver.ScrnSaver
             Console.Clear()
-            If Custom.CancellationPending = True Then 'This will fix the issue for the task being busy.
-                Exit Sub
-            End If
             Dim SOR_Integer As Integer = SOR_Random.Next(1, 4) 'Chooses whether it's Soon, Overnight or Rude
             Dim Soon_MsgID As Integer = S_Random.Next(0, 2) 'Selects messages in the Soon array
             Dim Over_MsgID As Integer = O_Random.Next(0, 2) 'Selects messages in the Overnight array
@@ -209,36 +211,35 @@ The back message box screensaver tells people that the computer owner is gone, o
                 Case 3 'Rude
                     WriteMsg(SOR_Integer, Rude_MsgID)
             End Select
-        Thread.Sleep(10000)
+            Thread.Sleep(10000)
         End Sub
-        Public Shared Function ParsePlaces(ByVal text As String)
-            text = text.Replace("<OWNER>", signedinusrnm)
-            Return text
-        End Function
-        Public Shared Sub InitializeBar(ByVal strlen As Integer)
-            W("   +-", False, ColTypes.Neutral)
+
+        Public Shared Sub InitializeBar(strlen As Integer)
+            Write("   +-", False, ColTypes.Neutral)
             For l As Integer = 0 To strlen - 1
-                W("-", False, ColTypes.Neutral)
+                Write("-", False, ColTypes.Neutral)
             Next
-            W("-+", True, ColTypes.Neutral)
+            Write("-+", True, ColTypes.Neutral)
         End Sub
-        Public Shared Sub WriteMsg(ByVal TypeID As Integer, ByVal MsgID As Integer)
-            Dim BackMessages As String() = {"<OWNER> will be back soon.", "<OWNER> is busy. He will be back soon."}
-            Dim OvernightMsg As String() = {"It seems that <OWNER> will be back overnight", "He'll be back overnight."}
-            Dim RudeMessages As String() = {"Can you go away?", "Go away, <OWNER> will be back soon", "<OWNER> isn't here. Go away."}
+
+        Public Shared Sub WriteMsg(TypeID As Integer, MsgID As Integer)
+            Dim BackMessages As String() = {"<user> will be back soon.", "<user> is busy. He will be back soon."}
+            Dim OvernightMsg As String() = {"It seems that <user> will be back overnight", "He'll be back overnight."}
+            Dim RudeMessages As String() = {"Can you go away?", "Go away, <user> will be back soon", "<user> isn't here. Go away."}
             Dim text As String = ""
             Select Case TypeID
                 Case 1
-                    text = ParsePlaces(BackMessages(MsgID))
+                    text = ProbePlaces(BackMessages(MsgID))
                 Case 2
-                    text = ParsePlaces(OvernightMsg(MsgID))
+                    text = ProbePlaces(OvernightMsg(MsgID))
                 Case 3
-                    text = ParsePlaces(RudeMessages(MsgID))
+                    text = ProbePlaces(RudeMessages(MsgID))
             End Select
             InitializeBar(text.Length)
-            W("   | {0} |", True, ColTypes.Neutral, text)
+            Write("   | {0} |", True, ColTypes.Neutral, text)
             InitializeBar(text.Length)
         End Sub
+
     End Class
 ```
 10. Run the build. When the build is successful, ignore the dialog box that appears.
@@ -277,8 +278,7 @@ Console.Clear()
 ```
 5. The code should look like this:
 ```vb
-    Imports System
-    Imports KS.Screensaver
+    Imports KS.Misc.Screensaver
     Public Class Blank
         Implements ICustomSaver
         Public Property Initialized As Boolean Implements ICustomSaver.Initialized
@@ -293,6 +293,8 @@ Console.Clear()
         End Sub
         Public Sub ScrnSaver() Implements ICustomSaver.ScrnSaver
             Console.Clear()
+        End Sub
+        Public Sub PostDisplay() Implements ICustomSaver.PostDisplay
         End Sub
     End Class
 ```
