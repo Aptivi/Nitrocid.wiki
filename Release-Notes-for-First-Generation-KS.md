@@ -1377,6 +1377,10 @@ This release is a huge release, so what's new is written below:
 
 1. Updated the kernel update check for second-gen KS
 
+### KS 0.0.19.3 (WIP)
+
+This version is WIP as of 3/2/2022.
+
 ## Second-generation
 
 For second-gen releases, go to [[Release Notes for Second Generation KS]].
