@@ -165,7 +165,7 @@ This revision of the first-generation version is supported until 6/12/2024.
 | v0.0.19.0  |  8/24/2021   |  8/24/2022  | Supported   |
 | v0.0.19.1  |  8/26/2021   |  8/24/2022  | Supported   |
 | v0.0.19.2  |  2/5/2022    |  8/24/2022  | Supported   |
-| v0.0.19.2  |  ???         |  8/24/2022  | Supported   |
+| v0.0.19.2  |  3/3/2022    |  8/24/2022  | Supported   |
 
 ### Second-generation (API v2.0)
 
