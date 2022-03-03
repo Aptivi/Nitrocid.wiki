@@ -98,6 +98,7 @@ This revision of the first-generation version is supported until 2/22/2023.
 | v0.0.8.7   |  8/22/2021   |  2/22/2023  | Supported   |
 | v0.0.8.8   |  8/24/2021   |  2/22/2023  | Supported   |
 | v0.0.8.9   |  2/8/2022    |  2/22/2023  | Supported   |
+| v0.0.8.10  |  3/3/2022    |  2/22/2023  | Supported   |
 | v0.0.9.0   |  4/23/2020   |  4/23/2021  | Reached EOL |
 | v0.0.9.1   |  5/6/2020    |  4/23/2021  | Reached EOL |
 | v0.0.10.0  |  5/19/2020   |  5/19/2021  | Reached EOL |

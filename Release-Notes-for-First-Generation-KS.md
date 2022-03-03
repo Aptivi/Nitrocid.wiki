@@ -914,6 +914,10 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 
 1. Updated the kernel update check for second-gen KS
 
+### KS 0.0.8.10 (3/3/2022)
+
+1. Backported a fix from 0.0.20.1
+
 ### KS 0.0.9.0 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
