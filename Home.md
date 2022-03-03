@@ -120,6 +120,7 @@ This revision of the first-generation version is supported until 11/5/2023.
 | v0.0.12.3  |  12/8/2020   |  11/6/2023  | Supported   |
 | v0.0.12.4  |  8/19/2021   |  11/6/2023  | Supported   |
 | v0.0.12.5  |  2/5/2022    |  11/6/2023  | Supported   |
+| v0.0.12.6  |  3/3/2022    |  11/6/2023  | Supported   |
 | v0.0.13.0  |  12/20/2020  |  12/20/2021 | Reached EOL |
 | v0.0.13.1  |  12/24/2020  |  12/20/2021 | Reached EOL |
 | v0.0.13.2  |  8/19/2021   |  12/20/2021 | Reached EOL |
@@ -153,6 +154,7 @@ This revision of the first-generation version is supported until 6/12/2024.
 | v0.0.16.7  |  8/19/2021   |  6/12/2024  | Supported   |
 | v0.0.16.8  |  2/5/2022    |  6/12/2024  | Supported   |
 | v0.0.16.9  |  2/28/2022   |  6/12/2024  | Supported   |
+| v0.0.16.10 |  3/3/2022    |  6/12/2024  | Supported   |
 | v0.0.17.0  |  7/4/2021    |  7/4/2022   | Supported   |
 | v0.0.17.1  |  7/17/2021   |  7/4/2022   | Supported   |
 | v0.0.17.2  |  7/25/2021   |  7/4/2022   | Supported   |
