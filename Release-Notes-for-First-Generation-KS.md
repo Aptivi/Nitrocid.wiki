@@ -1301,9 +1301,7 @@ This release is a huge release, so what's new is written below:
 
 1. Backported a fix from 0.0.20.1
 
-### KS 0.0.16.11 (WIP)
-
-This version is WIP as of 3/4/2022.
+### KS 0.0.16.11 (3/4/2022)
 
 1. Fixed crash on startup when trying to probe hardware
 
