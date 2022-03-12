@@ -33,3 +33,9 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 1. Fixed bugs in update facility
 2. Fixed debugger not accepting messages in Linux hosts
 3. General improvements and bug fixes
+
+## KS 0.0.20.2 (WIP)
+
+This version of KS is WIP as of 3/12/2022.
+
+1. General improvements
