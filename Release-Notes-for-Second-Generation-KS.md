@@ -41,3 +41,5 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ## KS 0.0.20.3 (WIP)
 
 This version is WIP as of 3/18/2022.
+
+1. General improvements and bug fixes
