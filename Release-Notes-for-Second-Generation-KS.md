@@ -42,4 +42,5 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
 This version is WIP as of 3/18/2022.
 
-1. General improvements and bug fixes
+1. SSH will automatically disconnect if exited
+2. General improvements and bug fixes
