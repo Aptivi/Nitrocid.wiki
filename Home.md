@@ -181,3 +181,4 @@ This revision of the second-generation version is still under active development
 | v0.0.20.1  |  3/2/2022    |  2/22/2025  |  2/22/2027        | Supported   |
 | v0.0.20.2  |  3/13/2022   |  2/22/2025  |  2/22/2027        | Supported   |
 | v0.0.20.3  |  3/19/2022   |  2/22/2025  |  2/22/2027        | Supported   |
+| v0.0.21.0  |  ???         |  ???        |  ???              | ???         |
