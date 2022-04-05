@@ -43,6 +43,10 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 1. SSH will automatically disconnect if exited
 2. General improvements and bug fixes
 
+## KS 0.0.20.4 (4/5/2022)
+
+1. Updated the debug symbol downloader to point to new link
+
 ## KS 0.0.21.0 (WIP)
 
 This version is WIP as of 4/3/2022.

@@ -1101,6 +1101,10 @@ This release is a huge release, so what's new is written below:
 
 1. Backported a fix from 0.0.20.1
 
+### KS 0.0.12.7 (4/5/2022)
+
+1. Updated the debug symbol downloader to point to new link
+
 ### KS 0.0.13.0 (12/20/2020)
 
 1. Added SHA512 encryption algorithm
@@ -1305,6 +1309,10 @@ This release is a huge release, so what's new is written below:
 
 1. Fixed crash on startup when trying to probe hardware
 
+### KS 0.0.16.12 (4/5/2022)
+
+1. Updated the debug symbol downloader to point to new link
+
 ### KS 0.0.17.0 (7/4/2021)
 
 1. Fixed the sudden "Invalid path" when trying to execute a non-existent mod/alias that contains the space in their command.
@@ -1337,6 +1345,10 @@ This release is a huge release, so what's new is written below:
 
 1. Updated the kernel update check for second-gen KS
 
+### KS 0.0.17.6 (4/5/2022)
+
+1. Updated the debug symbol downloader to point to new link
+
 ### KS 0.0.18.0 (8/2/2021)
 
 1. Added SHA384 support
@@ -1365,6 +1377,10 @@ This release is a huge release, so what's new is written below:
 ### KS 0.0.18.3 (2/5/2022)
 
 1. Updated the kernel update check for second-gen KS
+
+### KS 0.0.18.4 (4/5/2022)
+
+1. Updated the debug symbol downloader to point to new link
 
 ### KS 0.0.19.0 (8/24/2021)
 
@@ -1396,6 +1412,10 @@ This release is a huge release, so what's new is written below:
 ### KS 0.0.19.3 (3/3/2022)
 
 1. Backported a fix from 0.0.20.1
+
+### KS 0.0.19.4 (4/5/2022)
+
+1. Updated the debug symbol downloader to point to new link
 
 ## Second-generation
 
