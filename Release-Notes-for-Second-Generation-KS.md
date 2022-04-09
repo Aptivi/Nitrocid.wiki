@@ -52,4 +52,5 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 This version is WIP as of 4/3/2022.
 
 1. Updated libraries
-2. General improvements and bug fixes
+2. Added new screensavers
+3. General improvements and bug fixes
