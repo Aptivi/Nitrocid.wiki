@@ -496,3 +496,53 @@ These are the technical information about **some** of the above breaking changes
 - Version range: 0.0.15 - 0.0.20
 - Reason for deletion: Mimicking the constructor
 - Likeliness to come back: Highly unlikely
+
+#### 0.0.21.0 notes
+
+When upgrading your mods to support 0.0.21.0, you must follow the compatibility notes to ensure that your mod works with 0.0.21.0. If you want to support the first-generation KS, you must separate your mod codebase to two parts: one for the first-gen and the other for the second-gen. They can't coexist with each other in your KSMods directory.
+
+##### [BREAKING] Consolidated the obsolete functions
+
+The three deprecated functions are just wrappers to the reflection routines in Kernel Simulator. The one sub is about finding settings, but since we already have `FindSetting(String, JToken)`, why don't we just go ahead and remove the `FindSetting(String, Boolean)` one, since it doesn't support splashes?
+
+* Affected functions:
+  - FindSetting(String, Boolean)
+  - SetConfigValueField()
+  - GetConfigValueField()
+  - GetConfigPropertyValueInVariableField()
+  
+##### Technical information
+
+These are the technical information about **some** of the above breaking changes:
+
+###### FindSetting(String, Boolean)
+
+- Name: FindSetting(String, Boolean)
+- Source file: SettingsApp.vb
+- Version range: 0.0.11 - 0.0.21
+- Reason for deletion: We already have FindSetting(String, JToken)
+- Likeliness to come back: Highly unlikely
+
+###### SetConfigValueField()
+
+- Name: SetConfigValueField()
+- Source file: SettingsApp.vb
+- Version range: 0.0.16 - 0.0.21
+- Reason for deletion: A wrapper function to reflection routine
+- Likeliness to come back: Highly unlikely
+
+###### GetConfigValueField()
+
+- Name: GetConfigValueField()
+- Source file: SettingsApp.vb
+- Version range: 0.0.16 - 0.0.21
+- Reason for deletion: A wrapper function to reflection routine
+- Likeliness to come back: Highly unlikely
+
+###### GetConfigPropertyValueInVariableField()
+
+- Name: GetConfigPropertyValueInVariableField()
+- Source file: SettingsApp.vb
+- Version range: 0.0.20 - 0.0.21
+- Reason for deletion: A wrapper function to reflection routine
+- Likeliness to come back: Highly unlikely
