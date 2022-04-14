@@ -47,6 +47,10 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
 1. Updated the debug symbol downloader to point to new link
 
+## KS 0.0.20.5 (4/14/2022)
+
+1. Fixed race condition in kernel threads causing screensavers to stop with an error
+
 ## KS 0.0.21.0 (WIP)
 
 This version is WIP as of 4/3/2022.
