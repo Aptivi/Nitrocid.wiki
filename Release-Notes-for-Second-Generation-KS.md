@@ -58,4 +58,6 @@ This version is WIP as of 4/3/2022.
 1. Updated libraries
 2. Added new screensavers
 3. Added custom notifications API
-4. General improvements and bug fixes
+4. Added hex shell
+5. You can select feed by country!
+6. General improvements and bug fixes
