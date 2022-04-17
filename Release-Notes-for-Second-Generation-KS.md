@@ -61,4 +61,5 @@ This version is WIP as of 4/3/2022.
 4. Added hex shell
 5. You can select feed by country!
 6. Line parsing behavior should be consistent in all shells
-6. General improvements and bug fixes
+7. MathBee is now Solver
+8. General improvements and bug fixes
