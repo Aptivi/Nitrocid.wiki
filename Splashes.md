@@ -6,4 +6,4 @@ You can turn them on or off by kernel configuration, but you must reboot the ker
 
 ## Can I create my own splash?
 
-Currently, we don't support custom splashes, but we'll support them in the future.
+Yes! Consult the [[splash guide|Custom splash guide]] for more information.
