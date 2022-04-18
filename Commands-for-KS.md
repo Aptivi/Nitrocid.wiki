@@ -14,8 +14,8 @@ For more information about every command, click the command.
 
 ### Administrative commands
 
-| Command                                    | Description
-|:-------------------------------------------|:------------
+| Command                                     | Description
+|:--------------------------------------------|:------------
 | [[adduser\|KS Command adduser]]             | You can add the user's name whenever you need, with the password if required. However, passwords are required to ensure security.
 | [[alias\|KS Command alias]]                 | You can manage your aliases to commands so you don't have to type long commands.
 | [[arginj\|KS Command arginj]]               | You can inject arguments into the kernel so that when you reboot, the arguments that are injected will be run.
@@ -28,7 +28,7 @@ For more information about every command, click the command.
 | [[chpwd\|KS Command chpwd]]                 | You can change your password, or someone else's password.
 | [[chusrname\|KS Command chusrname]]         | You can change your username, or someone else's name, although if you changed your own username to new name, you'll be signed out immediately.
 | [[disconndbgdev\|KS Command disconndbgdev]] | Disconnects a debug device
-| [[langman\|KS Command langman]]             | Manage languages TODO
+| [[langman\|KS Command langman]]             | Manage languages
 | [[lsdbgdev\|KS Command lsdbgdev]]           | Lists all debug devices that are connected
 | [[modman\|KS Command modman]]               | Manages your mods
 | [[netinfo\|KS Command netinfo]]             | You can check your network status and network interface information, including WiFi support. You can also use this for troubleshooting problems with the network, and you can look at the packets that has an error.
@@ -41,7 +41,7 @@ For more information about every command, click the command.
 | [[savecurrdir\|KS Command savecurrdir]]     | Saves the current directory information to kernel config.
 | [[setsaver\|KS Command setsaver]]           | You can set your screensaver of your choice or your customized one as the default one, and if you plan to use customized screensavers, you should name your extension as `<ScreensaverName>SS.m` to be recognized as a screensaver, not as an extension.
 | [[settings\|KS Command settings]]           | Changes kernel settings.
-| [[testshell\|KS Command testshell]]         | Opens a test shell TODO
+| [[testshell\|KS Command testshell]]         | Opens a test shell
 | [[unblockdbgdev\|KS Command unblockdbgdev]] | You can unblock an IP address so it can enter remote debug again.
 | [[update\|KS Command update]]               | Checks for updates, and if it found one, it tells you.
 
@@ -53,38 +53,39 @@ For more information about every command, click the command.
 | [[chdir\|KS Command chdir]]                           | You can change your working directory.
 | [[cls\|KS Command cls]]                               | To clear your screen from text.
 | [[calc\|KS Command calc]]                             | It's back! The Calculator calculates the formulas like `4 / 2`.
-| [[calendar\|KS Command calendar]]                     | Simple calendar TODO
-| [[clearfiredevents\|KS Command clearfiredevents]]     | Clears the fired events TODO
+| [[calendar\|KS Command calendar]]                     | Simple calendar
+| [[clearfiredevents\|KS Command clearfiredevents]]     | Clears the fired events
 | [[copy\|KS Command copy]]                             | Copies the source file to the destination
-| [[combine\|KS Command combine]]                       | Combines the two text files or more into the output file TODO
-| [[convertlineendings\|KS Command convertlineendings]] | Converts the line endings in text files TODO
+| [[combine\|KS Command combine]]                       | Combines the two text files or more into the output file
+| [[convertlineendings\|KS Command convertlineendings]] | Converts the line endings in text files
 | [[dismissnotif\|KS Command dismissnotif]]             | Dismisses a specific notification.
-| [[dismissnotifs\|KS Command dismissnotifs]]           | Dismisses all notifications TODO
+| [[dismissnotifs\|KS Command dismissnotifs]]           | Dismisses all notifications
 | [[edit\|KS Command edit]]                             | Opens the text editor shell to an existing text file.
 | [[exit\|KS Command exit]]                             | Exits the subshell
 | [[fileinfo\|KS Command fileinfo]]                     | Gets file information
-| [[find\|KS Command find]]                             | Finds a specified file TODO
+| [[find\|KS Command find]]                             | Finds a specified file
 | [[firedevents\|KS Command firedevents]]               | Lists all fired events
 | [[ftp\|KS Command ftp]]                               | You can transfer files from/to an FTP server, and interact with the servers.
 | [[get\|KS Command get]]                               | Downloads a file from the specified URL.
 | [[gettimeinfo\|KS Command gettimeinfo]]               | Gets the time information for the specified time
-| [[http\|KS Command http]]                             | The HTTP Shell TODO
+| [[hexedit\|KS Command hexedit]]                       | Opens a binary file to the hex editor
+| [[http\|KS Command http]]                             | The HTTP Shell
 | [[hwinfo\|KS Command hwinfo]]                         | Shows hardware information
 | [[jsonbeautify\|KS Command jsonbeautify]]             | Beautifies the JSON file
 | [[jsonminify\|KS Command jsonminify]]                 | Minifies the JSON file
-| [[jsonshell\|KS Command jsonshell]]                   | The JSON Shell TODO
+| [[jsonshell\|KS Command jsonshell]]                   | The JSON Shell
+| [[keyinfo\|KS Command keyinfo]]                       | Gets the key information
 | [[list\|KS Command list]]                             | You can list your current working directory, or another directory.
 | [[lockscreen\|KS Command lockscreen]]                 | You can lock your screen and show your default screensaver set by you or by the kernel. Default screensaver is Matrix.
 | [[lovehate\|KS Command lovehate]]                     | Starts the Love/Hate comment responder game
 | [[logout\|KS Command logout]]                         | You can log off your account when you're finished working.
 | [[mail\|KS Command mail]]                             | Opens the mail shell to your mail account.
-| [[mathbee\|KS Command mathbee]]                       | Starts the mathematical bee game
 | [[md\|KS Command md]]                                 | You can make your directory on the root directory.
 | [[mkfile\|KS Command mkfile]]                         | You can create your file under any name.
 | [[mktheme\|KS Command mktheme]]                       | Makes a new theme.
-| [[modmanual\|KS Command modmanual]]                   | Mod manual TODO
+| [[modmanual\|KS Command modmanual]]                   | Mod manual
 | [[move\|KS Command move]]                             | Moves the source file to the destination
-| [[open\|KS Command open]]                             | Opens a URL TODO
+| [[open\|KS Command open]]                             | Opens a URL
 | [[ping\|KS Command ping]]                             | Pings addresses.
 | [[put\|KS Command put]]                               | Uploads a file to the URL using a file.
 | [[rm\|KS Command rm]]                                 | You can remove a directory or file.
@@ -99,16 +100,17 @@ For more information about every command, click the command.
 | [[shownotifs\|KS Command shownotifs]]                 | Shows the notifications.
 | [[showtd\|KS Command showtd]]                         | You can show your current time and date, as well as your timezone.
 | [[showtdzone\|KS Command showtdzone]]                 | You can show the time and date of the timezone, or you can show all of the dates and times of the timezones in the current time and date.
-| [[shutdown\|KS Command shutdown]]                     | You can shut down your computer (The kernel, not the actual PC)
+| [[shutdown\|KS Command shutdown]]                     | You can shut down your computer (the kernel, not the actual PC)
+| [[solver\|KS Command solver]]                         | Starts the math solver game
 | [[speedpress\|KS Command speedpress]]                 | Initializes the speedpress game
 | [[spellbee\|KS Command spellbee]]                     | Plays the spelling bee game
 | [[sshell\|KS Command sshell]]                         | Opens the SSH connection. Press ESC to disconnect when in session.
-| [[sshcmd\|KS Command sshcmd]]                         | Opens the SSH connection to send a command. TODO
-| [[stopwatch\|KS Command stopwatch]]                   | A simple stopwatch TODO
+| [[sshcmd\|KS Command sshcmd]]                         | Opens the SSH connection to send a command.
+| [[stopwatch\|KS Command stopwatch]]                   | A simple stopwatch
 | [[sumfile\|KS Command sumfile]]                       | Calculates the MD5, SHA1, SHA256, or SHA512 sum of a specific file.
 | [[sumfiles\|KS Command sumfiles]]                     | Calculates the MD5, SHA1, SHA256, or SHA512 sums of the files in the specified directory.
 | [[sysinfo\|KS Command sysinfo]]                       | You can show your system information, as well as the kernel settings.
-| [[timer\|KS Command timer]]                           | A simple timer TODO
+| [[timer\|KS Command timer]]                           | A simple timer
 | [[unzip\|KS Command unzip]]                           | Extracts a zip file
 | [[usermanual\|KS Command usermanual]]                 | Opens the Kernel Simulator wiki
 | [[verify\|KS Command verify]]                         | Verifies a file.
@@ -130,5 +132,5 @@ These commands can be used in shell and in scripting, though it works better in 
 | [[if\|KS Command if]]             | Satisfies the condition and then executes the command
 | [[input\|KS Command input]]       | Makes user input
 | [[set\|KS Command set]]           | Sets a variable to a specified value.
-| [[setrange\|KS Command setrange]] | Makes an array of variable with values TODO
-| [[select\|KS Command select]]     | Makes user selection TODO
+| [[setrange\|KS Command setrange]] | Makes an array of variable with values
+| [[select\|KS Command select]]     | Makes user selection
