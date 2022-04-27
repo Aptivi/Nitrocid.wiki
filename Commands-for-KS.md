@@ -101,6 +101,7 @@ For more information about every command, click the command.
 | [[showtd\|KS Command showtd]]                         | You can show your current time and date, as well as your timezone.
 | [[showtdzone\|KS Command showtdzone]]                 | You can show the time and date of the timezone, or you can show all of the dates and times of the timezones in the current time and date.
 | [[shutdown\|KS Command shutdown]]                     | You can shut down your computer (the kernel, not the actual PC)
+| [[snaker\|KS Command snaker]]                         | Starts the snake game
 | [[solver\|KS Command solver]]                         | Starts the math solver game
 | [[speedpress\|KS Command speedpress]]                 | Initializes the speedpress game
 | [[spellbee\|KS Command spellbee]]                     | Plays the spelling bee game
