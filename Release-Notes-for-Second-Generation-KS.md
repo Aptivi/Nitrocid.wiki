@@ -61,3 +61,7 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 6. Line parsing behavior should be consistent in all shells
 7. MathBee is now Solver
 8. General improvements and bug fixes
+
+## KS 0.0.21.1 (WIP)
+
+This version is WIP as of 4/28/2022
