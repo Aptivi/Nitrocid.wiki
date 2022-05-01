@@ -62,9 +62,7 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 7. MathBee is now Solver
 8. General improvements and bug fixes
 
-## KS 0.0.21.1 (WIP)
-
-This version is WIP as of 4/28/2022
+## KS 0.0.21.1 (5/1/2022)
 
 1. Improvements to the RSS feed selector
 2. General improvements and bug fixes
