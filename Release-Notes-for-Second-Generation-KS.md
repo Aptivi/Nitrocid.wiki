@@ -65,3 +65,5 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ## KS 0.0.21.1 (WIP)
 
 This version is WIP as of 4/28/2022
+
+1. Improvements to the RSS feed selector
