@@ -70,3 +70,5 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ## KS 0.0.21.2 (WIP)
 
 This version is WIP as of 5/4/2022.
+
+1. Fixed fatal crash on startup on ARM devices
