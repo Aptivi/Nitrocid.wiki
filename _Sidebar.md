@@ -23,7 +23,7 @@ Choose a page to explore.
   * [[Events for Mod Developers]]
   * [[Modding Guide|Modding guide]]
   * [[Screensaver Modding Guide|Screensaver modding guide]]
-  * [[Splash Guide|Custom splash guide]] (WIP)
+  * [[Splash Guide|Custom splash guide]]
   * [[Shell Scripting|Shell scripting]]
   * [[UESH Conditions]]
   * [[Compatibility Notes for First Generation KS]]

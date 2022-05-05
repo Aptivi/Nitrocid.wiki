@@ -10,9 +10,24 @@ To get started to our Kernel Simulator API, visit [this page](https://eoflaoe.gi
 
 We recommend following the template repository for making your own screensaver [here](https://github.com/EoflaOE/KSScreensaverTemplate).
 
-If you're going to make a screensaver, you can follow these steps:
+If you're going to make your mod, follow these steps:
 
-1. Repeat steps 1-5 from the Modding guide, as well as steps 1-3 from the creation steps, but replace the Imports KS.ModParser with Imports KS.Screensaver
+1. On the Start Page, click on `New Project`
+2. Click on `Class Library (.NET Framework)`, select VB or C#, and name your mod or modpack. Select Framework as `.NET Framework 4.8`. When you're finished, click `Create`.
+3. Right-click on References on the Solution Explorer, and press `Manage NuGet packages...`
+4. Go to `Browse`, and find `Kernel Simulator` and install it.
+5. You will see that your KS executable files are added to the references. In your project file, this will be added:
+```xml
+    <PackageReference Include="KS">
+      <Version>0.0.21.1</Version>
+    </PackageReference>
+```
+6. The code will be ready in your ScreensaverName codefile:
+```vb
+Public Class ScreensaverName
+    'Your code here
+End Class
+```
 
 Now, follow these steps:
 
@@ -59,15 +74,13 @@ Public Class AnotherClass
 End Class
 ```
    - they're trying to re-initialize the screensaver by re-calling InitSaver(), Try so on your test environment first, then the production environment if that worked properly.
-
 2. The new subs or functions should meet the following conditions:
    - They shouldn't make an infinite loop unless you're making them that exits if specified conditions are met
    - They shouldn't try to cause errors with the kernel.
    - Put your sub call on one of the three subs that implements the ICustomSaver interface. Ex. If you're going to make a sub that's going to be called on screensaver display, place your sub call on the ScrnSaver() sub, and then your code on your sub.
-3. You can put your custom referenced assemblies in the beginning of your code. Refer to the Custom Referenced Assemblies section in Modding guide for more information.
-4. If you're going to add imports, these rules must be met:
+3. If you're going to add imports, these rules must be met:
    - Don't import KS by itself. KS does that automatically
-   - When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.TextWriterColor`
+   - When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.Misc.Writers.TextWriterColor`
 
 ## Examples
 
@@ -83,9 +96,10 @@ The back message box screensaver tells people that the computer owner is gone, o
     Imports System
     Imports System.Threading
     Imports System.Collections.Generic
-    Imports KS.Screensaver
-    Imports KS.TextWriterColor
-    Imports KS.Login
+    Imports KS.ConsoleBase.ColorTools
+    Imports KS.Misc.Probers
+    Imports KS.Misc.Screensaver
+    Imports KS.Misc.Writers.ConsoleWriters
 ```
 3. You should get errors saying that these subs should be created.
 4. Make your start screensaver event handler by writing:
@@ -252,7 +266,7 @@ The back message box screensaver tells people that the computer owner is gone, o
 ```vb
     Imports System
     Imports System.Collections.Generic
-    Imports KS.Screensaver
+    Imports KS.Misc.Screensaver
 ```
 3. Write these below the Implements ICustomSaver:
 ```vb
