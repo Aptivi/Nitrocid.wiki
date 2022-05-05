@@ -51,6 +51,10 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
 1. Fixed race condition in kernel threads causing screensavers to stop with an error
 
+## KS 0.0.20.6 (5/5/2022)
+
+1. Backported fixes and improvements from 0.0.21.0
+
 ## KS 0.0.21.0 (4/28/2022)
 
 1. Updated libraries
