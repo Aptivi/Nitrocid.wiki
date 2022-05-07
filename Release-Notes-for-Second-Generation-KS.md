@@ -78,3 +78,5 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ## KS 0.0.21.3 (WIP)
 
 This version is WIP as of 5/7/2022
+
+1. Fixed crash on startup in some Linux systems
