@@ -75,8 +75,9 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
 1. Fixed fatal crash on startup on ARM devices
 
-## KS 0.0.21.3 (WIP)
-
-This version is WIP as of 5/7/2022
+## KS 0.0.21.3 (5/8/2022)
 
 1. Fixed crash on startup in some Linux systems
+2. Fixed crash on startup when a non-screensaver file is encountered
+3. Fixed crash on startup if there is a kernel crash during boot
+4. Fixed `hwinfo` not displaying hardware information
