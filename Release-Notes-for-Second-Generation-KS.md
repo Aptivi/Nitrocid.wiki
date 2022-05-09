@@ -81,3 +81,7 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 2. Fixed crash on startup when a non-screensaver file is encountered
 3. Fixed crash on startup if there is a kernel crash during boot
 4. Fixed `hwinfo` not displaying hardware information
+
+## KS 0.0.21.4 (WIP)
+
+This version is WIP as of 5/9/2022.
