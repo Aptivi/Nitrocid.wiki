@@ -918,6 +918,14 @@ This release is an update to 0.0.8 that fixes bugs, and clarifies the help comma
 
 1. Backported a fix from 0.0.20.1
 
+### KS 0.0.8.11 (4/5/2022)
+
+1. Updated the debug symbol downloader to point to new link
+
+### KS 0.0.8.12 (5/11/2022)
+
+1. Backported improvements from 0.0.21.0
+
 ### KS 0.0.9.0 (4/23/2020)
 
 This release is probably the smallest major release because we have time constraints and the volume of work. We promise that the next major release, 0.0.10, will bring many features, bug fixes, and more.
@@ -1104,6 +1112,10 @@ This release is a huge release, so what's new is written below:
 ### KS 0.0.12.7 (4/5/2022)
 
 1. Updated the debug symbol downloader to point to new link
+
+### KS 0.0.12.8 (5/11/2022)
+
+1. Backported improvements from 0.0.21.0
 
 ### KS 0.0.13.0 (12/20/2020)
 
@@ -1313,9 +1325,9 @@ This release is a huge release, so what's new is written below:
 
 1. Updated the debug symbol downloader to point to new link
 
-### KS 0.0.16.13 (WIP)
+### KS 0.0.16.13 (5/11/2022)
 
-This version is WIP as of 5/10/2022.
+1. Backported improvements from 0.0.21.0
 
 ### KS 0.0.17.0 (7/4/2021)
 
@@ -1353,6 +1365,10 @@ This version is WIP as of 5/10/2022.
 
 1. Updated the debug symbol downloader to point to new link
 
+### KS 0.0.17.7 (5/11/2022)
+
+1. Backported improvements from 0.0.21.0
+
 ### KS 0.0.18.0 (8/2/2021)
 
 1. Added SHA384 support
@@ -1385,6 +1401,10 @@ This version is WIP as of 5/10/2022.
 ### KS 0.0.18.4 (4/5/2022)
 
 1. Updated the debug symbol downloader to point to new link
+
+### KS 0.0.18.5 (5/11/2022)
+
+1. Backported improvements from 0.0.21.0
 
 ### KS 0.0.19.0 (8/24/2021)
 
@@ -1420,6 +1440,10 @@ This version is WIP as of 5/10/2022.
 ### KS 0.0.19.4 (4/5/2022)
 
 1. Updated the debug symbol downloader to point to new link
+
+### KS 0.0.19.5 (5/11/2022)
+
+1. Backported improvements from 0.0.21.0
 
 ## Second-generation
 

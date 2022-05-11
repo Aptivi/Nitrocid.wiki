@@ -100,6 +100,7 @@ This revision of the first-generation version is supported until 2/22/2023.
 | v0.0.8.9   |  2/8/2022    |  2/22/2023  | Supported   |
 | v0.0.8.10  |  3/3/2022    |  2/22/2023  | Supported   |
 | v0.0.8.11  |  4/5/2022    |  2/22/2023  | Supported   |
+| v0.0.8.12  |  5/11/2022   |  2/22/2023  | Supported   |
 | v0.0.9.0   |  4/23/2020   |  4/23/2021  | Reached EOL |
 | v0.0.9.1   |  5/6/2020    |  4/23/2021  | Reached EOL |
 | v0.0.10.0  |  5/19/2020   |  5/19/2021  | Reached EOL |
@@ -123,6 +124,7 @@ This revision of the first-generation version is supported until 11/5/2023.
 | v0.0.12.5  |  2/5/2022    |  11/6/2023  | Supported   |
 | v0.0.12.6  |  3/3/2022    |  11/6/2023  | Supported   |
 | v0.0.12.7  |  4/5/2022    |  11/6/2023  | Supported   |
+| v0.0.12.8  |  5/11/2022   |  11/6/2023  | Supported   |
 | v0.0.13.0  |  12/20/2020  |  12/20/2021 | Reached EOL |
 | v0.0.13.1  |  12/24/2020  |  12/20/2021 | Reached EOL |
 | v0.0.13.2  |  8/19/2021   |  12/20/2021 | Reached EOL |
@@ -159,7 +161,7 @@ This revision of the first-generation version is supported until 6/12/2024.
 | v0.0.16.10 |  3/3/2022    |  6/12/2024  | Supported   |
 | v0.0.16.11 |  3/4/2022    |  6/12/2024  | Supported   |
 | v0.0.16.12 |  4/5/2022    |  6/12/2024  | Supported   |
-| v0.0.16.13 |  ???         |  6/12/2024  | Supported   |
+| v0.0.16.13 |  5/11/2022   |  6/12/2024  | Supported   |
 | v0.0.17.0  |  7/4/2021    |  7/4/2022   | Supported   |
 | v0.0.17.1  |  7/17/2021   |  7/4/2022   | Supported   |
 | v0.0.17.2  |  7/25/2021   |  7/4/2022   | Supported   |
@@ -167,16 +169,19 @@ This revision of the first-generation version is supported until 6/12/2024.
 | v0.0.17.4  |  8/25/2021   |  7/4/2022   | Supported   |
 | v0.0.17.5  |  2/5/2022    |  7/4/2022   | Supported   |
 | v0.0.17.6  |  4/5/2022    |  7/4/2022   | Supported   |
+| v0.0.17.7  |  5/11/2022   |  7/4/2022   | Supported   |
 | v0.0.18.0  |  8/2/2021    |  8/2/2022   | Supported   |
 | v0.0.18.1  |  8/9/2021    |  8/2/2022   | Supported   |
 | v0.0.18.2  |  8/24/2021   |  8/2/2022   | Supported   |
 | v0.0.18.3  |  2/5/2022    |  8/2/2022   | Supported   |
 | v0.0.18.4  |  4/5/2022    |  8/2/2022   | Supported   |
+| v0.0.18.5  |  5/11/2022   |  8/2/2022   | Supported   |
 | v0.0.19.0  |  8/24/2021   |  8/24/2022  | Supported   |
 | v0.0.19.1  |  8/26/2021   |  8/24/2022  | Supported   |
 | v0.0.19.2  |  2/5/2022    |  8/24/2022  | Supported   |
 | v0.0.19.3  |  3/3/2022    |  8/24/2022  | Supported   |
 | v0.0.19.4  |  4/5/2022    |  8/24/2022  | Supported   |
+| v0.0.19.5  |  5/11/2022   |  8/24/2022  | Supported   |
 
 ### Second-generation (API v2.0)
 
