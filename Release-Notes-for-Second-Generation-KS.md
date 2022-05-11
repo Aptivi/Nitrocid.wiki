@@ -1,4 +1,4 @@
-## Second-generation KS releases
+# Second-generation KS releases
 
 Because the API was having mixed code of between refactored and unrefactored, we would like to release the second-generation Kernel Simulator to celebrate the end of Alpha stage of this kernel, as well as the new "beta" version of our kernel.
 
@@ -6,7 +6,9 @@ Please note that the API that the second-generation KS has will not be backwards
 
 Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
-## KS 0.0.20.0 (2/22/2022)
+## KS 0.0.20.x series
+
+### KS 0.0.20.0 (2/22/2022)
 
 1. Added high customization
 2. Added new commands
@@ -28,34 +30,36 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 18. General improvements and bug fixes
 19. And many surprises...
 
-## KS 0.0.20.1 (3/2/2022)
+### KS 0.0.20.1 (3/2/2022)
 
 1. Fixed bugs in update facility
 2. Fixed debugger not accepting messages in Linux hosts
 3. General improvements and bug fixes
 
-## KS 0.0.20.2 (3/13/2022)
+### KS 0.0.20.2 (3/13/2022)
 
 1. General improvements
 
-## KS 0.0.20.3 (3/19/2022)
+### KS 0.0.20.3 (3/19/2022)
 
 1. SSH will automatically disconnect if exited
 2. General improvements and bug fixes
 
-## KS 0.0.20.4 (4/5/2022)
+### KS 0.0.20.4 (4/5/2022)
 
 1. Updated the debug symbol downloader to point to new link
 
-## KS 0.0.20.5 (4/14/2022)
+### KS 0.0.20.5 (4/14/2022)
 
 1. Fixed race condition in kernel threads causing screensavers to stop with an error
 
-## KS 0.0.20.6 (5/5/2022)
+### KS 0.0.20.6 (5/5/2022)
 
 1. Backported fixes and improvements from 0.0.21.0
 
-## KS 0.0.21.0 (4/28/2022)
+## KS 0.0.21.x series
+
+### KS 0.0.21.0 (4/28/2022)
 
 1. Updated libraries
 2. Added new screensavers
@@ -66,22 +70,22 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 7. MathBee is now Solver
 8. General improvements and bug fixes
 
-## KS 0.0.21.1 (5/1/2022)
+### KS 0.0.21.1 (5/1/2022)
 
 1. Improvements to the RSS feed selector
 2. General improvements and bug fixes
 
-## KS 0.0.21.2 (5/4/2022)
+### KS 0.0.21.2 (5/4/2022)
 
 1. Fixed fatal crash on startup on ARM devices
 
-## KS 0.0.21.3 (5/8/2022)
+### KS 0.0.21.3 (5/8/2022)
 
 1. Fixed crash on startup in some Linux systems
 2. Fixed crash on startup when a non-screensaver file is encountered
 3. Fixed crash on startup if there is a kernel crash during boot
 4. Fixed `hwinfo` not displaying hardware information
 
-## KS 0.0.21.4 (5/10/2022)
+### KS 0.0.21.4 (5/10/2022)
 
 1. General improvements and bug fixes
