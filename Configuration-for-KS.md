@@ -120,6 +120,7 @@ See ConsoleColor for more information.
 | ZIP Shell Prompt Style               | `string`  | Style with placeholder        | Prompt style. Leave blank to use default style. It only affects the ZIP shell. Placeholders here are parsed.
 | Test Shell Prompt Style              | `string`  | Style with placeholder        | Prompt style. Leave blank to use default style. It only affects the test shell. Placeholders here are parsed.
 | JSON Shell Prompt Style              | `string`  | Style with placeholder        | Prompt style. Leave blank to use default style. It only affects the JSON shell. Placeholders here are parsed.
+| Hex Edit Prompt Style                | `string`  | Style with placeholder        | Prompt style. Leave blank to use default style. It only affects the hex edit shell. Placeholders here are parsed.
 | Probe injected commands              | `boolean` | `true` or `false`             | Probes the injected commands at the start of the kernel shell.
 | Start color wheel in true color mode | `boolean` | `true` or `false`             | Start color wheel in true color mode
 | Default choice output type           | `string`  | ChoiceOutputType value string | Default choice output type

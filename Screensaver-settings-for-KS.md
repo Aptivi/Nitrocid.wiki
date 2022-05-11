@@ -238,3 +238,17 @@ For the progress min-max color values, refer to the topmost table, because they'
 |:------------|:---------|:-------------------------|:---
 | Figlet font | `string` | Font supported by Figgle | The font to use. It should be supported by Figgle.
 | Text Shown  | `string` | A text                   | The text that is shown.
+
+
+### Noise
+
+| Name | Type | Values | Description 
+|:----------------------------------|:----------|:----------------------------------|:---
+| New Screen Delay in Milliseconds  | `integer` | Interval in milliseconds          | How many milliseconds to wait before writing text again?
+| Noise Density                     | `integer` | Percent value from 0 to 100       | The greater the percentage, the noisier the signal.
+
+### FlashText
+
+| Name | Type | Values | Description 
+|:-----------|:---------|:-------|:---
+| Text Shown | `string` | A text | The text that is shown.
