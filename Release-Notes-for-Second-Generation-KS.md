@@ -93,3 +93,9 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ### KS 0.0.21.5 (5/16/2022)
 
 1. General improvements and bug fixes
+
+## KS 0.0.22.x series
+
+### KS 0.0.22.0 (WIP)
+
+This version is WIP as of 5/26/2022.
