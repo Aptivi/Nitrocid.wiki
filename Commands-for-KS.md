@@ -28,6 +28,7 @@ For more information about every command, click the command.
 | [[chpwd\|KS Command chpwd]]                 | You can change your password, or someone else's password.
 | [[chusrname\|KS Command chusrname]]         | You can change your username, or someone else's name, although if you changed your own username to new name, you'll be signed out immediately.
 | [[disconndbgdev\|KS Command disconndbgdev]] | Disconnects a debug device
+| [[genname\|KS Command genname]]             | Name generator
 | [[langman\|KS Command langman]]             | Manage languages
 | [[lsdbgdev\|KS Command lsdbgdev]]           | Lists all debug devices that are connected
 | [[modman\|KS Command modman]]               | Manages your mods

@@ -173,6 +173,7 @@ End Class
 3. If you're going to add imports, these rules must be met:
    - Don't import "KS" by itself. KS does that automatically
    - When importing modules/classes like TextWriterColor, it's written like this: `Imports KS.Misc.Writers.TextWriterColor`
+4. You can add dependencies for your mods. Please beware that this feature isn't documented yet. (TODO)
 
 ## Example
 
