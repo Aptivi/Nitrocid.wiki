@@ -546,3 +546,16 @@ These are the technical information about **some** of the above breaking changes
 - Version range: 0.0.20 - 0.0.21
 - Reason for deletion: A wrapper function to reflection routine
 - Likeliness to come back: Highly unlikely
+
+#### 0.0.22.0 notes
+
+When upgrading your mods to support 0.0.22.0, you must follow the compatibility notes to ensure that your mod works with 0.0.22.0. If you want to support the first-generation KS, you must separate your mod codebase to two parts: one for the first-gen and the other for the second-gen. They can't coexist with each other in your KSMods directory.
+
+##### [BREAKING] Separated properties code to PropertyManager
+
+As we feel that properties reflection code should have their own place, we moved it to PropertyManager module.
+
+* Affected functions:
+  - GetPropertyValueInVariable()
+  - GetProperties()
+  - GetPropertiesNoEvaluation()
