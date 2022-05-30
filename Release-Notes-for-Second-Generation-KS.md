@@ -99,3 +99,8 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ### KS 0.0.22.0 (WIP)
 
 This version is WIP as of 5/26/2022.
+
+1. Added dependencies support for mods
+2. Added new commands
+3. Added new screensavers
+4. General improvements and bug fixes
