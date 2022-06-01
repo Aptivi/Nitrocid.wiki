@@ -559,3 +559,7 @@ As we feel that properties reflection code should have their own place, we moved
   - GetPropertyValueInVariable()
   - GetProperties()
   - GetPropertiesNoEvaluation()
+
+##### Events and reminders format
+
+As BinarySerializer is being deprecated, we've changed the format to the XML format. They're not compatible with the 0.0.21.0 and 0.0.20.0's event format.
