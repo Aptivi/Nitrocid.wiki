@@ -103,4 +103,5 @@ This version is WIP as of 5/26/2022.
 1. Added dependencies support for mods
 2. Added new commands
 3. Added new screensavers
-4. General improvements and bug fixes
+4. Added support for .NET 6.0
+5. General improvements and bug fixes
