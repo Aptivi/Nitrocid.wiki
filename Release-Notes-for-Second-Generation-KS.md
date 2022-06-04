@@ -103,6 +103,7 @@ This version is WIP as of 5/26/2022.
 1. Added dependencies support for mods
 2. Added new commands
 3. Added new screensavers
-4. Added support for .NET 6.0
-5. Used [ReadLine.Reboot](https://github.com/EoflaOE/ReadLine.Reboot) to read inputs. This fixes many issues regarding reading inputs on Linux systems.
-5. General improvements and bug fixes
+4. Added new themes
+5. Added support for .NET 6.0
+6. Used [ReadLine.Reboot](https://github.com/EoflaOE/ReadLine.Reboot) to read inputs. This fixes many issues regarding reading inputs on Linux systems.
+7. General improvements and bug fixes
