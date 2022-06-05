@@ -108,4 +108,4 @@ This version is WIP as of 5/26/2022.
 6. Used [ReadLine.Reboot](https://github.com/EoflaOE/ReadLine.Reboot) to read inputs. This fixes many issues regarding reading inputs on Linux systems.
 7. Fixed variety of crashes
 8. Removed unnecessary dependency, MadMilkman.Ini, from the main app
-7. General improvements and bug fixes
+9. General improvements and bug fixes
