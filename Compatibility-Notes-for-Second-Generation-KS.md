@@ -569,3 +569,22 @@ As BinarySerializer is being deprecated, we've changed the format to the XML for
 As we have implemented the fully-fledged `CommandBase.Execute()` function which does the same thing as `IScript.PerformCmd()`, we'll deprecate the function in the interface to take advantage of the `CommandBase.Execute()` routine.
 
 If possible, upgrade your mods to use this routine instead of `IScript.PerformCmd()`, which will be deleted in the next API revision.
+
+##### [BREAKING] Removed `ReadLineLong()`
+
+As ReadLine.Reboot supports long inputs, we've decided to remove the function, `ReadLineLong()`, as it doesn't do anything.
+
+* Affected functions:
+  - ReadLineLong()
+
+##### Technical information
+
+These are the technical information about **some** of the above breaking changes:
+
+###### ReadLineLong()
+
+- Name: ReadLineLong()
+- Source file: Input.vb
+- Version range: TBA - 0.0.22
+- Reason for deletion: We already have ReadLine.Reboot
+- Likeliness to come back: Highly unlikely
