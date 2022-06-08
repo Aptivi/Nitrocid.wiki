@@ -563,3 +563,9 @@ As we feel that properties reflection code should have their own place, we moved
 ##### Events and reminders format
 
 As BinarySerializer is being deprecated, we've changed the format to the XML format. They're not compatible with the 0.0.21.0 and 0.0.20.0's event format.
+
+##### Deprecation of `IScript.PerformCmd()`
+
+As we have implemented the fully-fledged `CommandBase.Execute()` function which does the same thing as `IScript.PerformCmd()`, we'll deprecate the function in the interface to take advantage of the `CommandBase.Execute()` routine.
+
+If possible, upgrade your mods to use this routine instead of `IScript.PerformCmd()`, which will be deleted in the next API revision.
