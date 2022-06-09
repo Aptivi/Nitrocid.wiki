@@ -96,9 +96,7 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
 ## KS 0.0.22.x series
 
-### KS 0.0.22.0 (WIP)
-
-This version is WIP as of 5/26/2022.
+### KS 0.0.22.0 (6/12/2022)
 
 1. Added dependencies support for mods
 2. Added new commands
@@ -108,4 +106,5 @@ This version is WIP as of 5/26/2022.
 6. Used [ReadLine.Reboot](https://github.com/EoflaOE/ReadLine.Reboot) to read inputs. This fixes many issues regarding reading inputs on Linux systems.
 7. Fixed variety of crashes
 8. Removed unnecessary dependency, MadMilkman.Ini, from the main app
+9. You can now run Kernel Simulator from Android directly (UserLAnd)!
 9. General improvements and bug fixes
