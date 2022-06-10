@@ -57,6 +57,10 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
 1. Backported fixes and improvements from 0.0.21.0
 
+### KS 0.0.20.7 (6/10/2022)
+
+1. Backported fixes from 0.0.22.0
+
 ## KS 0.0.21.x series
 
 ### KS 0.0.21.0 (4/28/2022)
@@ -93,6 +97,10 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ### KS 0.0.21.5 (5/16/2022)
 
 1. General improvements and bug fixes
+
+### KS 0.0.21.6 (6/10/2022)
+
+1. Backported fixes from 0.0.22.0
 
 ## KS 0.0.22.x series
 
