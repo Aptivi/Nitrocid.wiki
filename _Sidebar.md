@@ -22,6 +22,8 @@ Choose a page to explore.
 * **Development**
   * [[Events for Mod Developers]]
   * [[Modding Guide|Modding guide]]
+  * [[Mod Manual Page]]
+  * [[Mod Dependencies]]
   * [[Screensaver Modding Guide|Screensaver modding guide]]
   * [[Splash Guide|Custom splash guide]]
   * [[Shell Scripting|Shell scripting]]

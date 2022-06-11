@@ -15,8 +15,8 @@ We recommend following the template repository for making your own mod [here](ht
 If you're going to make your custom splash, follow these steps:
 
 1. On the Start Page, click on `New Project`
-2. Click on `Class Library (.NET Framework)`, select VB or C#, and name your custom splash. Select Framework as `.NET Framework 4.8`. When you're finished, click `Create`.
-3. Right-click on References on the Solution Explorer, and press `Manage NuGet packages...`
+2. Click on `Class Library (.NET Framework)` or `Class Library`, select VB or C#, and name your splash. Select Framework as `.NET Framework 4.8` or `.NET 6.0`. When you're finished, click `Create`.
+3. Right-click on References in the Solution Explorer, and press `Manage NuGet packages...`
 4. Go to `Browse`, and find `Kernel Simulator` and install it.
 5. You will see that your KS executable files are added to the references. In your project file, this will be added:
 ```xml
