@@ -116,3 +116,8 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 8. Removed unnecessary dependency, MadMilkman.Ini, from the main app
 9. You can now run Kernel Simulator from Android directly (UserLAnd)!
 9. General improvements and bug fixes
+
+### KS 0.0.22.1 (6/12/2022)
+
+1. Improved accuracy of remaining time
+2. Fixed problems related to screensavers
