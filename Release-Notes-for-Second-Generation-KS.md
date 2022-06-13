@@ -122,6 +122,7 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 1. Improved accuracy of remaining time
 2. Fixed problems related to screensavers
 
-### KS 0.0.22.2 (WIP)
+### KS 0.0.22.2 (6/13/2022)
 
-This version is WIP as of 6/12/2022.
+1. Fixed custom screensavers breaking when `SleepNoBlock(milliseconds, Custom)` is used
+2. General improvements and bug fixes
