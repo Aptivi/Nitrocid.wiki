@@ -126,3 +126,7 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 
 1. Fixed custom screensavers breaking when `SleepNoBlock(milliseconds, Custom)` is used
 2. General improvements and bug fixes
+
+### KS 0.0.22.3 (6/15/2022)
+
+1. General compatibility improvements for .NET 6.0
