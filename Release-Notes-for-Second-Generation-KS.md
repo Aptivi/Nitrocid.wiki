@@ -130,3 +130,7 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 ### KS 0.0.22.3 (6/15/2022)
 
 1. General compatibility improvements for .NET 6.0
+
+### KS 0.0.22.4 (WIP)
+
+This version is WIP as of 6/17/2022.
