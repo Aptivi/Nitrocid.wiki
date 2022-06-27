@@ -142,3 +142,4 @@ Meanwhile, we plan to keep supporting the first generation KS until 2024.
 This version is WIP as of 6/27/2022.
 
 1. Updated libraries
+2. Added "No APM" simulator
