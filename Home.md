@@ -1,3 +1,5 @@
+Notice: All of the markdown documents will soon be moved to DocGen for better organization.
+
 Kernel Simulator is an application which simulates our future-planned kernel as we've imagined it. It has all the usual applications, including filesystem manipulation, kernel mods, basic scripting, and many more awesome features.
 
 In the right side, choose an article to help you get started with the kernel.
